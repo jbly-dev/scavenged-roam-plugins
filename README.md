@@ -2,7 +2,7 @@
 
 **890 community plugins from 399 public GitHub repositories**, grouped by what you want to do in [Pi Roam](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam). Built-ins and projects targeting the earlier API are listed separately.
 
-Open a category, then follow **Source** to the plugin folder at the commit checked. The ID under each title is its exact `plugin.json` name, like `badlogic.voice` in [Voice and audio](catalog/voice-and-audio.md).
+**[Browse by repository](repositories.md)** to find all listed plugins from one GitHub owner, or choose a category below. In each category, **Source** opens the plugin folder at the commit checked. The ID under each title is its exact `plugin.json` name, like `badlogic.voice` in [Voice and audio](catalog/voice-and-audio.md).
 
 ## Work with agents
 
