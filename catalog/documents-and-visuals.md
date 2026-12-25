@@ -1,0 +1,62 @@
+[← All categories](../README.md)
+
+# Documents and visuals
+
+Community plugins · Source links open the exact folders checked. [About this snapshot](../RESEARCH.md)
+
+| Plugin | What it does | Source |
+| --- | --- | --- |
+| **3D Model Viewer**<br>`narumiruna.model-viewer` | Rotates and inspects 3D models beside chat | [narumiruna/pi-roam-plugins](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/model-viewer) |
+| **Afterlight**<br>`afterlight.answers` | Explores questions through interactive visuals inside the conversation | [omarjmh/afterlight](https://github.com/omarjmh/afterlight/tree/6888abb23969502512851d14bcc99c873d195e18) |
+| **Artifactr**<br>`tenant.artifacts` | Lists stored artifactr pages and waiting Walkr sessions | [ryg40/tenant-pi-roam-core](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/artifacts) |
+| **Atelier Team**<br>`fishbiscuit.studio` | Lets people and Pi Roam agents paint together | [Fishbiscuit/atelier-team](https://github.com/Fishbiscuit/atelier-team/tree/eca70fc5590c7ac2e258c8e85fa3259c70712dd0) |
+| **Cards**<br>`howaboua.cards` | Renders interactive forms, charts and other cards in chat | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/cards) |
+| **Cards**<br>`tothemoon.cards` | Embeds working calculators, charts and tables in replies | [FasalZein/pi-roam-arc](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/cards) |
+| **D2 diagrams**<br>`satochiche.d2` | Displays zoomable D2 diagrams with contrast controls | [michaelchiche/pi-roam-plugins](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/d2) |
+| **Design**<br>`tothemoon.design` | Edits Sheet drawing layers in a live tab | [FasalZein/pi-roam-arc](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/design) |
+| **DotJam**<br>`ian.dotjam` | Shares a pixel board mirrored to a Ulanzi TC002 | [doitian/pi-roam-plugins](https://github.com/doitian/pi-roam-plugins/tree/4ee0768ac713c3d79bb921c5545b3b29ab0e11de/plugins/pi-dotjam) |
+| **Draw.io**<br>`rcarmo.drawio` | Edits Draw.io diagrams locally in the Files pane | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/drawio) |
+| **Editor**<br>`rcarmo.editor` | Edits local and remote files with CodeMirror and Shiki | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/editor) |
+| **Explainer**<br>`goodrnd.explainer` | Shows versioned Markdown books, walkthroughs and narrated videos beside sessions | [rikurb8/explainer](https://github.com/rikurb8/explainer/tree/ff77a4127941af505f2287c4939d6b1531f6aa73) |
+| **Flint charts**<br>`satochiche.flint` | Displays Microsoft Flint charts and underlying data | [michaelchiche/pi-roam-plugins](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/flint) |
+| **Generative UI**<br>`son.genui` | Renders inline reviews, decisions and media with private drafts | [sonlndv/pi-roam-plugins](https://github.com/sonlndv/pi-roam-plugins/tree/4c2f6b38c9ab4131e81f424e76ad094f581ce2a9/genui) |
+| **Generative UI**<br>`superdao.genui` | Displays interactive tables, charts, forms and quizzes | [T3-Venture-Labs-Limited/pi-roam-plugins](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/genui) |
+| **GenUI**<br>`oddship.genui` | Renders interactive answers with a browsable component gallery | [oddship/pi-roam-plugins](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.genui) |
+| **Graphs**<br>`local.graphs` | Renders Matplotlib-style charts as PNG or SVG files | [huaxel/dotfiles](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/graphs) |
+| **Image annotations**<br>`satochiche.annotations` | Pins feedback to images and visualizations | [michaelchiche/pi-roam-plugins](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/annotations) |
+| **Imagegen**<br>`howaboua.imagegen` | Generates and edits images through Codex OAuth or OpenAI Images | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/codex-imagegen) |
+| **Images**<br>`rcarmo.images` | Compares images and paints masks for inpainting | [mharris717/pi-roam-plugins](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/images) |
+| **Inline HTML widgets**<br>`crpier.inline-widgets` | Renders sandboxed HTML widgets inline in the transcript | [crpier/pi-roam-plugins](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/inline-widgets) |
+| **Inline Media**<br>`local.inline-media` | Displays saved images, audio and video inline with source links | [davidgasquez/dotfiles](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/inline-media) |
+| **Inline visualizations**<br>`satochiche.visualizations` | Groups renderers and code previews in replies | [michaelchiche/pi-roam-plugins](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/visualizations) |
+| **Inline Widgets**<br>`david.inline-widgets` | Pins interactive HTML widgets between paragraphs in answers | [davidgasquez/dotfiles](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/inline-widgets) |
+| **Intelligent UI**<br>`kai.intelligent-ui` | Streams interactive interfaces inline with the conversation | [JLDynamics/intelligent-ui-plugin](https://github.com/JLDynamics/intelligent-ui-plugin/tree/32b7cc53ac08bdb79eac29a3479e7770fe0646db) |
+| **Intelligent UI**<br>`xingkaixin.intelligent-ui` | Builds interactive charts, comparisons, checklists and calculators | [xingkaixin/pi-roam-plugins](https://github.com/xingkaixin/pi-roam-plugins/tree/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-intelligent-ui) |
+| **Knowledge**<br>`reta.knowledge` | Builds searchable workspace libraries with document previews | [reta-ygs/pi-roam-plugins](https://github.com/reta-ygs/pi-roam-plugins/tree/0d37f194cbb72c5203a4bee4a5ac4ce8e6000891/plugins/knowledge) |
+| **Marginalia**<br>`roman.marginalia` | Organizes personal writing in Wordgard and Markdown folders | [Narwhai/pi-roam-marginalia](https://github.com/Narwhai/pi-roam-marginalia/tree/fef802a4359bffab0b9cd93b76ab9f55048c0616) |
+| **Markdown viewer**<br>`acme.markdown-viewer` | Displays and edits Obsidian-style Markdown notes in a vault browser | [Wpelletier01/my-pi](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/markdown-viewer) |
+| **Media understanding**<br>`powerpack.media` | Zooms into image regions and queries helper models | [shariqriazz/pi-roam-power-pack](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/media) |
+| **Megacook**<br>`mobrienv.megacook` | Visualizes megacook activity as a two-dimensional kitchen | [mikeyobrien/megacook](https://github.com/mikeyobrien/megacook/tree/93d63af5cca09d9e84a95444f6547f293307a536/pi-roam-plugin) |
+| **Mermaid Studio**<br>`mermaid-studio` | Edits and exports Mermaid diagrams beside chat | [irfansofyana/my-pi-roam](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/mermaid-studio) |
+| **Model viewer**<br>`jl.model-viewer` | Displays and animates 3D models in the File pane | [LJimmy9/agent-extensions](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/model-viewer) |
+| **Obsidian Bases**<br>`tavonai.bases` | Displays configurable Obsidian Bases tables beside chat | [tavon-ai/pi-obsidian-base](https://github.com/tavon-ai/pi-obsidian-base/tree/4616e36890b2264b1090018b34087072a9d6404e) |
+| **Office**<br>`rcarmo.office` | Previews office documents, slides and sortable spreadsheets | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/office) |
+| **oneg Studio**<br>`oneg.studio` | Sends timecoded oneg media editing requests to sessions | [MBemera/oneg](https://github.com/MBemera/oneg/tree/b2a5c07b0eebbb6edc0c3fbdeb402ea5b3063091/roam) |
+| **Page Annotate**<br>`rgbkrk.page-annotate` | Captures and annotates Roam screenshots | [rgbkrk/pi-plugins](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/page-annotate) |
+| **Pi Office**<br>`forge.office` | Previews Office attachments and creates validated local copies | [forge-z/pi-roam-apps](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/office) |
+| **Pi Roam MolBlender**<br>`nabajitb.mol-blender` | Renders molecular structures with Blender and mol-blender | [nabajitb/pi-roam-mol-blender](https://github.com/nabajitb/pi-roam-mol-blender/tree/7bda74d3e8061ec463d017c2cbe954cb77327d15) |
+| **Pi Video Studio**<br>`amaster.video-studio` | Previews videos and supports storyboarding, review, and three-track mixing | [TGYD-helige/pi](https://github.com/TGYD-helige/pi/tree/e43f07df34bd2d3a1df24076fcbbdbe1c1b90d39/packages/pi-video-gen/roam/host) |
+| **Quarto Workbench**<br>`sounkou-bioinfo.quarto` | Edits Quarto notebooks spanning multiple programming languages | [sounkou-bioinfo/pi-roam-quarto](https://github.com/sounkou-bioinfo/pi-roam-quarto/tree/5062d0b29ab225819a010165a8487312ee84c306) |
+| **Roam Artideck**<br>`roam.artideck` | Creates Artideck artboards and documents from chat | [haytham818/pi-roam-plugins](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/archive/roam-artideck) |
+| **Slides**<br>`byteowlz.sldr` | Browses the sldr library and builds and previews slide decks | [byteowlz/pi-roam-plugins](https://github.com/byteowlz/pi-roam-plugins/tree/479eef4a6f868738765589f18ac6cde4428818b1/sldr) |
+| **Slides**<br>`narumiruna.slides` | Plays interactive Slidev presentations alongside chat or fullscreen | [narumiruna/pi-roam-plugins](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/slides) |
+| **Studio**<br>`superdao.studio` | Creates, edits and organizes images, video and speech | [T3-Venture-Labs-Limited/pi-roam-plugins](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/studio) |
+| **System Map**<br>`rcarmo.systemmap` | Maps system connections collaboratively with live cursors | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/systemmap) |
+| **tldraw boards**<br>`ronsanzone.tldraw` | Opens collaborative tldraw boards beside chat | [ronsanzone/pi-roam-plugins](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/tldraw) |
+| **Viewer**<br>`rcarmo.viewer` | Previews CAD models, glTF and vector graphics | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/viewer) |
+| **Vision Bridge**<br>`vision` | Lets text models inspect local and InstaBox screenshots | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/vision) |
+| **Visualize**<br>`mark.visualize` | Renders inline charts, tables and interactive comparisons | [markdlabrecque/pi-visualize](https://github.com/markdlabrecque/pi-visualize/tree/41c0246653883fd47da56e37a4b8687086bb6a73) |
+| **Visuals**<br>`edgardo.visuals` | Renders charts, flows, and comparisons inside agent replies | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-visuals) |
+| **Visuals**<br>`ram4.visuals` | Draws charts, flows and comparisons in answers | [ram4-dev/rstack-pi-roam-plugins](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-visuals) |
+
+[Back to all categories](../README.md)
