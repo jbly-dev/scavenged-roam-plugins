@@ -1,0 +1,1125 @@
+<!-- Generated from catalog/ by python3 scripts/check.py --write-repositories -->
+
+[← All categories](README.md)
+
+# Browse by repository
+
+Find a GitHub owner by initial or search this page for `owner/repo`. Select a plugin title to open its source folder at the commit checked.
+
+[Community plugins](#community-plugins) · [Built-in plugins](#built-in-plugins) · [Earlier P4 API](#earlier-p4-api)
+
+## Community plugins
+
+[0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
+
+### 0-9
+
+- **335g/pi-roam-plugins** · 5 plugins
+  - [Answer](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/answer) `g335g.answer`
+  - [Autocommit](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/autocommit) `g335g.autocommit`
+  - [Bash approvals](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/approvals) `g335g.approvals`
+  - [By the way](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/bytheway) `g335g.bytheway`
+  - [Summary](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/summary) `g335g.summary`
+- **3x0dio/pi-roam-firefox-android-paste** · [Android image paste](https://github.com/3x0dio/pi-roam-firefox-android-paste/tree/6a95fd9394443cee2665ebd0e24f6344cb6b8d3e) `x0.android-paste`
+
+### A
+
+- **Adolanium/pi-roam-mothlight** · [Mothlight](https://github.com/Adolanium/pi-roam-mothlight/tree/ae30f419cfad7fea64c6fb2f50e9dc48cc93db35) `mothlight.dither`
+- **afar-cmyk/roam-extras** · 2 plugins
+  - [Projects group](https://github.com/afar-cmyk/roam-extras/tree/4ba8d059e6942b9a87f0356752839c05f6f03233/plugins/projects-group) `roam-extras.projects-group`
+  - [Quote selection](https://github.com/afar-cmyk/roam-extras/tree/4ba8d059e6942b9a87f0356752839c05f6f03233/plugins/quote-selection) `roam-extras.quote-selection`
+- **agentcapsule/agent-capsule** · [Agent Capsule](https://github.com/agentcapsule/agent-capsule/tree/d90dfca1cc9cc1e96b3a6153a8cdce53b979f6a3/integrations/pi-roam) `agentcapsule.capsule`
+- **ahanin/pi-roam-beads** · [Beads](https://github.com/ahanin/pi-roam-beads/tree/05816cfbd360d61d1f8cbb89de345a431d4a3607) `ahanin.beads`
+- **Alexander01998/pi-roam-tree** · [Session tree](https://github.com/Alexander01998/pi-roam-tree/tree/fd24d063287a910b5ea69ebf0d5e7a0a5fde3fb3) `local.session-tree`
+- **aliou/pi-neuralwatt** · [Neuralwatt](https://github.com/aliou/pi-neuralwatt/tree/e1a36a1bd6b3b529f6f6758b90bcf3ec4de45def/packages/roam) `aliou.neuralwatt`
+- **aliou/pi-ts-aperture** · [Aperture](https://github.com/aliou/pi-ts-aperture/tree/fd3f2c789df9aff944826eb27224d96cf3b5df13/packages/roam) `aliou.aperture`
+- **AllenReder/pi-roam-tap** · [Pi Roam Tap](https://github.com/AllenReder/pi-roam-tap/tree/5393b054459063d6a1d44ecf06bf0f4f2bd50ff3) `allen.roamtap`
+- **AlucarDWeb/pi-tern-look** · [Tern look](https://github.com/AlucarDWeb/pi-tern-look/tree/a62a9c714646284a73a30802810691aca00fbbf7) `ferdinando.tern-look`
+- **AlucarDWeb/pi-vim** · [Vim](https://github.com/AlucarDWeb/pi-vim/tree/d6f0f72d3c4a8395c7d57dda0d748de24a78e58d) `ferdinando.vim`
+- **andornaut/pi-roam-context-autocompact** · [Context autocompact](https://github.com/andornaut/pi-roam-context-autocompact/tree/6444b61220c4ce9cdb888462f05f9185c125d4fc) `andornaut.context-autocompact`
+- **andornaut/pi-roam-llama-cpp** · [llama.cpp](https://github.com/andornaut/pi-roam-llama-cpp/tree/ac367b7943f0a5142ecb200af80492f564e060b6) `andornaut.llama-cpp`
+- **andornaut/pi-roam-model-filter** · [Model filter](https://github.com/andornaut/pi-roam-model-filter/tree/6c2fa831326adf78c767253ab6f13051e8d58b36) `andornaut.model-filter`
+- **andornaut/pi-roam-pi-sync** · [Pi sync](https://github.com/andornaut/pi-roam-pi-sync/tree/12e3a45d22a135e394897b4d9cb33253337c1866) `andornaut.pi-sync`
+- **andornaut/pi-roam-plugin-settings** · [Plugin settings](https://github.com/andornaut/pi-roam-plugin-settings/tree/d542579ad31478ec5f84dff0e2f7fa85cf2fb5a8) `andornaut.plugin-settings`
+- **andornaut/pi-roam-vibe-acp** · [Mistral Vibe](https://github.com/andornaut/pi-roam-vibe-acp/tree/267e1b5e9e2b7b641046737b2562ab29af87dce5) `andornaut.vibe-acp`
+- **andornaut/pi-roam-whisper-dictation** · [Whisper dictation](https://github.com/andornaut/pi-roam-whisper-dictation/tree/27cf0c48c9511db7a021005f5b30b6e7b07098b1) `andornaut.whisper-dictation`
+- **AngelGarzaDev/Pirome** · 4 plugins
+  - [GitHub](https://github.com/AngelGarzaDev/Pirome/tree/d3659b69d6be00b283d09e7461c2f0d26bc2dff3/plugins/github) `pirome.github`
+  - [Hands-free](https://github.com/AngelGarzaDev/Pirome/tree/d3659b69d6be00b283d09e7461c2f0d26bc2dff3/plugins/hands-free) `pirome.hands-free`
+  - [Pulse](https://github.com/AngelGarzaDev/Pirome/tree/d3659b69d6be00b283d09e7461c2f0d26bc2dff3/plugins/pulse) `pirome.pulse`
+  - [Schedules](https://github.com/AngelGarzaDev/Pirome/tree/d3659b69d6be00b283d09e7461c2f0d26bc2dff3/plugins/schedules) `pirome.schedules`
+- **ankitson/roamans** · 3 plugins
+  - [Doom Roam](https://github.com/ankitson/roamans/tree/71d891eb5b182af57349de215b1e56494d2e0ccb/doom-roam) `ankit.doom-roam`
+  - [Orbit](https://github.com/ankitson/roamans/tree/71d891eb5b182af57349de215b1e56494d2e0ccb/orbit) `ankit.orbit`
+  - [T3 Code watch](https://github.com/ankitson/roamans/tree/71d891eb5b182af57349de215b1e56494d2e0ccb/t3-watch) `ankit.t3-watch`
+- **anulman/pippi** · [Pippi](https://github.com/anulman/pippi/tree/c4aac7c37a63aa62f63410853977366e7c222ed9/plugins/pippi) `pippi.host`
+- **argenkiwi/pi-iroh-link** · [Iroh link](https://github.com/argenkiwi/pi-iroh-link/tree/76be046ff4a99c2cf8d008cd331fc70e4ee29abc) `leandro.iroh-link`
+- **arnim/pi-roam-session-breakdown** · [Session Breakdown](https://github.com/arnim/pi-roam-session-breakdown/tree/4d1843f224ff798fa640e3ca2d2e3b849ebb8cf1) `arnim.session-breakdown`
+- **arosstale/pi-roam-isf** · [Infinite Software Factory](https://github.com/arosstale/pi-roam-isf/tree/a84c073ef152997d8ebaf7d8cad342c26137a425) `artale.isf`
+- **AshikNesin/pi-roam-rocket** · [Rocket](https://github.com/AshikNesin/pi-roam-rocket/tree/6cec5027558606cebb5437eb41c537707245e694) `rocket`
+- **AshikNesin/tiny-ai-gateway** · [tiny-ai-gateway](https://github.com/AshikNesin/tiny-ai-gateway/tree/76df98f3b256b65f9e9237d5d8f6f988288d6da4/integrations/pi-roam) `ashiknesin.tiny-ai-gateway`
+- **awesamarth/pi-roam-usage** · [Plan usage](https://github.com/awesamarth/pi-roam-usage/tree/7a8e7d51e8bfec54a3ef83a9c8c54a23f93b076c) `awesamarth.usage`
+- **AyuCon/pi-roam-oidc-signin** · [OIDC sign-in](https://github.com/AyuCon/pi-roam-oidc-signin/tree/46389b5c56428fa3c01e210ec65934ab67da2ffd) `oidc.sign-in`
+
+### B
+
+- **badlogic/pi-gamelab** · [Game lab](https://github.com/badlogic/pi-gamelab/tree/6df468ef5c7d477e5e8b90df160867fbe0502a37) `demo.gamelab`
+- **badlogic/pi-roam-approvals** · [Bash approvals](https://github.com/badlogic/pi-roam-approvals/tree/3248ee6ffc263ed177171ce38171b4634524a85c) `badlogic.approvals`
+- **badlogic/pi-roam-automation** · [Automation](https://github.com/badlogic/pi-roam-automation/tree/f9b110d9598602e445b9f61a2f782fb4ae6b5485) `badlogic.automation`
+- **badlogic/pi-roam-discord** · [Discord](https://github.com/badlogic/pi-roam-discord/tree/37e1c050557b800ea34e8f091d0454d954a80fe9) `badlogic.discord`
+- **badlogic/pi-roam-gondolin** · [Gondolin sandboxes](https://github.com/badlogic/pi-roam-gondolin/tree/ab1218c2a18ec5bd6d43a913c4c11afb6e4ebf4e) `badlogic.gondolin`
+- **badlogic/pi-roam-voice** · [Voice mode](https://github.com/badlogic/pi-roam-voice/tree/c30cd7be0c14628c98866987191f87b5c036eb22) `badlogic.voice`
+- **balaenis/pi-x-ide** · [Pi x IDE](https://github.com/balaenis/pi-x-ide/tree/f0ef2e317e8bf4910954713af30d39e847a5f478/packages/pi-roam) `pi-x-ide`
+- **bestdonger/pi-roam-aurora-glass** · [Aurora Glass](https://github.com/bestdonger/pi-roam-aurora-glass/tree/7a881383359beaf6dc31d289daf6810e157ebd1b) `bestdonger.aurora-glass`
+- **bogdan-nicaa/project-hub** · [Project Hub](https://github.com/bogdan-nicaa/project-hub/tree/373aff4127d78019b2586cf9995b2aa9590cf1fc) `bogdannicaa.projecthub`
+- **boxd-sh/boxd-pi-roam** · [boxd machines](https://github.com/boxd-sh/boxd-pi-roam/tree/5d1f1311e263c1dcf9a74faec86982229ef81eaf) `boxd.machines`
+- **brettinternet/pi-roam-plugins** · 2 plugins
+  - [Assistant](https://github.com/brettinternet/pi-roam-plugins/tree/a1a6ba58eeee91f7ebb8f203c09dd4f6ad88cb7a/plugins/assistant) `brettinternet.assistant`
+  - [Memory](https://github.com/brettinternet/pi-roam-plugins/tree/a1a6ba58eeee91f7ebb8f203c09dd4f6ad88cb7a/plugins/memory) `brettinternet.memory`
+- **bscott/pi-roam-browser-plugin** · [Browser](https://github.com/bscott/pi-roam-browser-plugin/tree/6b389dae9ffc905c5eb21bc6e9e5eb248d18c882) `bscott.browser`
+- **bscott/pi-roam-project-mig** · [Project Migration](https://github.com/bscott/pi-roam-project-mig/tree/ed18a24bae060ea2b9bf596097970ade67bc46d1) `bscott.migrate`
+- **btcjon/pi-roam-plugins** · 7 plugins
+  - [Message Actions](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/message-actions) `btcjon.message-actions`
+  - [Needs Me](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/needs-me) `btcjon.needs-me`
+  - [Obsidian Theme](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/theme) `btcjon.theme`
+  - [Selection Bar](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/selection-bar) `btcjon.selection-bar`
+  - [Sites](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/sites) `btcjon.sites`
+  - [Tab Copy](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/tab-copy) `btcjon.tab-copy`
+  - [Work Board](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/work) `btcjon.work`
+- **byteowlz/pi-roam-plugins** · [Slides](https://github.com/byteowlz/pi-roam-plugins/tree/479eef4a6f868738765589f18ac6cde4428818b1/sldr) `byteowlz.sldr`
+
+### C
+
+- **cad0p/pi-config** · 7 plugins
+  - [Bash timeout](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/bash-timeout) `pc.bashtimeout`
+  - [Cache warming](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/cache-warming-policy) `pc.cachewarming`
+  - [Classification](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/classification-guideline) `pc.classification`
+  - [Git editor](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/git-editor-env) `pc.giteditor`
+  - [Retry when the server says](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/retry-hint) `pc.retryhint`
+  - [Session name](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/session-name-notice) `pc.sessionname`
+  - [System prompt](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/system-prompt) `pc.systemprompt`
+- **cad0p/pi-napkin** · 2 plugins
+  - [Distill](https://github.com/cad0p/pi-napkin/tree/0a2ea6ad15c6cc7fae4c4a5dff359fc9b6222a4a/roam/distill) `pc.distill`
+  - [Notes for the agent](https://github.com/cad0p/pi-napkin/tree/0a2ea6ad15c6cc7fae4c4a5dff359fc9b6222a4a/roam/context) `pc.napkin`
+- **cad0p/pi-subagents-tintinweb** · [Subagents](https://github.com/cad0p/pi-subagents-tintinweb/tree/02393eb9adb96b0ceed56bf457559ac69eed002e/roam) `pc.subagents`
+- **cad0p/pi-tree-navigator** · [Anchors and rewinds](https://github.com/cad0p/pi-tree-navigator/tree/e898c3357b5663931d0f53edc5c55237d9ad67d0) `pc.navigate`
+- **cad0p/pi-usage** · [Usage](https://github.com/cad0p/pi-usage/tree/77dc1197b2896f7b5091838e482574d0b2db3c36/roam) `pc.usage`
+- **Caismis/pi-roam-compaction-model** · [Compaction Model](https://github.com/Caismis/pi-roam-compaction-model/tree/ea27f3d8851ae54fecec5bfe4e548cd0d77ea797) `compaction.roam`
+- **Caismis/pi-roam-magpie** · [Magpie](https://github.com/Caismis/pi-roam-magpie/tree/f018f405a4638ad25da2c049c2c25cdbd290e52d) `magpie.roam`
+- **catchthekraken/ai-office** · [栖岸 · Riverside](https://github.com/catchthekraken/ai-office/tree/4eb72efb2e8b441e18cba01709fa0e8bdd4d3631/ai-office-plugin) `local.ai-office`
+- **cchriso/pi-roam-token-speed** · [Token Speed for Pi Roam](https://github.com/cchriso/pi-roam-token-speed/tree/5f7d9c57a906ddd30c1334ac1ef893392c1929cd) `tokenmeter.roam`
+- **chrisbyboston/pi-roam-plugins** · 4 plugins
+  - [Answer Actions](https://github.com/chrisbyboston/pi-roam-plugins/tree/f57d021aca643b202f5808b8e0e3fd34da2481f4/plugins/answer-actions) `chrisbyboston.answer-actions`
+  - [Fork Chat](https://github.com/chrisbyboston/pi-roam-plugins/tree/f57d021aca643b202f5808b8e0e3fd34da2481f4/plugins/fork-chat) `chrisbyboston.fork-chat`
+  - [Handoff Chat](https://github.com/chrisbyboston/pi-roam-plugins/tree/f57d021aca643b202f5808b8e0e3fd34da2481f4/plugins/handoff-chat) `chrisbyboston.handoff-chat`
+  - [Model Relay](https://github.com/chrisbyboston/pi-roam-plugins/tree/f57d021aca643b202f5808b8e0e3fd34da2481f4/plugins/model-relay) `chrisbyboston.model-relay`
+- **claudejaune/OmaRoam** · 2 plugins
+  - [OmaPixel](https://github.com/claudejaune/OmaRoam/tree/03681cdccc67e7ab03eac0b7cd9190155bc9fb9c/omaroam-pixel) `omaroam.pixel`
+  - [OmaThemes](https://github.com/claudejaune/OmaRoam/tree/03681cdccc67e7ab03eac0b7cd9190155bc9fb9c/omaroam-themes) `omaroam.themes`
+- **ClickPM/pi-roam-odin** · [Odin Remastered bridge](https://github.com/ClickPM/pi-roam-odin/tree/cc04a81c6b7973bc9825bdbf018d383fe3e4f33b/plugin) `clickpm.odin`
+- **clothespin/pi-codemode-haskell** · [Haskell codemode for Pi](https://github.com/clothespin/pi-codemode-haskell/tree/40db99edc3d085f86a24df9665d0853cbf300ac7) `clothespin.haskell`
+- **codewiresh/pi-roam-codewire** · [Codewire](https://github.com/codewiresh/pi-roam-codewire/tree/0e32025726366d4abf57c62dc979f0b2db567c87) `codewire.environments`
+- **comercialsm2023/ninerouter** · [Ninerouter](https://github.com/comercialsm2023/ninerouter/tree/4ab3371b55b98a442a702276c91669f9ec023b24) `ninerouter`
+- **crpier/pi-roam-plugins** · 18 plugins
+  - [Cache miss warnings](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/cache-miss) `crpier.cachemiss`
+  - [Cache-preserving compaction](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/compaction) `pi-roam-compaction`
+  - [Capture notifications](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/health-connect/alerts/plugin) `raccoon.alerts`
+  - [Catppuccin Macchiato](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/macchiato) `crpier.macchiato`
+  - [Gmail](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/gmail) `raccoon.gmail`
+  - [Goal](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/goal) `crpier.goal`
+  - [Google Calendar](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/calendar) `raccoon.calendar`
+  - [Health Connect](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/health-connect/plugin) `raccoon.health`
+  - [Inline HTML widgets](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/inline-widgets) `crpier.inline-widgets`
+  - [Pi Voice](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/voice) `crpier.voice`
+  - [Scheduler](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/scheduler) `crpier.scheduler`
+  - [Session naming](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/session-naming) `crpier.session-naming`
+  - [Signed-in Browser](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/browser/plugin) `raccoon.browser`
+  - [Threads](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/threads) `crpier.threads`
+  - [Turn bell](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/turn-bell) `crpier.turnbell`
+  - [Turn stats](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/turn-stats) `crpier.turnstats`
+  - [Video Transcripts](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/transcripts) `raccoon.transcripts`
+  - [Web search and fetch](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/web-tools) `crpier.web-tools`
+- **crpier/pi-roam-raccoon** · [Raccoon](https://github.com/crpier/pi-roam-raccoon/tree/880d42c6c2a74ba09e2a79f887fe3870b4867caf) `raccoon.knowledge`
+- **CtrlVGustavo/pi-roam-notif-bell** · [Pi Roam Notif Bell](https://github.com/CtrlVGustavo/pi-roam-notif-bell/tree/95a5b4abfac61acfb6347b742254d9042e20eede) `gdcv.session-bell`
+- **CtrlVGustavo/pi-weekly-usage** · [Weekly Usage](https://github.com/CtrlVGustavo/pi-weekly-usage/tree/d3a16cc2db553013537f7f30d4ee81f2ccfd1826) `gdcv.weekly-usage`
+- **cubicle-hq/pi-roam-cubicle** · [Cubicle](https://github.com/cubicle-hq/pi-roam-cubicle/tree/0d523f23c03ad99f7eb66e72033813f2c47d4731) `cubicle.boxes`
+- **Cyber3x/pi-roam-project-colors** · [Project colors](https://github.com/Cyber3x/pi-roam-project-colors/tree/1c703645180e9c7fcbeb5aa334b0e3fe054e40fb) `cyber3x.project-colors`
+- **Cyber3x/pi-roam-steady-sidebar** · [Steady sidebar](https://github.com/Cyber3x/pi-roam-steady-sidebar/tree/eaaf7a3b0a2353d5e3cc5c07e444921f877986fd) `cyber3x.steady-sidebar`
+- **Cyber3x/pi-roam-unread-highlight** · [Unread highlight](https://github.com/Cyber3x/pi-roam-unread-highlight/tree/c989fd607253626cb55d1dfe743d596627fb853f) `cyber3x.unread-highlight`
+
+### D
+
+- **damtzi/pi-roam-ink-meridian** · [Ink Meridian](https://github.com/damtzi/pi-roam-ink-meridian/tree/0d71286324fc012d62f005bf1be99819a847b415) `damitzi.ink-meridian`
+- **damtzi/pi-roam-projects** · [Projects](https://github.com/damtzi/pi-roam-projects/tree/bb8741b53483d9eaf27bc8b5da85105862f3fac9) `damitzi.projects`
+- **damtzi/pi-roam-sidebar-tweaks** · [Sidebar tweaks](https://github.com/damtzi/pi-roam-sidebar-tweaks/tree/b8c96cf743e124fddae0aa37ccbedafbaa603ad9) `damitzi.sidebar-tweaks`
+- **damtzi/pi-roam-todo** · [To do](https://github.com/damtzi/pi-roam-todo/tree/9b68fafc409b3a983aec1ffe25b2817e50fc0475) `damitzi.todo`
+- **danieldekay/pi-subagent-usage** · [Subagent usage](https://github.com/danieldekay/pi-subagent-usage/tree/33a6e69f468073fed9adf259d77353777a8a668f) `dk.subagent-usage`
+- **danieroux/pi-roam-kagi-search** · [Kagi](https://github.com/danieroux/pi-roam-kagi-search/tree/255b50d67952942a27d0b2684f1de2b9dc41b2f8) `kagi`
+- **davidgasquez/dotfiles** · 17 plugins
+  - [Annotations](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/annotations) `david.annotations`
+  - [Antigravity](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/antigravity) `david.antigravity`
+  - [Auto-commit](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/auto-commit) `david.auto-commit`
+  - [Background Tasks](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/next-prompt) `david.next-prompt`
+  - [Catppuccin Frappé](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/catppuccin) `david.catppuccin`
+  - [Chrome](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/browser) `david.browser`
+  - [Duplicate Session](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/duplicate-session) `david.duplicate`
+  - [Edit Message](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/edit-message) `david.edit-message`
+  - [Fast Sessions](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/fast-sessions) `david.fast-sessions`
+  - [Git Status](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/git-status) `david.git-status`
+  - [Inline Media](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/inline-media) `local.inline-media`
+  - [Inline Widgets](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/inline-widgets) `david.inline-widgets`
+  - [Model Picker](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/model-picker) `david.model-picker`
+  - [OpenAI](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/openai) `david.openai`
+  - [Project Icons](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/project-icons) `david.project-icons`
+  - [Session Keys](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/session-keys) `david.sessionkeys`
+  - [Sidebar Chevron](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/sidebar) `david.sidebar`
+- **dbachelder/pi-roam-ardia** · [Ardia](https://github.com/dbachelder/pi-roam-ardia/tree/c9434a75477c0c2102fb29efb81594a7e4b53ecb) `dbachelder.ardia`
+- **dbachelder/pi-roam-automation** · [Automation](https://github.com/dbachelder/pi-roam-automation/tree/912544925d2fb311156f7c58bbae683e653e869b) `dbachelder.automation`
+- **dbachelder/pi-roam-threads** · [Threads](https://github.com/dbachelder/pi-roam-threads/tree/bbee93119c8c3b33988e88785dc562215fba2420) `dbachelder.threads`
+- **designcomputer/llamacpp-router** · [llama.cpp router](https://github.com/designcomputer/llamacpp-router/tree/c3caf76a6cab9631b389ad3991cd3b91ddf59c6a) `designcomputer.llamacpp-router`
+- **Destiner/pi-roam-codex** · [Codex UI](https://github.com/Destiner/pi-roam-codex/tree/44141cc7abfcaa11382b30258dfabce7021e909b) `destiner.codex-ui`
+- **didalik/kot-gating** · [KoT Gating](https://github.com/didalik/kot-gating/tree/9e4fdbed09bb0564c1c4874aa311ca9f58cdfe05) `kot.gating`
+- **diegopetrucci/pi-roam-plugins** · [Scheduler](https://github.com/diegopetrucci/pi-roam-plugins/tree/5077bc8d8f04fa2d0267564bb974bd6d1e6848b9/plugins/scheduler) `scheduler`
+- **dielect/pi-roam-railway** · [Railway public domain](https://github.com/dielect/pi-roam-railway/tree/7b75f49226132de9db73933bf713cae1c6f70b61/plugin) `railway.public-domain`
+- **doitian/pi-hc-inbox** · [HC Inbox](https://github.com/doitian/pi-hc-inbox/tree/3dc16cf45c6df6f95f06b72e315f0b48b1584810) `ian.hc-inbox`
+- **doitian/pi-roam-plugins** · 3 plugins
+  - [AI usage](https://github.com/doitian/pi-roam-plugins/tree/4ee0768ac713c3d79bb921c5545b3b29ab0e11de/plugins/pi-ai-usage) `ian.ai-usage`
+  - [DotJam](https://github.com/doitian/pi-roam-plugins/tree/4ee0768ac713c3d79bb921c5545b3b29ab0e11de/plugins/pi-dotjam) `ian.dotjam`
+  - [Pi Roam UI tweaks](https://github.com/doitian/pi-roam-plugins/tree/4ee0768ac713c3d79bb921c5545b3b29ab0e11de/plugins/pi-roam-ui-tweaks) `pi-roam-ui-tweaks`
+- **doitian/pi-roam-sprites** · [Sprite host](https://github.com/doitian/pi-roam-sprites/tree/814060f5fe78f2022585c67dd94ea5ea18215a50/plugin) `ian.sprite`
+- **dontpanicv/pi-plugins** · 7 plugins
+  - [Credentials](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/credentials) `vojtech.credentials`
+  - [Glass](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/glass) `vojtech.glass`
+  - [Limits](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/limits) `vojtech.limits`
+  - [Memory](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/memory) `vojtech.memory`
+  - [Pipes CI](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/pipes-ci) `vojtech.pipesci`
+  - [Reminders](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/reminders) `vojtech.reminders`
+  - [Spaces](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/spaces) `vojtech.spaces`
+- **drewinglis/pi-roam-background** · [Background commands](https://github.com/drewinglis/pi-roam-background/tree/b250c2eb8fc3eb73314faaf0a75726eb8e0c3033) `drewinglis.background`
+- **drewinglis/pi-roam-otel** · [OpenTelemetry metrics](https://github.com/drewinglis/pi-roam-otel/tree/ea3f3d2b22094da747d8a21cc143ea6802f8f2b1) `drewinglis.otel`
+- **DrOlu/hyp-audit-trail** · [Audit trail](https://github.com/DrOlu/hyp-audit-trail/tree/fea41c0af783d565b1f873fbeba5868f0dfca8ad) `hyp.audit-trail`
+- **DrOlu/hyp-fleet** · [Fleet node](https://github.com/DrOlu/hyp-fleet/tree/92d86e943e66c886de31a2bf66e4e659181d8eb7) `hyp.fleet`
+- **DrOlu/hyp-neuralosd** · [neuralOSd](https://github.com/DrOlu/hyp-neuralosd/tree/5fc5118c93fcd50d712a1174a3108263869fee2e) `hyp.neuralosd`
+- **DrOlu/hyp-plasma** · [Plasma EDR](https://github.com/DrOlu/hyp-plasma/tree/225a28052a2b1588ffdd4425d692190f889d0280) `hyp.plasma`
+- **DrOlu/hyp-radius** · [Radius provisioning](https://github.com/DrOlu/hyp-radius/tree/b258b70cc41eebf6efc8c0359bf45e4a48ea25a8) `hyp.radius`
+- **DrOlu/hyp-synapse** · [Synapse gateway](https://github.com/DrOlu/hyp-synapse/tree/befbfc1a1657e800498e485aeea5df377454a1ee) `hyp.synapse`
+- **dz-mykolas/pi-web-compass** · [Web Compass](https://github.com/dz-mykolas/pi-web-compass/tree/eb4fd06405f5870150b400a10dbb45a8c3561f8c) `compass.web`
+
+### E
+
+- **e4779/pi-etc** · 2 plugins
+  - [Context control](https://github.com/e4779/pi-etc/tree/2581de6a3e0f1046ec8a445edad9cd08a196c1a9/packages/pi-roam-context-control) `e4779.context-control`
+  - [Memory door](https://github.com/e4779/pi-etc/tree/2581de6a3e0f1046ec8a445edad9cd08a196c1a9/packages/pi-roam-memory-door) `e4779.memory-door`
+- **edikabe/pi-roam-bambulab** · [Bambu Lab](https://github.com/edikabe/pi-roam-bambulab/tree/12b8482f6f70475a5ca8e91e7e202c9fdb48be23) `edikabe.bambulab`
+- **edikabe/pi-roam-lmstudio** · [LM Studio](https://github.com/edikabe/pi-roam-lmstudio/tree/91adb68ef234868957f2740f89cbd8c52b94a939) `edikabe.lmstudio`
+- **edikabe/pi-roam-pangolin** · [Pangolin](https://github.com/edikabe/pi-roam-pangolin/tree/09b1a24d4daef3826bd3805713d645e7ffe7b0ef) `edikabe.pangolin`
+- **edikabe/pi-roam-vite** · [Vite Dev Server](https://github.com/edikabe/pi-roam-vite/tree/d6c2b9ab629edeecd06ff61470105a3d9f60762f) `edikabe.vite`
+- **Eirote/pi-roam-home-assistant-voice** · [Pi Roam Voice](https://github.com/Eirote/pi-roam-home-assistant-voice/tree/35088c748233abc2a8473b23413b4895d47b6ff0/pi-plugin) `eirote.voice`
+- **Eirote/pi-roam-weather** · [Weather locations](https://github.com/Eirote/pi-roam-weather/tree/db5881fe734f724e062de83b44375870e695c0c7) `eirote.weather`
+- **Eldadkro/pi-chatgpt-usage** · [ChatGPT Usage](https://github.com/Eldadkro/pi-chatgpt-usage/tree/754d5cf45b9d59caa1d0a4e13782de5a71cbc47d) `eldad.chatgpt-usage`
+- **Eldadkro/pi-roam-latex-typer** · [Inline LaTeX](https://github.com/Eldadkro/pi-roam-latex-typer/tree/60fc86e19de129cee6e2901508d5608f5315f9d8) `eldad.latex`
+- **Eldadkro/rail-chats** · [Prompt Rail](https://github.com/Eldadkro/rail-chats/tree/3a2673de07e1ead22b201fd8f5dc35b88ce36b21) `eldad.prompt-rail`
+- **Eldadkro/roam-web-search** · [Web Search](https://github.com/Eldadkro/roam-web-search/tree/b8ceeb9732d04f4c6eb29a640142a6643ef9006f) `eldad.web-search`
+- **emircanerkul/living-cappadocia** · [Living Cappadocia](https://github.com/emircanerkul/living-cappadocia/tree/9c7205e4d4037852dfc3582db681ddcaaec609db) `erkul.living-cappadocia`
+- **enkelm/pi-roam-tailnet** · [Tailnet](https://github.com/enkelm/pi-roam-tailnet/tree/bd440016ad10912e90c175cbe3a2642867d92509) `enkelm.tailnet`
+- **ernanhughes/radar** · [Cognitive Radar](https://github.com/ernanhughes/radar/tree/6f46c2daf992870ba047aa5209100ccb6c889c66/roam-plugin) `ernanhughes.radar`
+- **EstebanForge/pi-roam-plugins** · 19 plugins
+  - [Agent Memory](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/agentmemory) `estebanforge.agentmemory`
+  - [Agents MD](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/agents-md) `estebanforge.agentsmd`
+  - [Antigravity](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/antigravity-provider) `estebanforge.antigravityprovider`
+  - [Asana](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/asana-me) `estebanforge.asaname`
+  - [Ask Peer](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/ask-peer) `estebanforge.askpeer`
+  - [Ask User Question](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/ask-user-question) `estebanforge.askuserquestion`
+  - [Atlassian](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/atlassian-me) `estebanforge.atlassianme`
+  - [Background Bash](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/background-bash) `estebanforge.backgroundbash`
+  - [Claude](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/claude-provider) `estebanforge.claudeprovider`
+  - [CodeGraph](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/codegraph) `estebanforge.codegraph`
+  - [Git Me](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/git-me) `estebanforge.gitme`
+  - [Observational Memory](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/observational-memory) `estebanforge.observationalmemory`
+  - [Redact Secrets](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/redact-secrets) `estebanforge.redactsecrets`
+  - [RTK Optimizer](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/rtk-optimizer) `estebanforge.rtkoptimizer`
+  - [Slack](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/slack-me) `estebanforge.slackme`
+  - [Theme: Catppuccin Mocha](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/theme-catppuccin-mocha) `estebanforge.themecatppuccinmocha`
+  - [Todos](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/todos) `estebanforge.todos`
+  - [Web Providers](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/web-providers) `estebanforge.webproviders`
+  - [Zendesk](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/zendesk-me) `estebanforge.zendeskme`
+- **Excoriate/pi-roam-workbench** · [Workbench](https://github.com/Excoriate/pi-roam-workbench/tree/1e46845502db9f95a34151e18c32c42fb0e3d6a3) `stdlib.workbench`
+
+### F
+
+- **fallow-rs/fallow-roam** · [Fallow Commons](https://github.com/fallow-rs/fallow-roam/tree/0d49d7bdac892831702ca93ee63dc764943512e2) `fallow.commons`
+- **FasalZein/pi-roam-arc** · 8 plugins
+  - [Arcs](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/arcs) `tothemoon.arcs`
+  - [Ask](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/ask) `tothemoon.ask`
+  - [Cards](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/cards) `tothemoon.cards`
+  - [Design](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/design) `tothemoon.design`
+  - [Relay](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/relay) `tothemoon.relay`
+  - [Safety](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/safety) `tothemoon.safety`
+  - [Terminal](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/terminal) `tothemoon.terminal`
+  - [Usage limits](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/usage) `tothemoon.usage`
+- **fbraza/amp-for-pi** · 6 plugins
+  - [Amp home](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-home) `fbraza.amphome`
+  - [Amp layout](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-layout) `fbraza.amplayout`
+  - [Amp look](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-look) `fbraza.amp-look`
+  - [Anthropic usage](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/usage-anthropic) `fbraza.usage-anthropic`
+  - [Model usage](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/model-usage) `fbraza.modelusage`
+  - [Radius usage](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/usage-radius) `fbraza.usage-radius`
+- **fbraza/pi-cite** · [Literature (pi-cite)](https://github.com/fbraza/pi-cite/tree/d5c9a71f88e58b9951b4bfeda312d731d877d2f0/plugin) `fbraza.pi-cite`
+- **felores/narrate** · [Narrate](https://github.com/felores/narrate/tree/7f4297106ae6308bd34d1bde5fc8dbb94ffe4d0b/integrations/pi-roam) `felores.narrate`
+- **Firerer/pi-roam-dictation** · [Pi Roam Dictation](https://github.com/Firerer/pi-roam-dictation/tree/90f5460d46539368da23e6fe6b8d523a3211c7e5) `roamdictation.local`
+- **Fishbiscuit/atelier-team** · [Atelier Team](https://github.com/Fishbiscuit/atelier-team/tree/eca70fc5590c7ac2e258c8e85fa3259c70712dd0) `fishbiscuit.studio`
+- **fmeiraf/pi-roam-session-kit** · [Session Kit](https://github.com/fmeiraf/pi-roam-session-kit/tree/efd0711e210b27331434d686d508d76e3ffdb7cb) `fmeira.panefocus`
+- **fmeiraf/sniproam** · [SnipRoam](https://github.com/fmeiraf/sniproam/tree/b1ba14a33dc93c44066243c2c7cd684b8b8a41d2) `sniproam.session`
+- **followdeKlerk/pi-roam-marketplace** · [Marketplace](https://github.com/followdeKlerk/pi-roam-marketplace/tree/623502dcea96ba8fd1105e839d415e1518e42106) `ndk.marketplace`
+- **forge-z/pi-roam-apps** · 15 plugins
+  - [Browser](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/browser) `forge.browser`
+  - [Exa](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/exa) `forge.exa`
+  - [Logins](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/logins) `forge.logins`
+  - [Pi Backups](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/backups) `forge.backups`
+  - [Pi Fallback](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/fallback) `forge.fallback`
+  - [Pi Goals](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/goals) `forge.goals`
+  - [Pi Memory](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/memory) `forge.memory`
+  - [Pi Office](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/office) `forge.office`
+  - [Pi Proactive](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/proactive) `forge.proactive`
+  - [Pi Scheduler](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/scheduler) `forge.scheduler`
+  - [Pi Telegram](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/telegram) `forge.telegram`
+  - [Pi Usage](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/usage) `forge.usage`
+  - [Pi Voice](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/voice) `forge.voice`
+  - [Tasks](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/tasks) `forge.tasks`
+  - [Token Speed](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/token-speed) `forge.token-speed`
+- **frostyard/roam-incus** · [Incus instances](https://github.com/frostyard/roam-incus/tree/e03d790f0de3d927c3d7dedcd0d8a716f3980501) `bjk.incus`
+- **fu5ha/pi-roam-web-access** · [Web access](https://github.com/fu5ha/pi-roam-web-access/tree/0c8560370f1c606794f433d667a84b879e72a45a) `fu5ha.web-access`
+
+### G
+
+- **gdezan/pi-gd** · 10 plugins
+  - [Antigravity](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/antigravity) `gdezan.antigravity`
+  - [Commits](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/commits) `gdezan.commits`
+  - [Compaction](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/compaction) `gdezan.compaction`
+  - [gd-ui](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/gd-ui) `gdezan.gd-ui`
+  - [Orchestrate](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/orchestrate) `gdezan.orchestrate`
+  - [Provider usage](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/provider-usage) `gdezan.provider-usage`
+  - [Questions](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/questions) `gdezan.questions`
+  - [Subagent threads](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/subagent-threads) `gdezan.subagent-threads`
+  - [Text generator](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/text-generator) `gdezan.text-generator`
+  - [Web search](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/web-search) `gdezan.web-search`
+- **geminixiang/pi-roam-plugins** · 7 plugins
+  - [ACP agents](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-acp) `geminixiang.acp`
+  - [Connectors](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-connectors) `geminixiang.connectors`
+  - [Dictation](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-dictation) `geminixiang.dictation`
+  - [IME Enter](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-ime) `geminixiang.ime`
+  - [Inbox](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-inbox) `geminixiang.inbox`
+  - [Mochi](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-mochi) `geminixiang.mochi`
+  - [Web Search](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-web-search) `geminixiang.websearch`
+- **geronimi73/pi-roam-ds-tools** · [DeepSeek Web](https://github.com/geronimi73/pi-roam-ds-tools/tree/57a5927250ba1c2d99c5263591577cbed3489d5b) `geronimo.deepseek-web`
+- **GholesrolK/pi-marbat** · [Marbat](https://github.com/GholesrolK/pi-marbat/tree/ad8ab77d0e17948c13accaba20d513471f88d1ee) `marbat`
+- **giuseppeg/pi-continuo** · 10 plugins
+  - [continuo](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/core) `continuo.core`
+  - [continuo answers](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/answers) `continuo.answers`
+  - [continuo chime](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/chime) `continuo.chime`
+  - [continuo comments](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/comments) `continuo.comments`
+  - [continuo picker](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/picker) `continuo.picker`
+  - [continuo presets](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/presets) `continuo.presets`
+  - [continuo sidebar](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/sidebar) `continuo.sidebar`
+  - [continuo tour](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/tour) `continuo.tour`
+  - [continuo UI](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/ui) `continuo.ui`
+  - [continuo web fetch](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/web-fetch) `continuo.web-fetch`
+- **globo-gobo-99/bottle-buddy** · [Bottle-Buddy](https://github.com/globo-gobo-99/bottle-buddy/tree/d21108b38a6e8b1ba8aed19322d6793838f9e653) `bottle.buddy`
+- **globo-gobo-99/bottle-chat** · [Bottle-Chat](https://github.com/globo-gobo-99/bottle-chat/tree/6dcf3abcfa6ac435aa52ab71b8abed8eabe87726) `bottle.chat`
+- **globo-gobo-99/bottle-obsidian** · [Bottle-Obsidian](https://github.com/globo-gobo-99/bottle-obsidian/tree/329a99ac4c8f7851477150d60f06063e9f86d672) `bottle.obsidian`
+- **globo-gobo-99/bottle-voice** · [Bottle-Voice](https://github.com/globo-gobo-99/bottle-voice/tree/84b8f8d39471c36e4919da9187f118616ecb8b6e) `bottle.voice`
+- **globo-gobo-99/roam-tty** · [Roam TTY](https://github.com/globo-gobo-99/roam-tty/tree/965a1fdeeddbbaf8f8d0b86de7217b2f7c0b628f) `roam.tty`
+- **grigio/donsetch-pi-roam** · [DonSeTch Tools](https://github.com/grigio/donsetch-pi-roam/tree/3d744baff8d09dde59d5e42f1a9f0ce91ed3e5b0) `donsetch.tools`
+- **grigio/yextractor-pi-roam** · [YExtractor](https://github.com/grigio/yextractor-pi-roam/tree/610c772aad67942e91e27f80a470abead468e962) `yextractor`
+- **gtrabanco/pi-roam-nan-harness** · [NaN provider](https://github.com/gtrabanco/pi-roam-nan-harness/tree/e52370b14b693e52a51af3517f655f82706579e1) `gtrabanco.nan`
+- **gvanderclay/pi-agy-acp** · [Antigravity (ACP)](https://github.com/gvanderclay/pi-agy-acp/tree/e94e0b1e17bbb57b767d5632bb64b2e3af170526/roam) `gvanderclay.agy`
+
+### H
+
+- **HannesOberreiter/pi-roam-mcp-inspector** · [MCP Inspector](https://github.com/HannesOberreiter/pi-roam-mcp-inspector/tree/d58d979d3fc418fde5ffee3934f5f3178ff588b1) `hannesoberreiter.mcp-inspector`
+- **hashnbash/pi-roam** · [Pi Roam Owl](https://github.com/hashnbash/pi-roam/tree/b65b8e0edb86fcc0376789461cff2eacd93ada49/extensions/owl) `hashnbash.pi-roam-owl`
+- **haytham818/pi-roam-plugins** · 6 plugins
+  - [Roam Artideck](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/archive/roam-artideck) `roam.artideck`
+  - [Roam Ask](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/packages/roam-ask) `roam.ask`
+  - [Roam Auto Name](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/packages/roam-autoname) `roam.autoname`
+  - [Roam Quota](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/archive/roam-quota) `roam.quota`
+  - [Roam Todos](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/archive/roam-todos) `roam.todos`
+  - [Roam Web Search](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/packages/roam-websearch) `roam.websearch`
+- **HazAT/pi-roam-plugins** · 2 plugins
+  - [Claude Code](https://github.com/HazAT/pi-roam-plugins/tree/1c7863b8496856e897c82f75118e88d43450de8e/plugins/claude-code) `ultimate.claude-code`
+  - [Reader mode](https://github.com/HazAT/pi-roam-plugins/tree/1c7863b8496856e897c82f75118e88d43450de8e/plugins/reader) `ultimate.reader`
+- **henn1001/pi-roam-stuff** · 5 plugins
+  - [App launcher](https://github.com/henn1001/pi-roam-stuff/tree/e262acbbdeb13157d4bfc99204e2a2b5131f9669/packages/app-launcher) `henn1001.app-launcher`
+  - [Context reset](https://github.com/henn1001/pi-roam-stuff/tree/e262acbbdeb13157d4bfc99204e2a2b5131f9669/packages/context-reset) `henn1001.context-reset`
+  - [Quote reply](https://github.com/henn1001/pi-roam-stuff/tree/e262acbbdeb13157d4bfc99204e2a2b5131f9669/packages/quote-reply) `henn1001.quote-reply`
+  - [Roam Control](https://github.com/henn1001/pi-roam-stuff/tree/e262acbbdeb13157d4bfc99204e2a2b5131f9669/packages/roam-control) `henn1001.roam-control`
+  - [Session Automation](https://github.com/henn1001/pi-roam-stuff/tree/e262acbbdeb13157d4bfc99204e2a2b5131f9669/packages/session-automation) `henn1001.session-automation`
+- **heyhuynhgiabuu/pi-search** · [Web search](https://github.com/heyhuynhgiabuu/pi-search/tree/8dec5f3be8a1a0d488df70dc344607bd179a1ebe/roam) `work.search`
+- **hjanuschka/pi-roam-multi-pass** · [Multi-Pass](https://github.com/hjanuschka/pi-roam-multi-pass/tree/2cf258df1ee27ac9cee0703d4b0e1dd9bc588976) `hjanuschka.multi-pass`
+- **huaxel/agentq** · [AgentQ](https://github.com/huaxel/agentq/tree/8d4d43d1823e4ee4e79682ca8ceb554c0850d60c/roam-plugin) `local.agentq`
+- **huaxel/dotfiles** · 16 plugins
+  - [Antigravity provider](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/antigravity) `local.antigravity`
+  - [APPEND_SYSTEM.md](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/append-system) `local.append-system`
+  - [Blended model pools](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/blended-providers) `local.blended`
+  - [Claude Code provider](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/claude-code) `local.claude-code`
+  - [Context extras](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/context-extras) `local.context-extras`
+  - [Git guard](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/git-guard) `local.git-guard`
+  - [Go-on auto mode](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/go-on) `local.go-on`
+  - [Graphs](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/graphs) `local.graphs`
+  - [Llama.cpp routers](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/llama-servers) `local.llama-servers`
+  - [Memory](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/memory) `local.memory`
+  - [Mistral Vibe provider](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/vibe) `local.vibe`
+  - [OpenDesign Router](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/opendesign) `local.opendesign`
+  - [Skills drift](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/skills-drift) `local.skills-drift`
+  - [Tailnet host](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/tailnet-host) `local.tailnet-host`
+  - [Todos](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/todos) `local.todos`
+  - [Web access](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/web) `local.web`
+
+### I
+
+- **idle-builders/pi-roam-review** · [Review](https://github.com/idle-builders/pi-roam-review/tree/cc0aa8bdfbb1a5fbe121acd3fd78683848ab167b) `idle.review`
+- **idle-builders/pi-roam-t3** · [T3 Code connector](https://github.com/idle-builders/pi-roam-t3/tree/5831ce28b06375066be67be94989f89d83cc6b09) `idle.t3`
+- **IgorWarzocha/howaboua-agent-stuff** · 24 plugins
+  - [Ask](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/ask) `howaboua.ask`
+  - [Bots](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/bots) `howaboua.bots`
+  - [Browser](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/browser) `howaboua.browser`
+  - [Cards](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/cards) `howaboua.cards`
+  - [ChatGPT Sites](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/chatgpt-sites) `howaboua.sites`
+  - [Codex Audiogen](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/codex-audiogen) `howaboua.audiogen`
+  - [Codex Web Run](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/codex-web-run) `howaboua.web`
+  - [Comms](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/agent-comms) `howaboua.comms`
+  - [Disca](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/disca) `howaboua.disca`
+  - [GitHub Watch](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/github-watch) `howaboua.github-watch`
+  - [Grok Tools](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/grok-tools) `howaboua.grok-tools`
+  - [Guardian](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/guardian) `howaboua.guardian`
+  - [Guests](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/guests) `howaboua.guests`
+  - [Howaboua Codex](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/codex-provider) `howaboua.openai-responses`
+  - [Howaboua Google](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/google-interactions-provider-beta) `howaboua.google-interactions`
+  - [Imagegen](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/codex-imagegen) `howaboua.imagegen`
+  - [Live Voice](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/live-voice) `howaboua.live-voice`
+  - [MCP](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/mcp) `howaboua.mcp`
+  - [Nested AGENTS.md](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/subdir-agents) `howaboua.nested-agents-md`
+  - [PCC](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/codex-conversion) `howaboua.pcc`
+  - [Reactions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/reactions) `howaboua.reactions`
+  - [Routines](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/routines) `howaboua.routines`
+  - [Skills](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/better-skills-tool) `howaboua.skills`
+  - [Suggestions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/suggestions) `howaboua.suggestions`
+- **IliaFF/my_pi_roam** · 8 plugins
+  - [Algo Visualizer](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/algo-visualizer) `my-pi-roam.algo`
+  - [Codex Usage](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/codex-usage) `local.codex-usage`
+  - [Codex Web Search](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/codex-search) `my-pi-roam.codex-search`
+  - [Compute Jobs](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/compute-jobs) `local.computejobs`
+  - [Context Fold](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/context-fold) `local.contextfold`
+  - [Host Load](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/host-load) `local.hostload`
+  - [OpenRouter Providers](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/openrouter-providers) `local.openrouter-providers`
+  - [Token Speed](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/token-speed) `local.tokenspeed`
+- **introspection-org/recipes** · [Recipes](https://github.com/introspection-org/recipes/tree/fdb953a9b8a802a60beb70711f1eb8c0a02bdc46/src/roam/plugin) `introspection.recipes`
+- **ipfans/pi-roam-cliproxyapi-provider** · [pi-roam-cliproxyapi-provider](https://github.com/ipfans/pi-roam-cliproxyapi-provider/tree/2ec81f101de7d07ef905b08a1d522f454871ba33) `com.acgso.cliproxyapi`
+- **irfansofyana/my-pi-roam** · 5 plugins
+  - [Learned skills](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/learned-skills) `learned-skills`
+  - [Memory](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/memory) `memory`
+  - [Mermaid Studio](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/mermaid-studio) `mermaid-studio`
+  - [Threads](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/threads) `threads`
+  - [Web tools](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/web-tools) `web-tools`
+- **IsroilovA/pi-switchboard** · [Pi Switchboard](https://github.com/IsroilovA/pi-switchboard/tree/5046a3361fb08991e583a8dfd989f422b1c8ed1a) `aisroilov.switchboard`
+- **itlantu/pi-roam-cost** · [Pi Roam Cost](https://github.com/itlantu/pi-roam-cost/tree/69dc0e66e0e0dbbf7fd3110935a90f80f1667448) `pi-roam-cost`
+- **itsaxon/pi-roam-tailscale** · [Tailscale](https://github.com/itsaxon/pi-roam-tailscale/tree/9955d9c8f17b79a0202f7c5e41384d110fd28166) `itsaxon.tailscale`
+
+### J
+
+- **jal-co/pi-roam-spotify** · [SpotiPi](https://github.com/jal-co/pi-roam-spotify/tree/7190e05700bc60169629c7fd34517b231640c525) `jalco.spotify`
+- **jal-co/pi-roam-stuff** · 13 plugins
+  - [Agent messages](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/agent-messages) `jalco.agent-messages`
+  - [Ask](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/ask) `jalco.ask`
+  - [Autocompact](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/autocompact) `pi-roam-context-autocompact`
+  - [Claude (pool)](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/claude-pool) `jalco.claude-pool`
+  - [Close tab](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/close-tab) `jalco.close-tab`
+  - [Command](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/command) `jalco.command`
+  - [Desktop alerts](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/alerts) `jalco.alerts`
+  - [GitHub](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/github) `atlas.github`
+  - [Guardrails](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/guardrails) `jalco.guardrails`
+  - [Hide secrets](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/hide-secrets) `jalco.hide-secrets`
+  - [jalco-sidebar](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/jalco-sidebar) `jalco.sidebar`
+  - [Pierre Dark](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/pierre-theme) `jalco.pierre`
+  - [Roam Secrets](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/roam-secrets) `roam.secrets`
+- **jalaxy33/pi-roam-dotfiles** · 2 plugins
+  - [CLIProxyAPI](https://github.com/jalaxy33/pi-roam-dotfiles/tree/3b7d0239fa8205ec8ceea3d7469261aaa93cdfc73483e78fd1a9327aa431dfea/server/default/plugins/cliproxyapi) `cliproxyapi`
+  - [Web tools](https://github.com/jalaxy33/pi-roam-dotfiles/tree/3b7d0239fa8205ec8ceea3d7469261aaa93cdfc73483e78fd1a9327aa431dfea/server/default/plugins/web) `web`
+- **jan-bures/pi-roam-plugins** · 12 plugins
+  - [Alerts](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/alerts/plugin) `local.alerts`
+  - [Browser](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/browser/plugin) `local.browser`
+  - [Dictation](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/dictation/plugin) `local.dictation`
+  - [Early compaction](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/compaction/plugin) `local.compaction`
+  - [Mac Studio](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/mac-studio/plugin) `local.macstudio`
+  - [MCP events](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/mcp-events/plugin) `local.mcp-events`
+  - [Schedules](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/schedules/plugin) `local.schedules`
+  - [Secret requests](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/secrets/plugin) `local.secrets`
+  - [Session details](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/details/plugin) `local.details`
+  - [Side chats](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/side-chat/plugin) `local.side-chat`
+  - [Usage](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/usage/plugin) `local.usage`
+  - [Voice calls](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/voice/plugin) `local.voice`
+- **jellli/antigravity.acp** · [Antigravity ACP](https://github.com/jellli/antigravity.acp/tree/62045c238d2044cffa24e7c37ad544a091eba623) `antigravity.acp`
+- **jellypapi/agent-simulator** · [Agent Simulator](https://github.com/jellypapi/agent-simulator/tree/562ac96420928552047707083a2bdbf993fe98b9) `ruah.simulator`
+- **jellypapi/pi-roam-compaction-fix** · [Compaction fix](https://github.com/jellypapi/pi-roam-compaction-fix/tree/9a1aed6db2b1f10f1bcb7133c281790835ecc651) `ruah.compaction`
+- **jerrywu001/pi-roam-plugins** · [Conversation Toolkit](https://github.com/jerrywu001/pi-roam-plugins/tree/76a2d2b8866ce7dd06be300be500c906b7043cc6/packages/conversation-nav) `wuchao.conversation-nav`
+- **JLDynamics/intelligent-ui-plugin** · [Intelligent UI](https://github.com/JLDynamics/intelligent-ui-plugin/tree/32b7cc53ac08bdb79eac29a3479e7770fe0646db) `kai.intelligent-ui`
+- **jluzny/pi-roam-plugins** · 3 plugins
+  - [Agent switcher](https://github.com/jluzny/pi-roam-plugins/tree/c0e6500f66dd6e652b4e06dad811954a1bfa22b5/switcher/plugin) `local.switcher`
+  - [Maki memory](https://github.com/jluzny/pi-roam-plugins/tree/c0e6500f66dd6e652b4e06dad811954a1bfa22b5/maki-memory/plugin) `maki.memory`
+  - [Roadmap and OpenSpec](https://github.com/jluzny/pi-roam-plugins/tree/c0e6500f66dd6e652b4e06dad811954a1bfa22b5/roadmap/plugin) `jiri.roadmap`
+- **JohnnyTheTank/pi-offload** · [Offload](https://github.com/JohnnyTheTank/pi-offload/tree/4a5aa097bdb438799c2235ccc77c170421268aa5/roam) `offload.tasks`
+- **jomcgi-org/homelab** · [Authentik Edge Sign-In](https://github.com/jomcgi-org/homelab/tree/f9ea56e0bf5c125e0673300c2a9d5fa5f16482e0/projects/roam/plugins/homelab-edgeauth) `homelab.edgeauth`
+- **jonathan-s/pi-roam-neuralwatt** · [Neuralwatt](https://github.com/jonathan-s/pi-roam-neuralwatt/tree/5f2f3c041db5355dc8a75d5989d977029df9bbb7) `meridian.neuralwatt`
+- **JupiterD/pi-roam-guard** · [Guard](https://github.com/JupiterD/pi-roam-guard/tree/5019a22e0994a93e616c86374e498ee181c57662) `roam.guard`
+- **JupiterD/pi-roam-mcp-better** · [MCP Better](https://github.com/JupiterD/pi-roam-mcp-better/tree/cf98ee5175d55736138c51b9036ba6f32aaa74f5) `jupiterd.mcpbetter`
+- **justmytwospence/pifi** · [PiFi session visibility](https://github.com/justmytwospence/pifi/tree/0b3cf0dd9284d0c8838c3d376db6a52487188fa1/modules/roam) `pifi.sessions`
+
+### K
+
+- **Kadomis/pi-edit-message** · [Edit Message](https://github.com/Kadomis/pi-edit-message/tree/afd35966c329379929789492ef9b5ebad8ded0ee) `syzygy.edit-message`
+- **Kadomis/pi-roam-speak-to-window** · [Speak to Window](https://github.com/Kadomis/pi-roam-speak-to-window/tree/c5bd1bb3546e8c1796a91720be17e39c8c99b3ae) `syzygy.speak-to-window`
+- **kapdon/pi-roam-stats** · [Pi Roam Stats](https://github.com/kapdon/pi-roam-stats/tree/fdf087776d23a36beee36786ab090a93a58973fe) `nexus.piroamstats`
+- **kostasxyz/pi-roam-lanes** · [Lanes](https://github.com/kostasxyz/pi-roam-lanes/tree/a53fd22124dd1b51abcfc05842b83be2d3ec7c40) `skapator.lanes`
+- **kostasxyz/pi-roam-table-actions** · [Table actions](https://github.com/kostasxyz/pi-roam-table-actions/tree/80dd372df20b588eb31ca5810c1b8084baa364e4) `skapator.tables`
+- **KthKuang/pi-roam-delegates** · [Delegates](https://github.com/KthKuang/pi-roam-delegates/tree/69454bfecd07c6f3578d285c74e15d3709368600) `kthkuang.delegates`
+
+### L
+
+- **lanquarden/manolo** · 7 plugins
+  - [Household](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/household/plugin) `manolo.household`
+  - [Identity household](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/identity/household) `manolo.identity.household`
+  - [Manolo](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/assistant/plugin) `manolo.assistant`
+  - [Manolo administrator sign-in](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/identity/admin) `manolo.admin`
+  - [Manolo Decisions](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/decisions/plugin) `manolo.decisions`
+  - [Manolo Home](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/home/plugin) `manolo.home`
+  - [Manolo Updates](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/updates/operator-plugin) `manolo.updates`
+- **larrying/pi-roam** · 2 plugins
+  - [Owner password login](https://github.com/larrying/pi-roam/tree/920306a0bf053dcdd6d1c2d523db0be17b040ef0/plugins/owner-login) `owner.login`
+  - [Roam Tasks](https://github.com/larrying/pi-roam/tree/920306a0bf053dcdd6d1c2d523db0be17b040ef0/plugins/roam-task) `roam.task`
+- **Lightbridge-KS/pi-soft-ui** · [Soft UI](https://github.com/Lightbridge-KS/pi-soft-ui/tree/f150006ec6bea2b77b38705c371bbc606908d966) `kittipos.soft-ui`
+- **lihuibit/pi-roam-workbench** · [Workbench](https://github.com/lihuibit/pi-roam-workbench/tree/78077a8ffcdd9313dd265aa15e4f790747f36d05/plugins/workbench) `lihui.workbench`
+- **limouren/pi-roam-linear** · [Linear theme](https://github.com/limouren/pi-roam-linear/tree/27b07904e5f21bcbeb3c70bb0fd50d243917df16) `limouren.linear`
+- **LittleJianCH/pi-nvim** · [Neovim](https://github.com/LittleJianCH/pi-nvim/tree/1ac22933d6266eb690b6bb195825d0fb69b30c68) `pinvim.editor`
+- **LJimmy9/agent-extensions** · 11 plugins
+  - [Autocompact](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/autocompact) `jl.autocompact`
+  - [Background bash](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/background-bash) `jl.background-bash`
+  - [Clear context](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/clear) `jl.clear`
+  - [Container](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/container) `jl.container`
+  - [Model viewer](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/model-viewer) `jl.model-viewer`
+  - [Neovim](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/neovim) `jl.neovim`
+  - [Phone keyboard](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/resume-keyboard) `jl.resume-keyboard`
+  - [Quote selection](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/quote-selection) `jl.quote-selection`
+  - [Session shortcuts](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/session-keys) `jl.session-keys`
+  - [Swipe up for sessions](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/swipe-up) `jl.swipe-up`
+  - [Turn review](https://github.com/LJimmy9/agent-extensions/tree/9c7980d44edaac231286bb5d31978e80f0e63299/pi-roam/turn-review) `jl.turn-review`
+- **luongnv89/pi-roam-plugins** · 5 plugins
+  - [GitHub](https://github.com/luongnv89/pi-roam-plugins/tree/3ead49b8838d6e0c3fc63b88bdf6f4f83f52c9ce/plugins/github) `luongnv89.github`
+  - [mcc usage](https://github.com/luongnv89/pi-roam-plugins/tree/3ead49b8838d6e0c3fc63b88bdf6f4f83f52c9ce/plugins/mcc) `luongnv89.mcc`
+  - [Own server](https://github.com/luongnv89/pi-roam-plugins/tree/3ead49b8838d6e0c3fc63b88bdf6f4f83f52c9ce/plugins/own-server) `luongnv89.own-server`
+  - [Statusline](https://github.com/luongnv89/pi-roam-plugins/tree/3ead49b8838d6e0c3fc63b88bdf6f4f83f52c9ce/plugins/statusline) `luongnv89.statusline`
+  - [Themes](https://github.com/luongnv89/pi-roam-plugins/tree/3ead49b8838d6e0c3fc63b88bdf6f4f83f52c9ce/plugins/themes) `luongnv89.themes`
+- **lusor-ai/lusor** · [Lusor Phone Use](https://github.com/lusor-ai/lusor/tree/6f40fa87b7c6d0206a434eeedecca170869d7be6/packages/pi/roam) `lusor.phone-use`
+- **lutfi238/pi-workbuddy** · [WorkBuddy AI](https://github.com/lutfi238/pi-workbuddy/tree/3370d2105ea421f7b3afd7f75b63238349cc028c/roam) `lutfi238.workbuddy`
+- **lutfikeskin/pi-roam-notebook** · [Notebook Studio](https://github.com/lutfikeskin/pi-roam-notebook/tree/4ac0382a4c8ad2e44c04cabcb01d227827c76504) `local.notebook`
+
+### M
+
+- **M12REDX/pi-qwenwork-connect** · [QwenWork Connect](https://github.com/M12REDX/pi-qwenwork-connect/tree/e4705ef50e62c82007c7bc6d3f5bdea479b1ad7d) `qwenwork.connect`
+- **M12REDX/pi-task-board** · [任务看板](https://github.com/M12REDX/pi-task-board/tree/9f147be89004f28c75eecb78ab063c2c1d17e2f5) `kagi.task-board`
+- **madearga/pikuka-plugins** · 3 plugins
+  - [Pikuka Memory](https://github.com/madearga/pikuka-plugins/tree/3dd6b1259470545eb850e2eff9e973da7d39f29a/plugins/memory) `pikuka.memory`
+  - [Scheduler](https://github.com/madearga/pikuka-plugins/tree/3dd6b1259470545eb850e2eff9e973da7d39f29a/plugins/scheduler) `pikuka.scheduler`
+  - [Team Orchestrator](https://github.com/madearga/pikuka-plugins/tree/3dd6b1259470545eb850e2eff9e973da7d39f29a/plugins/teams) `pikuka.teams`
+- **markdlabrecque/pi-visualize** · [Visualize](https://github.com/markdlabrecque/pi-visualize/tree/41c0246653883fd47da56e37a4b8687086bb6a73) `mark.visualize`
+- **maurimura/pi-roam-extras** · 3 plugins
+  - [Projects first](https://github.com/maurimura/pi-roam-extras/tree/3282f6b2631a5cc94281adfa1e54e712237aa54a/plugins/projects-first) `m.projectsfirst`
+  - [Usage limits](https://github.com/maurimura/pi-roam-extras/tree/3282f6b2631a5cc94281adfa1e54e712237aa54a/plugins/usage) `m.usage`
+  - [Voice dictation](https://github.com/maurimura/pi-roam-extras/tree/3282f6b2631a5cc94281adfa1e54e712237aa54a/plugins/dictation) `m.dictation`
+- **maxdubrinsky/pi-extension-openshell** · [OpenShell](https://github.com/maxdubrinsky/pi-extension-openshell/tree/8bd3dba58e9562547587fcc5052b6508fb591077/roam) `maxdubrinsky.openshell`
+- **Mayhopar/i-need-to-pi** · 5 plugins
+  - [Agent Graph](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/graph) `local.graph`
+  - [Framelift](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/framelift) `local.frame`
+  - [Limits](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/limits) `local.limits`
+  - [Pipeline](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/pipeline) `local.pipeline`
+  - [Tasks](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/tasks) `local.tasks`
+- **Mayhopar/pi-roam-facelift** · [Paradev Facelift](https://github.com/Mayhopar/pi-roam-facelift/tree/2e72eaebb57f916cf506c319185856a07875259c) `local.facelift`
+- **Mayhopar/pi-roam-spaces** · [Spaces](https://github.com/Mayhopar/pi-roam-spaces/tree/3ed2bff10709e17559aabca9ef262abb117eb3d3) `local.spaces`
+- **MBemera/oneg** · [oneg Studio](https://github.com/MBemera/oneg/tree/b2a5c07b0eebbb6edc0c3fbdeb402ea5b3063091/roam) `oneg.studio`
+- **mertdeveci5/beautifulroam** · [Beautiful Roam](https://github.com/mertdeveci5/beautifulroam/tree/77a449b8f41bc306cfdf6a87cc7f8f6309e4e1f4) `mertdeveci.beautifulroam`
+- **mgratzer/forge** · [Forge](https://github.com/mgratzer/forge/tree/97085b5e19f376a4e84c5fcc0c7f4d7d41a87e6e/pi-roam) `mgratzer.forge`
+- **mgratzer/pi-roam-plugins** · [Pull request](https://github.com/mgratzer/pi-roam-plugins/tree/a1263e9974133ff7f2c31156cea0a2c56b8ee1be/plugins/pull-request) `mgratzer.pull-request`
+- **mharris717/pi-roam-plugins** · 8 plugins
+  - [AST-Grep](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/astgrep) `rcarmo.astgrep`
+  - [Autoresearch](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/autoresearch) `rcarmo.autoresearch`
+  - [Browser](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/browser) `rcarmo.browser`
+  - [Images](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/images) `rcarmo.images`
+  - [KeePass](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/keepass) `rcarmo.keepass`
+  - [Mail](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/mail) `rcarmo.mail`
+  - [Restic](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/restic) `rcarmo.restic`
+  - [Telegram](https://github.com/mharris717/pi-roam-plugins/tree/3474831a933f6872713a51558a84b1e0ecbc8e24/plugins/telegram) `rcarmo.telegram`
+- **michaelchiche/pi-roam-plugins** · 19 plugins
+  - [Automations](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/automations) `satochiche.automations`
+  - [Browser tab titles](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/tab-title) `satochiche.tabtitle`
+  - [Code and diffs](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/code-diff) `satochiche.diffs`
+  - [D2 diagrams](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/d2) `satochiche.d2`
+  - [Figma MCP](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/figma) `satochiche.figma`
+  - [Flint charts](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/flint) `satochiche.flint`
+  - [Follow-up](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/followup) `satochiche.followup`
+  - [Image annotations](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/annotations) `satochiche.annotations`
+  - [Inbox](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/inbox) `satochiche.inbox`
+  - [Inline visualizations](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/visualizations) `satochiche.visualizations`
+  - [Interactive choices](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/satochiche-ask) `satochiche.ask`
+  - [Model favorites](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/model-favorites) `satochiche.favorites`
+  - [Quote a reply](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/quote-selection) `satochiche.quote`
+  - [Readable Markdown](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/readable-markdown) `satochiche.readable-markdown`
+  - [Session activity](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/session-activity) `satochiche.activity`
+  - [Session dashboard](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/home-dashboard) `satochiche.home`
+  - [Session search](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/session-search) `satochiche.finder`
+  - [Session titles](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/thread-titles) `satochiche.titles`
+  - [Steering](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/force-steering) `satochiche.steering`
+- **mikeyobrien/megacook** · [Megacook](https://github.com/mikeyobrien/megacook/tree/93d63af5cca09d9e84a95444f6547f293307a536/pi-roam-plugin) `mobrienv.megacook`
+- **mikeyobrien/pi-token-gauge** · [Pi Token Gauge](https://github.com/mikeyobrien/pi-token-gauge/tree/2ec487be5d45953b4c42871d84db8e9575f8921f) `mikeyobrien.tokengauge`
+- **mimadiule/billion-context-pi-roam** · [Billion Context](https://github.com/mimadiule/billion-context-pi-roam/tree/a1dbecd4efa5e940357e08fee5ec40c501deecaf) `shin.billion-context`
+- **mimadiule/pi-roam-context-usage** · [Context Usage](https://github.com/mimadiule/pi-roam-context-usage/tree/6b0daf8ae87182fa4d354c31a98ca14ebba01465) `acme.context-usage`
+- **minhtri2710/bots-roam** · [Bots](https://github.com/minhtri2710/bots-roam/tree/2b6c90bce3a818dbd098f7d8c9cdec5a19bb2822) `beowulf.bots`
+- **minhtri2710/claude-code-roam** · [Claude Code](https://github.com/minhtri2710/claude-code-roam/tree/df74d44e470f59192635956caec31e3340d93b2b) `beowulf.claude-code`
+- **minhtri2710/config-roam** · [Skill search](https://github.com/minhtri2710/config-roam/tree/2df4eb9bc5691cefef9ef8830ad75192f952d3ea) `beowulf.config`
+- **minhtri2710/inbox-roam** · [Decision cards](https://github.com/minhtri2710/inbox-roam/tree/bfd503af60bd407c0eb3c4a56d830056c49b61a5) `beowulf.inbox`
+- **minhtri2710/lane-roam** · [Heavy lane](https://github.com/minhtri2710/lane-roam/tree/ff5b90115b9413ff4b756a53906ac3a4ec1f23da) `beowulf.lane`
+- **minhtri2710/orchestrator-roam** · [Orchestrator](https://github.com/minhtri2710/orchestrator-roam/tree/d8e43993a47d8b7e3ebbcc02c900b92813a03f8c) `beowulf.orchestrator`
+- **minhtri2710/pi-cli-config** · [Pi CLI config](https://github.com/minhtri2710/pi-cli-config/tree/f23342f0693657060709eee8770825131909a3e2) `beowulf.pi-cli-config`
+- **minhtri2710/schedule-roam** · [Schedule](https://github.com/minhtri2710/schedule-roam/tree/e9b7837261f4ed52944201ff193788c40d829c30) `beowulf.schedule`
+- **minhtri2710/swarm-roam** · [Swarm](https://github.com/minhtri2710/swarm-roam/tree/036751a4d8e5cb9ac1b38bee75b66b0fd25fb88b) `beowulf.swarm`
+- **minhtri2710/teamwork-roam** · [Teamwork](https://github.com/minhtri2710/teamwork-roam/tree/337f235775019ad081769770be942b588a6dcd02) `beowulf.teamwork`
+- **minhtri2710/utils-roam** · [Utils](https://github.com/minhtri2710/utils-roam/tree/ce4cb2c7a38545d7aea2a953abcba84f37966e6b) `beowulf.utils`
+- **MINTY1st/pi-roam-quota-bar** · [Quota Bar](https://github.com/MINTY1st/pi-roam-quota-bar/tree/48823650286932c9b5506cca21bc9232f40c6159) `minty.quota-bar`
+- **MINTY1st/pi-roam-work-hub** · [Work Hub](https://github.com/MINTY1st/pi-roam-work-hub/tree/0434c99cfc93be7965b45b784adc4c7e2e0c0cd0) `minty.work-hub`
+- **mitsuhiko/pi-bbc-micro** · [micro:bit](https://github.com/mitsuhiko/pi-bbc-micro/tree/f8e40e78242782b24035799066cdabc8cf1b1a8d) `mitsuhiko.microbit`
+- **mitsuhiko/pi-kanban-orchestrator** · [Kanbanestrator](https://github.com/mitsuhiko/pi-kanban-orchestrator/tree/4fc0b3dc5a110eaba3154d6c2347d80b537b671b) `mitsuhiko.kanbanestrator`
+- **modem-dev/boxery** · [Boxery status](https://github.com/modem-dev/boxery/tree/6af99758f38ae2323e3851a5a5cd413c168ae869/pi-roam) `modem.boxery`
+- **modem-dev/pi-roam-hunk** · [Hunk](https://github.com/modem-dev/pi-roam-hunk/tree/8cc00adb45be5ae08446ece12c10802ba5059887) `modem.hunk`
+- **moeghashim/tenpi** · 5 plugins
+  - [Tenpi](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/theme) `tenpi`
+  - [Tenpi Agents](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/agents) `tenpi.agents`
+  - [Tenpi Limits](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/limits) `tenpi.limits`
+  - [Tenpi Pick Up](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/pickup) `tenpi.pickup`
+  - [Tenpi Steady Scroll](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/scroll) `tenpi.scroll`
+- **monk3yd/pi-roam-calendar** · [Calendar](https://github.com/monk3yd/pi-roam-calendar/tree/2d3c40f48c1b0de5553173d86e06e4a7d7083cbf) `monk3yd.calendar`
+- **monk3yd/pi-roam-feed** · [Feed](https://github.com/monk3yd/pi-roam-feed/tree/35c19a425e0dff0d34853deb38a4bde2e9cfbb33) `raftel.feed`
+- **monk3yd/pi-roam-hq** · [HQ](https://github.com/monk3yd/pi-roam-hq/tree/68264a393b3a528650d9e3bed143ae8e2b6c7f1b) `monk3yd.hq`
+- **monk3yd/pi-roam-routines** · [Routines](https://github.com/monk3yd/pi-roam-routines/tree/6fd2c94af11d253f67c8ef715b1f693456360e8d) `raftel.routines`
+- **monk3yd/pi-roam-tasks** · [Tasks](https://github.com/monk3yd/pi-roam-tasks/tree/460ab019398128a95e42c163c17f050ea2fb1408) `monk3yd.tasks`
+- **moor84/pi-roam-linear** · [Linear](https://github.com/moor84/pi-roam-linear/tree/89687347b867e02d7a61e378baa4d4745e8f2731) `local.linear`
+- **moor84/pi-roam-server-pulse** · [Server Pulse](https://github.com/moor84/pi-roam-server-pulse/tree/a33e600406d691aef97ff7ccb37a8fe9614285d9) `local.server-pulse`
+- **Mt1Gr/agents-native-slopware** · 5 plugins
+  - [Archive on hover](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/hover-archive) `mtgr.hover-archive`
+  - [Double-at session picker](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/double-at) `mtgr.double-at`
+  - [Sidebar session navigation](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/session-nav) `mtgr.session-nav`
+  - [Skill Picker](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/skill-picker) `mtgr.skill-picker`
+  - [Slopware updater](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/slopware-updater) `mtgr.slopware-updater`
+- **MurphySunset/pi-subscriptions-quota** · [Subscriptions Quota](https://github.com/MurphySunset/pi-subscriptions-quota/tree/062023d6dfb17087eabad1e6481eed2f4fe07dd0/roam) `mourey.subscriptions-quota`
+- **musey168/pi-roam-plugins** · 4 plugins
+  - [pstack 路由](https://github.com/musey168/pi-roam-plugins/tree/7d83f708455f0f95a77da8d1640255eed1028e02/pi-roam-pstack) `musey.pstack`
+  - [中文语言包](https://github.com/musey168/pi-roam-plugins/tree/7d83f708455f0f95a77da8d1640255eed1028e02/pi-roam-zh) `musey.zh`
+  - [任务清单](https://github.com/musey168/pi-roam-plugins/tree/7d83f708455f0f95a77da8d1640255eed1028e02/pi-roam-tasks) `musey.tasks`
+  - [监控](https://github.com/musey168/pi-roam-plugins/tree/7d83f708455f0f95a77da8d1640255eed1028e02/pi-roam-monitor) `musey.monitor`
+- **mz2/pi-herdr** · [Herdr](https://github.com/mz2/pi-herdr/tree/35497e7cf13113d6a3ebe5f7e6d3b591c544dd0b) `mz2.herdr`
+
+### N
+
+- **nabajitb/pi-roam-mol-blender** · [Pi Roam MolBlender](https://github.com/nabajitb/pi-roam-mol-blender/tree/7bda74d3e8061ec463d017c2cbe954cb77327d15) `nabajitb.mol-blender`
+- **narkaTee/pi-roam-requesty** · [Requesty](https://github.com/narkaTee/pi-roam-requesty/tree/9975efe54bec305f640f8a58da03aed48d6be470) `narkatee.requesty`
+- **narumiruna/pi-roam-plugins** · 11 plugins
+  - [3D Model Viewer](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/model-viewer) `narumiruna.model-viewer`
+  - [Auto Title](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/auto-title) `narumiruna.auto-title`
+  - [Browser](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/browser) `narumiruna.browser`
+  - [Codex Voice](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/codex-voice) `narumiruna.codex-voice`
+  - [Fonts](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/fonts) `narumiruna.fonts`
+  - [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/github) `narumiruna.github`
+  - [Idea Picker](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/idea-picker) `narumiruna.idea-picker`
+  - [Share conversation](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/share) `narumiruna.share`
+  - [Side Chat](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/side-chat) `narumiruna.side-chat`
+  - [Slides](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/slides) `narumiruna.slides`
+  - [Usage](https://github.com/narumiruna/pi-roam-plugins/tree/7b39e896bc2aab87e64ce5e6a9589021704117dd/packages/usage) `narumiruna.usage`
+- **Narwhai/pi-roam-coro** · [Coro](https://github.com/Narwhai/pi-roam-coro/tree/d25ca56efe17d2a5c224d1af8ff2dfa2c2ea8632) `roman.coro`
+- **Narwhai/pi-roam-jj** · [JJ](https://github.com/Narwhai/pi-roam-jj/tree/cf55ce083483f7e7e0352395798bccbcece4680a) `roman.jj`
+- **Narwhai/pi-roam-local-preview** · [Local Preview](https://github.com/Narwhai/pi-roam-local-preview/tree/9d8c0e7d16992c008dcfa7192646dd69205e49be) `roman.local-preview`
+- **Narwhai/pi-roam-marginalia** · [Marginalia](https://github.com/Narwhai/pi-roam-marginalia/tree/fef802a4359bffab0b9cd93b76ab9f55048c0616) `roman.marginalia`
+- **Narwhai/pi-roam-themes** · [Themes](https://github.com/Narwhai/pi-roam-themes/tree/9b682035746683b7fa1bc5a66b97e895d4f94979) `roman.themes`
+- **Nebu1eto/choco-pi** · [choco-pi](https://github.com/Nebu1eto/choco-pi/tree/346751dda8f8b92f903583e8530a22b19b65bccc/packages/choco-pi-roam) `chocopi.roam`
+- **nelsonmilian/pi-jobs** · [Jobs](https://github.com/nelsonmilian/pi-jobs/tree/e5514fe4f1a4dce94e3c6e443037179a47e8e546/roam) `nmilian.jobs`
+- **nelsonmilian/pi-tps** · [TPS](https://github.com/nelsonmilian/pi-tps/tree/57d0ea7e5a71ee1150ad01147c1f2dec56d67934) `nmilian.tps`
+- **nesyeklaf/pi-roam-plugins** · 5 plugins
+  - [Copy session link](https://github.com/nesyeklaf/pi-roam-plugins/tree/3111c862fbc16e13cbece1ce7d44f372d659f26b/packages/session-link) `roamkit.session-link`
+  - [Edit Message](https://github.com/nesyeklaf/pi-roam-plugins/tree/3111c862fbc16e13cbece1ce7d44f372d659f26b/packages/edit-message) `roamkit.edit-message`
+  - [Fork from here](https://github.com/nesyeklaf/pi-roam-plugins/tree/3111c862fbc16e13cbece1ce7d44f372d659f26b/packages/fork) `roamkit.fork`
+  - [Model Picker](https://github.com/nesyeklaf/pi-roam-plugins/tree/3111c862fbc16e13cbece1ce7d44f372d659f26b/packages/model-picker) `roamkit.model-picker`
+  - [Workbench](https://github.com/nesyeklaf/pi-roam-plugins/tree/3111c862fbc16e13cbece1ce7d44f372d659f26b/packages/workbench) `roamkit.workbench`
+- **nguyenhoanrv/pi-roam-blog-lingo** · [Blog library](https://github.com/nguyenhoanrv/pi-roam-blog-lingo/tree/83a8385a4df22dda882278786a0839a68a149853) `hoan.blogs`
+- **nicabarnimble/pi-roam-otel** · [OpenTelemetry Traces](https://github.com/nicabarnimble/pi-roam-otel/tree/c27baab558805bce69d5393dcaa9e5ce58d7964b) `nicabar.otel`
+- **nickolaj-jepsen/agents** · [OpenID Connect sign-in](https://github.com/nickolaj-jepsen/agents/tree/e23f6f4d8e39dc110e72993c5c7c2693796693c6/roam/oidc) `fireproof.oidc`
+- **no-phux/phux** · [phux mail](https://github.com/no-phux/phux/tree/cb958c31aeae4f6795dae54ead89ff104b2f4caf/integrations/pi-roam) `phux.mail`
+- **nstfn/pi-roam-quota** · [Pi Roam Quota](https://github.com/nstfn/pi-roam-quota/tree/0fdaddb77e8cb3e460bf9a79646bc86e4823f1f3) `nstfn.quota`
+- **nufegia/pi-roam-ui-themes** · [UI Themes for Pi Roam](https://github.com/nufegia/pi-roam-ui-themes/tree/8f738abe9e37e9f6f40369f10172252562bd3a2e) `refined.appearance`
+- **nwyin/pi-roam-tiles** · [Tiles](https://github.com/nwyin/pi-roam-tiles/tree/0a2730d5729daff63077956604690068ce7ff858) `nwyin.tiles`
+
+### O
+
+- **oddship/pi-roam-plugins** · 3 plugins
+  - [GenUI](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.genui) `oddship.genui`
+  - [Reader](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.reader) `oddship.reader`
+  - [Scheduler](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.scheduler) `oddship.scheduler`
+- **olsonjj/roam-ollama-plugin** · [Ollama Cloud](https://github.com/olsonjj/roam-ollama-plugin/tree/63b9536bfcdfda68f640507e0650482bd3b220aa) `john.ollamacloud`
+- **omarjmh/afterlight** · [Afterlight](https://github.com/omarjmh/afterlight/tree/6888abb23969502512851d14bcc99c873d195e18) `afterlight.answers`
+- **openseek-x/Hooty** · [Hooty](https://github.com/openseek-x/Hooty/tree/777d6ad3163c8b0d5cb99247fbb90c021ad0aa89/plugins/hooty-ui) `hooty.ui`
+- **oscabriel/cairn** · 6 plugins
+  - [Budgets](https://github.com/oscabriel/cairn/tree/508cbdd6cf9732d8e1c081a98e1354f43ca4fabc/plugins/budgets) `cairn.budgets`
+  - [Claude](https://github.com/oscabriel/cairn/tree/508cbdd6cf9732d8e1c081a98e1354f43ca4fabc/plugins/claude) `cairn.claude`
+  - [Goals](https://github.com/oscabriel/cairn/tree/508cbdd6cf9732d8e1c081a98e1354f43ca4fabc/plugins/goals) `cairn.goals`
+  - [Notifications](https://github.com/oscabriel/cairn/tree/508cbdd6cf9732d8e1c081a98e1354f43ca4fabc/plugins/push) `cairn.push`
+  - [Permissions](https://github.com/oscabriel/cairn/tree/508cbdd6cf9732d8e1c081a98e1354f43ca4fabc/plugins/permissions) `cairn.permissions`
+  - [Schedules](https://github.com/oscabriel/cairn/tree/508cbdd6cf9732d8e1c081a98e1354f43ca4fabc/plugins/schedules) `cairn.schedules`
+
+### P
+
+- **pasevin/kurowire** · [Kurowire](https://github.com/pasevin/kurowire/tree/172c122bf8c05efb1aa15f1401f23339db09667b) `pasevin.kurowire`
+- **PedroKlein/pi-roam-plugins** · [Profiles and Workstreams](https://github.com/PedroKlein/pi-roam-plugins/tree/7107648532c6d412575b71b94e63e48950cb1fd6/plugins/places) `pedroklein.places`
+- **PosvdM/pi-endpoints** · [pi-endpoints](https://github.com/PosvdM/pi-endpoints/tree/82cfc9460c6c9a9ccc0e74bf023d84996f922f43/src/roam) `posvdm.endpoints`
+- **PosvdM/pi-roam-compaction-thresholds** · [Compaction Thresholds / 压缩阈值](https://github.com/PosvdM/pi-roam-compaction-thresholds/tree/52e3c8d65deb8ba162b03f9b7abc64422f32aa0e) `posvdm.compaction-thresholds`
+- **PosvdM/pi-roam-proxy** · [代理接管](https://github.com/PosvdM/pi-roam-proxy/tree/36bd7e7a21db63cc15266a5a28dd8f89d5819598) `posvdm.proxy`
+- **PosvdM/pi-roam-wakeup** · [会话唤醒](https://github.com/PosvdM/pi-roam-wakeup/tree/7536b95d00ac299426013c7db3e22348fd557252) `posvdm.wakeup`
+- **PosvdM/pi-roam-web-search** · [Provider Web Search / 供应商搜索](https://github.com/PosvdM/pi-roam-web-search/tree/b4054920c9ef338d55192c4c81e62496ff0d0fec) `posvdm.web-search`
+- **preetjdp/pi-roam-teenytiny** · [teenytiny](https://github.com/preetjdp/pi-roam-teenytiny/tree/5738db8232f684ab9d2d9567f0099bc4243d3f71/plugin) `teenytiny`
+- **PriNova/cua-driver** · [Computer Use](https://github.com/PriNova/cua-driver/tree/100552e914d7a683eaa4d8f7f258a7f600580e9f) `prinova.cua`
+- **PriNova/pi-github-tools** · [GitHub](https://github.com/PriNova/pi-github-tools/tree/46b482b0d16317961b802aa767e928de2da7ac8e) `prinova.github`
+- **prinpal/pi-roam-speedometer** · [Token Speedometer](https://github.com/prinpal/pi-roam-speedometer/tree/627d07b4b7d43031906bf190a04fe514cfd8e2e5) `prinpal.speedometer`
+- **psteinweber/pi-roam-wow-drop** · [Wow Drop](https://github.com/psteinweber/pi-roam-wow-drop/tree/a4cdb5af9011811771c232962dba60846c38bd66) `wow.drop`
+- **psteinweber/pi-roam-wow-inbox** · [Wow Inbox](https://github.com/psteinweber/pi-roam-wow-inbox/tree/9ee873b76f5186120e7f8a4709aa65b45c170323) `wow.inbox`
+- **psteinweber/pi-roam-wow-sidebar** · [Wow Sidebar](https://github.com/psteinweber/pi-roam-wow-sidebar/tree/a740376e9b671b8dbd7679c03af06a64e2b1c9a3) `wow.sidebar`
+- **PurpleMyst/pi-roam-mcp-server** · [Pi Roam MCP Server](https://github.com/PurpleMyst/pi-roam-mcp-server/tree/6a5b4186aea39d0320c0d1b7f12e3a30fa75002a) `purplemyst.mcp`
+- **pzyyll/pi-myagent** · 7 plugins
+  - [Ext Prompts](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/ext-prompts) `myroam.ext-prompts`
+  - [Ext Status](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/ext-status) `myroam.ext-status`
+  - [Ext Theme](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/ext-theme) `myroam.ext-theme`
+  - [NewAPI Gateway](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/newapi-provider) `myroam.newapi`
+  - [Usage bar](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/usage-bar) `myroam.usage-bar`
+  - [Web tools](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/web-tools) `myroam.web-tools`
+  - [xAI SuperGrok](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/xai-supergrok) `myroam.supergrok`
+
+### Q
+
+- **QuangThai/pi-roam-slack** · [Slack](https://github.com/QuangThai/pi-roam-slack/tree/36a59f012bd688ca2edf6e0653f7003fcaafc064) `piroam.slack`
+- **QuangThai/pi-roam-theme** · [Inkwell](https://github.com/QuangThai/pi-roam-theme/tree/b7ec7567d16a1852ec181a0f6c63a3e4ef78b6a7) `quangthai.theme`
+- **quisharoo/dibs** · [Dibs](https://github.com/quisharoo/dibs/tree/7dde90eefed0e90916e9103c52c84f4d11c04198/integrations/pi-roam) `quisharoo.dibs`
+
+### R
+
+- **ram4-dev/dino-ranking** · [Dino](https://github.com/ram4-dev/dino-ranking/tree/348cf1103197c54070b53bd9eea9efdf397ab1ee) `ram4.dino`
+- **ram4-dev/pi-roam-mobile** · [Mobile](https://github.com/ram4-dev/pi-roam-mobile/tree/14e5acf13b514bdc0eb6d630c1f2a10ed872347a/plugin) `ram4.mobile`
+- **ram4-dev/rstack-pi-roam-plugins** · 18 plugins
+  - [Agent access](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-agent-access) `ram4.agent-access`
+  - [Automations](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-automations) `ram4.automations`
+  - [Balancer](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-balancer) `ram4.balancer`
+  - [Collies](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-captains) `ram4.captains`
+  - [GitHub PRs](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-github-prs) `ram4.github-prs`
+  - [Harnesses](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-antigravity) `ram4.antigravity`
+  - [Inbox](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-inbox) `ram4.inbox`
+  - [Limits](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-limits) `ram4.limits`
+  - [Mail](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-mail) `ram4.mail`
+  - [Modelos por fecha](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-model-order) `local.model-order`
+  - [RAM4 look](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-ram4-look) `ram4.look`
+  - [Recordatorios](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-recordatorios) `ram4.reminders`
+  - [Side full screen](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-side-fullscreen) `ram4.side-fullscreen`
+  - [Verdicts](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-verdicts) `ram4.verdicts`
+  - [Visuals](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-visuals) `ram4.visuals`
+  - [WhatsApp](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-whatsapp) `ram4.whatsapp`
+  - [Working sessions](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-working-sessions) `r4code.working-sessions`
+  - [Workspaces](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-workspaces) `ram4.workspaces`
+- **rcarmo/pi-roam-plugins** · 18 plugins
+  - [Draw.io](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/drawio) `rcarmo.drawio`
+  - [Dream](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/dream) `rcarmo.dream`
+  - [Editor](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/editor) `rcarmo.editor`
+  - [Goals](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/goals) `rcarmo.goals`
+  - [Notify](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/notify) `rcarmo.notify`
+  - [Office](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/office) `rcarmo.office`
+  - [Plan](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/plan) `rcarmo.plan`
+  - [Portainer](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/portainer) `rcarmo.portainer`
+  - [PowerToys](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/powertoys) `rcarmo.powertoys`
+  - [Proxmox](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/proxmox) `rcarmo.proxmox`
+  - [Scheduler](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/scheduler) `rcarmo.scheduler`
+  - [Subscriptions](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/subscriptions) `rcarmo.subscriptions`
+  - [System Map](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/systemmap) `rcarmo.systemmap`
+  - [Telemetry](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/telemetry) `rcarmo.telemetry`
+  - [Themes](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/themes) `rcarmo.themes`
+  - [Usage](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/usage) `rcarmo.usage`
+  - [Viewer](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/viewer) `rcarmo.viewer`
+  - [Webterm](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/webterm) `rcarmo.webterm`
+- **rcarmo/pi-roam-sandbox** · [Sandbox gateway](https://github.com/rcarmo/pi-roam-sandbox/tree/47bfa9d141eba5ffeeaa0cad6d6fdc41c899ea75/sandbox) `rcarmo.sandbox`
+- **refparo/reverse-machines** · [Reverse Machines](https://github.com/refparo/reverse-machines/tree/6ba3bd97cc685275ec9489b6aa27b53f71807f9d2e9a026fc32500891faf67ea) `paro.reverse-machines`
+- **reta-ygs/pi-roam-cloudflare-access** · [Cloudflare Access](https://github.com/reta-ygs/pi-roam-cloudflare-access/tree/9b66e1598a29d2a57e47e7d48d1bc4d611925d6e) `reta.cloudflare`
+- **reta-ygs/pi-roam-plugins** · 2 plugins
+  - [App Library](https://github.com/reta-ygs/pi-roam-plugins/tree/0d37f194cbb72c5203a4bee4a5ac4ce8e6000891/plugins/home) `reta.home`
+  - [Knowledge](https://github.com/reta-ygs/pi-roam-plugins/tree/0d37f194cbb72c5203a4bee4a5ac4ce8e6000891/plugins/knowledge) `reta.knowledge`
+- **rgbkrk/pi-add-to-chat** · [Add to chat](https://github.com/rgbkrk/pi-add-to-chat/tree/26ab800afe5991d9e47585ff05b4c6e9c224d495) `rgbkrk.add-to-chat`
+- **rgbkrk/pi-plugins** · 3 plugins
+  - [Inline images](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/inline-images) `rgbkrk.inline-images`
+  - [Page Annotate](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/page-annotate) `rgbkrk.page-annotate`
+  - [Voice](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/voice) `rgbkrk.voice`
+- **rigelblu/pi-rbf** · [AGY (harness)](https://github.com/rigelblu/pi-rbf/tree/dab095d791f2ea56afc78a520b1cfea0f5a9d0a2/roam-plugins/rbf-agy) `rbf.agy`
+- **rikurb8/explainer** · [Explainer](https://github.com/rikurb8/explainer/tree/ff77a4127941af505f2287c4939d6b1531f6aa73) `goodrnd.explainer`
+- **riscdanger/hypercube** · [Hypercube machines](https://github.com/riscdanger/hypercube/tree/09560e2af9821d9cbb87891c62ea4c089ce2ddc7/schematics/pi) `autonaut.hypercube`
+- **rolandkakonyi/pi-roam-annotations** · [Pi Roam Annotations](https://github.com/rolandkakonyi/pi-roam-annotations/tree/de6724f265b8b78356628001bd195e1c0082f8eb) `rolandk.quote`
+- **rolandkakonyi/pi-roam-browser** · [Pi Roam Browser](https://github.com/rolandkakonyi/pi-roam-browser/tree/e20d0de51f4ef06b2c6a77f4a3df736497ad3ba9) `rolandkakonyi.browser`
+- **rolandkakonyi/pi-roam-device-link** · [Pi Roam Device Link](https://github.com/rolandkakonyi/pi-roam-device-link/tree/9d1e8092440ea125c14ec2756bec8039b70bd2b5) `rolandk.devicelink`
+- **rolandkakonyi/pi-roam-diff-support** · [Pi Roam Diff Support](https://github.com/rolandkakonyi/pi-roam-diff-support/tree/89a018ce967afb4309cba2899cf12f9b4f91048b) `rolandk.diffs`
+- **rolandkakonyi/pi-roam-inline-image** · [Inline images](https://github.com/rolandkakonyi/pi-roam-inline-image/tree/264ed5299aa20604a72d6cb101b9f3dbb2816514) `rolandk.pictures`
+- **rolandkakonyi/pi-roam-notifications** · [Pi Notifications](https://github.com/rolandkakonyi/pi-roam-notifications/tree/b0e0eff44f74e00a2a323b183ac75f19029ef26c/plugin) `rolandk.notifications`
+- **rolandkakonyi/pi-roam-quick-session** · [Quick session](https://github.com/rolandkakonyi/pi-roam-quick-session/tree/56800464021ba4e56e739394f595dec2e38bf76d) `rolandk.quickstart`
+- **rolandkakonyi/pi-roam-remote-sessions** · [Remote Sessions](https://github.com/rolandkakonyi/pi-roam-remote-sessions/tree/9453722453ada1df2dcccf122947e32b6827b79b) `rolandkakonyi.remotes`
+- **rolandkakonyi/pi-roam-terminal-plus** · [Terminal Plus](https://github.com/rolandkakonyi/pi-roam-terminal-plus/tree/1d043de8f817031b34744ece997e0c115734024c) `rolandkakonyi.terminalplus`
+- **rolandkakonyi/pi-roam-themes** · 2 plugins
+  - [Focus](https://github.com/rolandkakonyi/pi-roam-themes/tree/16a44102726f180ab9ebe726f540734288058be2/layouts/focus) `rolandk.focus`
+  - [Frost](https://github.com/rolandkakonyi/pi-roam-themes/tree/16a44102726f180ab9ebe726f540734288058be2/themes/frost) `rolandk.frost`
+- **ronsanzone/pi-roam-plugins** · 6 plugins
+  - [Home screen sign-in](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/homescreen) `ronsanzone.homescreen`
+  - [Project coordinator](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/projects) `ronsanzone.projects`
+  - [Reach](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/reach) `ronsanzone.reach`
+  - [Roam Themes](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/themes) `ronsanzone.themes`
+  - [tldraw boards](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/tldraw) `ronsanzone.tldraw`
+  - [Wake](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/wake) `ronsanzone.wake`
+- **rowantran/pi-extensions** · 2 plugins
+  - [Rowan's preferences](https://github.com/rowantran/pi-extensions/tree/0ea193567df422f6e666ce76398793769cdf831b/roam/personal) `rowan.personal`
+  - [Slack bot](https://github.com/rowantran/pi-extensions/tree/0ea193567df422f6e666ce76398793769cdf831b/roam/slack) `rowan.slack`
+- **rtpm/pi-roam-google-workspace-mcp** · [Google Workspace MCP](https://github.com/rtpm/pi-roam-google-workspace-mcp/tree/a4b78dd098a6002b599658cb8f230b778df4101c) `workspace.google`
+- **rtpm/pi-roam-omlx-provider** · [oMLX Provider for Pi Roam](https://github.com/rtpm/pi-roam-omlx-provider/tree/496b92874ad0f5722e0fa3711e52d2eba606d0d2) `modeldiscovery.openai`
+- **ruter/agent-profiles** · [Agent Profiles](https://github.com/ruter/agent-profiles/tree/4f608c7cd8836ac8759d221a533b170ad8f4fd35) `ruter.agent-profiles`
+- **ruter/pi-roam-plugins** · [Conversation Navigation](https://github.com/ruter/pi-roam-plugins/tree/3c0941184f6a82676af86c1cd1f580f2a273f446/packages/conversation-nav) `ruter.conversation-nav`
+- **ryg40/tenant-pi-roam-core** · 19 plugins
+  - [Agents of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-agents) `tenant.hc-agents`
+  - [Artifactr](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/artifacts) `tenant.artifacts`
+  - [Chat of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-chat) `tenant.hc-chat`
+  - [Configuratr](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/configuratr) `tenant.configuratr`
+  - [Files of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-files) `tenant.hc-files`
+  - [Machines of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-machines) `tenant.hc-machines`
+  - [Memory](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/memory) `tenant.memory`
+  - [Owner tasks](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/owner-tasks) `tenant.owner-tasks`
+  - [Owner's kit](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/kit) `tenant.kit`
+  - [Quota](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/quota) `tenant.quota`
+  - [Role models](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-roles) `tenant.hc-roles`
+  - [Start in hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-start) `tenant.hc-start`
+  - [Terminal of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-terminal) `tenant.hc-terminal`
+  - [Title bar](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/bar) `tenant.bar`
+  - [To-do](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/todos) `tenant.todos`
+  - [Torch Light](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/torch-light) `tenant.torch-light`
+  - [Travelr and Walkr](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/servr) `tenant.servr`
+  - [Window of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-window) `tenant.hc-window`
+  - [Worktrees](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/worktrees) `tenant.worktrees`
+
+### S
+
+- **sagmans/pi-roam-annotations** · [Annotations](https://github.com/sagmans/pi-roam-annotations/tree/0f0096c836c1f7c070e18c9774d623c6ef130a66) `sagmans.annotations`
+- **sagmans/pi-roam-autocompact** · [Auto-compact](https://github.com/sagmans/pi-roam-autocompact/tree/4d3f92867452756de3c0f6f5edfe80e50bc27d91) `sagmans.autocompact`
+- **sagmans/pi-roam-fullwidth** · [Full Width](https://github.com/sagmans/pi-roam-fullwidth/tree/ee1f36717f521d40434b83aee0979efc9526998a) `sagmans.fullwidth`
+- **sagmans/pi-roam-lookie** · [Lookie](https://github.com/sagmans/pi-roam-lookie/tree/8f608d36d15e5baf7ad8e380b8084827d286c066) `sagmans.lookie`
+- **sagmans/pi-roam-usage** · [Usage](https://github.com/sagmans/pi-roam-usage/tree/ce51077ce6b23b58c6d864c8f501f693e802a1ad) `sagmans.usage`
+- **sapihav/panes-focus** · [Panes — Focus](https://github.com/sapihav/panes-focus/tree/a2320bb5f78b4b64fc6c8135ad0359394ad195da) `panes.focus`
+- **Sawyer-Powell/systems** · 6 plugins
+  - [Automatic Session Names](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/session-names) `sawyer.session-names`
+  - [Live Voice](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/voice) `sawyer.voice`
+  - [nvimrpc](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/nvimrpc) `sawyer.nvimrpc`
+  - [Sign-in code](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/sign-in-code) `sawyer.sign-in-code`
+  - [UI Pass](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/ui-pass) `sawyer.ui-pass`
+  - [ytcurate](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/ytcurate) `sawyer.ytcurate`
+- **scnewma/pi-roam-plugins** · 3 plugins
+  - [Codex usage](https://github.com/scnewma/pi-roam-plugins/tree/f3aa581c9d538c9c9928a23646994e6b48796a65/codex-usage) `shaun.codex-usage`
+  - [Copy block](https://github.com/scnewma/pi-roam-plugins/tree/f3aa581c9d538c9c9928a23646994e6b48796a65/copy-block) `shaun.copy-block`
+  - [Mobile sign-in](https://github.com/scnewma/pi-roam-plugins/tree/f3aa581c9d538c9c9928a23646994e6b48796a65/mobile-sign-in) `shaun.mobile-sign-in`
+- **seanjin0513/pi-roam-web** · [Web Search & Fetch](https://github.com/seanjin0513/pi-roam-web/tree/ffaf900cf538121f5b852e914270e0faf1104ec0) `ssk.web`
+- **seongju0/pi-context** · [pi-context](https://github.com/seongju0/pi-context/tree/8b355ddc11922d27c457de014ec16b6a7122631a) `seongju.pi-context`
+- **seongju0/pi-kit** · [Pi Kit](https://github.com/seongju0/pi-kit/tree/94aae1ae51cf9bb3a156b78dc196aafe6181cdc9) `seongju.pi-kit`
+- **Serali-Nerri/Wryth** · [Wryth bot](https://github.com/Serali-Nerri/Wryth/tree/1f84902a0429a69272039971fc75303114af8f47) `thelya.wryth`
+- **shariqriazz/pi-roam-power-pack** · 6 plugins
+  - [Firecrawl web](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/firecrawl) `powerpack.firecrawl`
+  - [Fusion orchestration](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/fusion) `powerpack.fusion`
+  - [Media understanding](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/media) `powerpack.media`
+  - [Smart compaction](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/compaction) `powerpack.compaction`
+  - [Task list](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/tasks) `powerpack.tasks`
+  - [Web fetch](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/webfetch) `powerpack.webfetch`
+- **ShawnRong/pi-roam-workbench** · [Workbench](https://github.com/ShawnRong/pi-roam-workbench/tree/82d12e51e5fd2dac696ccf18b0fa72d328d2efc0) `workbench`
+- **silacode/pi-roam-memory** · [Pi Roam Memory](https://github.com/silacode/pi-roam-memory/tree/64805abe9a3dcba895f35e278c0974d04664f119) `silacode.memory`
+- **sinaptia/pi-roam-chat-annotations** · [Chat annotations](https://github.com/sinaptia/pi-roam-chat-annotations/tree/2f14d7c7ee457ea811948f97623898040cb211c8) `sinaptia.chat-annotations`
+- **sinlalune/on0ma** · [On0ma](https://github.com/sinlalune/on0ma/tree/d4e9b73b982f8991bfd458b511b73786845ca01b) `toure.on0ma`
+- **sinply/pi-roam-session-usage** · [Session Usage](https://github.com/sinply/pi-roam-session-usage/tree/e95c99a37dc230248281ad710a4efc619cad0b9c) `sinplyx.session-usage`
+- **skeltavik/harness-plugins** · 11 plugins
+  - [Ask User Question](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/ask-user-question) `skeltavik.questions`
+  - [Auto Title](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/auto-title) `skeltavik.autotitle`
+  - [Codex Compact](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/codex-compact) `skeltavik.codexcompact`
+  - [Codex Web Search](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/codex-web-search) `skeltavik.websearch`
+  - [Dynamic Context](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/dynamic-context) `skeltavik.context`
+  - [Goal](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/goal) `bram.goal`
+  - [Inline Screenshots](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/inline-screenshots) `skeltavik.screenshots`
+  - [Nerd Footer for Pi Roam](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/nerd-footer) `skeltavik.nerdfooter`
+  - [Next Prompt](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/next-prompt) `skeltavik.nextprompt`
+  - [Proton Pass](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/proton-pass) `skeltavik.protonpass`
+  - [Todos](https://github.com/skeltavik/harness-plugins/tree/51331e8b0d4a9b1ca5d3ef038e3a1c1df77db760/roam/todos) `skeltavik.todos`
+- **socaseinpoint/pi-roam-context-reminder** · [Context Reminder](https://github.com/socaseinpoint/pi-roam-context-reminder/tree/d22bf8e22e86a5e5d3ba7cef54e3f04877c0e706) `socaseinpoint.context-reminder`
+- **Soleone/gilt** · [Gilt Theme](https://github.com/Soleone/gilt/tree/6bd2dd48d2967b4dbf0316d4fd519042f8954d16/apps/pi-roam) `soleone.gilt-theme`
+- **Soleone/pi-roam-tasks** · [Tasks](https://github.com/Soleone/pi-roam-tasks/tree/05637f73cf5e2c1fcf1d0a8f413b2697a5eeb16a) `soleone.tasks`
+- **Soleone/pi-roam-token-cache-meter** · [Token Cache Meter](https://github.com/Soleone/pi-roam-token-cache-meter/tree/68a66060f8f2c6dd49adb4734df62dfe5e78ef07) `soleone.token-cache-meter`
+- **sonlndv/pi-roam-plugins** · [Generative UI](https://github.com/sonlndv/pi-roam-plugins/tree/4c2f6b38c9ab4131e81f424e76ad094f581ce2a9/genui) `son.genui`
+- **sotte/pi-roam-quote-selection** · [Quote Selection](https://github.com/sotte/pi-roam-quote-selection/tree/75b56e1adfd1074d2a61886bc7c031868e6681e0) `stefan.quote`
+- **souliane/pi-roam-factory** · 7 plugins
+  - [Ask with choices](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/inbox) `souliane.inbox`
+  - [Dictation](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/dictate) `souliane.dictate`
+  - [Factory](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/factory) `souliane.factory`
+  - [Loops](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/loops) `souliane.loops`
+  - [Phone](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/phone) `souliane.phone`
+  - [Status line](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/status) `souliane.status`
+  - [To-do list](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/todo) `souliane.todo`
+- **sounkou-bioinfo/pi-roam-quarto** · [Quarto Workbench](https://github.com/sounkou-bioinfo/pi-roam-quarto/tree/5062d0b29ab225819a010165a8487312ee84c306) `sounkou-bioinfo.quarto`
+- **srerickson/pi-roam-oidc** · [OpenID Connect](https://github.com/srerickson/pi-roam-oidc/tree/ee52c3177aeb611497670ca36977fc9c1da3bac69909eff7bd07dfca1061720e) `roam.oidc`
+- **sriramsme/dotfiles** · [Agent Office](https://github.com/sriramsme/dotfiles/tree/cec3b3c4b0fb4a26bfb58883df4c1ff591bc7fcc/pi/pi-roam/plugins/agent-office) `sri.agent-office`
+- **ssdiwu/magpie-agent-pi-roam** · [Roam Roles](https://github.com/ssdiwu/magpie-agent-pi-roam/tree/9e5c356fc63c4866bffdce699f60f19e774fcd8d/companion) `diwu.roam-roles`
+- **StevenWong12/pi-roam-quick-quote** · [Quick Quote](https://github.com/StevenWong12/pi-roam-quick-quote/tree/1a18db2432050ca34b80528c1ee4fec2275a3fb9) `quickquote.selection`
+- **stnly/pi-grok** · [pi-grok](https://github.com/stnly/pi-grok/tree/4dd3e9ab84ae9c0d5273ec96fbb1f61e31afa954) `pi-grok`
+- **stnly/pi-otel** · [pi-otel](https://github.com/stnly/pi-otel/tree/eb3ba74f18f0ec09c3fe0732ef312f3c9beae280) `pi-otel`
+- **sudoish/pi-ask** · [Questions](https://github.com/sudoish/pi-ask/tree/df7b75b25696d376001a31bb57ddb9b8febf5996) `sudoish.ask`
+- **sudoish/pi-themes** · [Themes](https://github.com/sudoish/pi-themes/tree/8031888033085410cbd4945a52c981e5aedf4c50) `sudoish.themes`
+- **sudoish/pi-vim** · [Vim keys](https://github.com/sudoish/pi-vim/tree/13794cd811a5c30994ac943e5b3eaf0044eb428d) `sudoish.vim`
+- **superfly/pi-roam-sprites** · [Fly Sprite for Pi Roam](https://github.com/superfly/pi-roam-sprites/tree/78c1d65a4ff2eb50b84d2fa2d2f511400674ba56) `fly.sprites`
+- **superfly/sprites-pi-roam** · [Sprites](https://github.com/superfly/sprites-pi-roam/tree/9020cd3e738fe313ff38be07a57bc032be979bd0) `flydotio.sprites`
+- **svensvx/pi-roam-claude-sub** · [Claude Subscription](https://github.com/svensvx/pi-roam-claude-sub/tree/8009ec4e10d9a5b39fc0f061605a519730ac128f) `svx.claude-sub`
+
+### T
+
+- **T3-Venture-Labs-Limited/pi-roam-plugins** · 10 plugins
+  - [Automations](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/automations) `superdao.automations`
+  - [Generative UI](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/genui) `superdao.genui`
+  - [Inbox and Content](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/needs-you) `superdao.needs-you`
+  - [Journal](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/journal) `superdao.journal`
+  - [Langfuse](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/langfuse) `superdao.langfuse`
+  - [Memory in your vault](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/vault-memory) `superdao.vault-memory`
+  - [Omarchy theme](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/omarchy-theme) `superdao.omarchy-theme`
+  - [OpenSpec](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/openspec-view) `superdao.openspec`
+  - [Secrets](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/fnox-secrets) `superdao.secrets`
+  - [Studio](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/studio) `superdao.studio`
+- **tavon-ai/pi-environment-tab** · [Environment Tab](https://github.com/tavon-ai/pi-environment-tab/tree/69a71def75e292f4a7bd47b38c5ab0ca97b90c68) `tavonai.environment`
+- **tavon-ai/pi-obsidian-base** · [Obsidian Bases](https://github.com/tavon-ai/pi-obsidian-base/tree/4616e36890b2264b1090018b34087072a9d6404e) `tavonai.bases`
+- **tavon-ai/pi-project-signals** · [Project Signals](https://github.com/tavon-ai/pi-project-signals/tree/096a17117389578a2f23bebbd808ff702f32ee86) `tavonai.projectsignals`
+- **tavon-ai/pi-remote-session** · [Pi Remote Session](https://github.com/tavon-ai/pi-remote-session/tree/379fad3a20564da634f2472e96aca7b8fb34860b/roam) `tavon.remote-session`
+- **tavon-ai/pi-toggle-sidepanel** · [Toggle side panel](https://github.com/tavon-ai/pi-toggle-sidepanel/tree/bff5ae85366d11ab50e310f7e447113f9df01eb1) `tavon.sidepanel`
+- **tboydar/pi-roam-alerts** · [Alerts](https://github.com/tboydar/pi-roam-alerts/tree/9408e6812ecf75b7e7c501620dbf39642b11941b/plugin) `tboydar.alerts`
+- **tboydar/pi-roam-usage** · [Usage](https://github.com/tboydar/pi-roam-usage/tree/2a0ed8b95cec634350333e1c43767d8ea9e5e833/plugin) `tboydar.usage`
+- **terencedotl/session-namer** · [Session Namer](https://github.com/terencedotl/session-namer/tree/d7af83694f3993669251538a32f21e5e0b4f71df/roam) `terencel.session-namer`
+- **TGYD-helige/pi** · [Pi Video Studio](https://github.com/TGYD-helige/pi/tree/e43f07df34bd2d3a1df24076fcbbdbe1c1b90d39/packages/pi-video-gen/roam/host) `amaster.video-studio`
+- **thehumanworks/pi-roam-plugins** · 3 plugins
+  - [Keep awake](https://github.com/thehumanworks/pi-roam-plugins/tree/58f5c5867742ee73e7d2e1d85a2d4d66b28bf413/keep-awake) `nothumanwork.awake`
+  - [Persistent reasoning](https://github.com/thehumanworks/pi-roam-plugins/tree/58f5c5867742ee73e7d2e1d85a2d4d66b28bf413/persistent-reasoning) `nothumanwork.persistent`
+  - [Scheduled tasks](https://github.com/thehumanworks/pi-roam-plugins/tree/58f5c5867742ee73e7d2e1d85a2d4d66b28bf413/scheduled-tasks) `nothumanwork.scheduled`
+- **thehumanworks/tny** · [Tiny reviews](https://github.com/thehumanworks/tny/tree/cfd7be8d2e860a340aa0956d1dc87c5efa9fbb50/integrations/roam) `tny.reviews`
+- **thelaggingway/pi-roam-plugins** · 22 plugins
+  - [ACP Agents](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/acp) `acp`
+  - [Amp](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/amp) `amp`
+  - [Ascend](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/ascend) `ascend`
+  - [Auto-Continue](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/auto-continue) `auto-continue`
+  - [Automations](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/automations) `automations`
+  - [Canvas](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/canvas) `canvas`
+  - [Capy](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/capy) `capy`
+  - [Checkpoints](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/checkpoints) `checkpoints`
+  - [Context Hub](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/context-hub) `context-hub`
+  - [Council](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/council) `council`
+  - [Executor](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/executor) `executor`
+  - [Feed](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/feed) `feed`
+  - [GitHub repositories](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/github) `github`
+  - [Guardrails](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/guardrails) `guardrails`
+  - [Instabox](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/instabox-ui) `instabox-ui`
+  - [InstaBox Fleet](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/fleet-instabox) `fleet.instabox`
+  - [Knowledge](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/knowledge) `knowledge`
+  - [Model Picker & Presets](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/composer) `composer`
+  - [Roam API](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/roam-api) `roam-api`
+  - [Stats](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/stats) `stats`
+  - [Swarm](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/swarm) `swarm`
+  - [Vision Bridge](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/vision) `vision`
+- **TheRiver/pi-jj-context** · [Jujutsu context](https://github.com/TheRiver/pi-jj-context/tree/90f468f09e2dfeb9f13ffe8cd6545aa15df496d7/roam) `theriver.jj-context`
+- **theskumar/pi-roam-clove** · [Clove](https://github.com/theskumar/pi-roam-clove/tree/8bdcac83c9c2f4dda0c63b5c784644952c495e28) `theskumar.clove`
+- **thurstonsand/ansiblonomicon** · 2 plugins
+  - [Bunker](https://github.com/thurstonsand/ansiblonomicon/tree/d94c8c86672d7efe3152836b758cfec3b4c19056/bootstrap/capabilities/roam/plugin) `yorha.bunker`
+  - [Pilot](https://github.com/thurstonsand/ansiblonomicon/tree/d94c8c86672d7efe3152836b758cfec3b4c19056/bootstrap/capabilities/agent-harness/configuration/assets/pi/roam) `yorha.pilot`
+- **thurstonsand/pi-doppelclaude** · [Doppelclaude](https://github.com/thurstonsand/pi-doppelclaude/tree/e5115bbb32e641b26535e7ac8bf5514c9b82cbad/packages/roam-doppelclaude) `thurstonsand.doppelclaude`
+- **thurstonsand/pi-librarian** · [Librarian](https://github.com/thurstonsand/pi-librarian/tree/3900e32e03cc4b3a3e8410e77a680559b394f647/roam) `thurstonsand.librarian`
+- **thurstonsand/pi-permissions** · [Pi Permissions](https://github.com/thurstonsand/pi-permissions/tree/dbace24c7ab0dffdddd745070982daa6d50581c4) `thurstonsand.permissions`
+- **thurstonsand/pi-sessions** · [Pi Sessions](https://github.com/thurstonsand/pi-sessions/tree/f12ce0ab400c05561b14d96b4a1e060f83eb21a5/roam) `thurstonsand.sessions`
+- **thurstonsand/wt** · [Worktrees](https://github.com/thurstonsand/wt/tree/f720b4bbbbf128765418579bbb27fd0beb5b1d92/plugins/pi/roam) `wt.worktrees`
+- **tickerzhq/tickerz-open** · [Tickerz numbers](https://github.com/tickerzhq/tickerz-open/tree/2aa5a89cc4617331c0c27de9f7bb06a0c7fccfb8/pi-roam) `tickerz.numbers`
+- **tiennm99/docker-composes** · [Public host](https://github.com/tiennm99/docker-composes/tree/db839df62504ab396ae1d3b28ac8343e95fb42d3/pi-roam/public-host) `container.public-host`
+- **tmdgusya/Understanding** · [Understanding](https://github.com/tmdgusya/Understanding/tree/0f16d1a6572771e8656794999c7173b2fd77b3d2) `roach.understanding-map`
+- **tmonk/pi-goal-x** · [pi-goal-x](https://github.com/tmonk/pi-goal-x/tree/8198fa0cb52bec810d27f42500d3d1b8d62d793e/roam) `pi-goal-x`
+- **tonycsoka/pi-jira-board** · [Jira board](https://github.com/tonycsoka/pi-jira-board/tree/9c0bffde8a4a3adccb878e4b6afdb4ee076c2d5c) `jackdaw.jira-board`
+- **tossp/pi-roam-tsgw** · [砼砼的AI网关](https://github.com/tossp/pi-roam-tsgw/tree/7c89e7c9da1f38bba89168068817972811c560ae) `tosspig.tsgw`
+- **tricktrap/pi-roam-lmstudio** · [LM Studio](https://github.com/tricktrap/pi-roam-lmstudio/tree/32544f64e78c3c25922f08225a8ce064abcac883) `tricktrap.lmstudio`
+- **tshu-w/dotfiles** · 4 plugins
+  - [Antigravity](https://github.com/tshu-w/dotfiles/tree/26688f17aad1b7fdf8f11cdc5ccd72785c7790f8/config/pi/plugins/antigravity-bridge/roam) `tshuw.antigravity`
+  - [Claude Code](https://github.com/tshu-w/dotfiles/tree/26688f17aad1b7fdf8f11cdc5ccd72785c7790f8/config/pi/plugins/claude-bridge/roam) `tshuw.claude`
+  - [Secret Guard](https://github.com/tshu-w/dotfiles/tree/26688f17aad1b7fdf8f11cdc5ccd72785c7790f8/config/pi/plugins/secret-guard/roam) `tshuw.guard`
+  - [Web](https://github.com/tshu-w/dotfiles/tree/26688f17aad1b7fdf8f11cdc5ccd72785c7790f8/config/pi/plugins/web/roam) `tshuw.web`
+- **tshu-w/pi-agents** · [Agents](https://github.com/tshu-w/pi-agents/tree/534fb2bfc66ab9940fcb5aa47bad56e27530bbb2/roam) `tshuw.agents`
+- **tshu-w/pi-tape** · [Memory](https://github.com/tshu-w/pi-tape/tree/9050a17d58ff919ceaa616343866091d69a78163/roam) `tshuw.memory`
+- **tuist/tuist** · [Tuist sandboxes](https://github.com/tuist/tuist/tree/8054cc392c6a10742612d147e6882ca9b7aa8e1f/pi-sandbox/roam) `tuist.sandboxes`
+
+### U
+
+- **uesyn/dotfiles** · 6 plugins
+  - [Container machines](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/container-machine) `container.machine`
+  - [GitHub Read Only](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/github-read) `local.github`
+  - [Gondolin machines](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/gondolin-machine) `gondolin.machine`
+  - [Terminal Dock](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/terminal-dock) `local.terminal-dock`
+  - [Threads](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/threads) `local.threads`
+  - [ちょっと質問](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/btw) `local.btw`
+- **umarahzamy/pi-roam-compaction** · [Compaction policy](https://github.com/umarahzamy/pi-roam-compaction/tree/684bd306b0f6e1296c93f0650d6a2af3a03dc322) `umarahzamy.compaction`
+- **umarahzamy/pi-roam-session-new** · [Session add view](https://github.com/umarahzamy/pi-roam-session-new/tree/588821c881dfa701a0652858b9e92518518ee25a) `umarahzamy.sessionnew`
+
+### V
+
+- **vampaz/pi-roam-lmstudio** · [LM Studio](https://github.com/vampaz/pi-roam-lmstudio/tree/8d89e15a45e5479239d5a0184260bac274cb160e) `lmstudio`
+- **vantuh/pi-roam-plugins** · 20 plugins
+  - [Catppuccin theme](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/theme) `vantuh.theme`
+  - [Composer footer layout](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/footer) `vantuh.footer`
+  - [Context breakdown](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/context) `vantuh.context`
+  - [Dictation](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/dictation) `vantuh.dictation`
+  - [Finished runs](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/finished) `vantuh.finished`
+  - [Git branch](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/branch) `vantuh.branch`
+  - [Hide sharing](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/no-share) `vantuh.no-share`
+  - [Kiro ACP](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/kiro-acp) `vantuh.kiro-acp`
+  - [Open changes command](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/changes-key) `vantuh.changes-key`
+  - [Panes as tabs](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/panes-as-tabs) `vantuh.panes-as-tabs`
+  - [Paste a sign-in link](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/pwa-sign-in) `vantuh.pwa-sign-in`
+  - [Projects](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/projects) `vantuh.projects`
+  - [Send modes](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/send-modes) `vantuh.send-modes`
+  - [Session names](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/auto-session-name) `vantuh.auto-session-name`
+  - [Side-by-side edits](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/side-diff) `diff.side-by-side`
+  - [Sidebar cursor](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/rail-keys) `vantuh.rail-keys`
+  - [Tags](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/tags) `vantuh.tags`
+  - [Terminal key](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/terminal-keys) `vantuh.terminal-keys`
+  - [Tokens per second](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/speed) `vantuh.speed`
+  - [Usage limits](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/limits) `vantuh.limits`
+- **VerTwoStupidTwins/Cosmos** · [Hermes](https://github.com/VerTwoStupidTwins/Cosmos/tree/830c7fbc1ba146050626fc1056cb6b5d4be18637/modules/features/pi-hermes) `cosmos.hermes`
+- **vitillo/pi-google-subscription** · [Google AI Subscription](https://github.com/vitillo/pi-google-subscription/tree/87e0537805e563b4136032fafa8ad6805adcd66b) `roberto.google.subscription`
+- **Vzlentin/thermoloop** · [Thermoloop](https://github.com/Vzlentin/thermoloop/tree/db30dda73590118414ca0674a5127e64a08563ac/extensions/roam) `vzlentin.thermoloop`
+
+### W
+
+- **walterra/pi-roam-plugins** · [Web tools](https://github.com/walterra/pi-roam-plugins/tree/27e363ec2e104a68e084caeb1395598eee59192b/plugins/webtools) `walterra.webtools`
+- **wangyePHD/pi-roam-plugins** · 12 plugins
+  - [Agent Canvas · 子 Agent 画布](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/agent-canvas) `tswy.agent-canvas`
+  - [Chat UI · 对话外观](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/chat-ui) `tswy.chat-ui`
+  - [Fast Sessions](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/fast-sessions) `tswy.fast-sessions`
+  - [Nav overlay fix · 导航浮层遮挡修复](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/nav-overlay-fix) `tswy.nav-overlay-fix`
+  - [Pi CLI Themes](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/cli-themes) `tswy.pi-cli-themes`
+  - [Side Chat · 旁路对话](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/side-chat) `tswy.side-chat`
+  - [Sidebar](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/sidebar) `tswy.sidebar`
+  - [Subagent Live · 子 Agent 终端画风](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/subagent-live) `tswy.subagent-live`
+  - [Todo · 待办事项](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/todo) `tswy.todo`
+  - [Top bar polish · 顶栏美化](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/topbar-polish) `tswy.topbar-polish`
+  - [会话分支](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/fork) `tswy.fork`
+  - [自动标题](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/auto-title) `tswy.auto-title`
+- **Weaxs/stock-analysis-plugin** · [股票分析](https://github.com/Weaxs/stock-analysis-plugin/tree/593e1b853b761a70d5d191dac3219446a3385f8f/pi/roam) `weaxs.stock`
+- **Wpelletier01/my-pi** · 6 plugins
+  - [Calendar](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/calendar) `acme.calendar`
+  - [Gruvbox](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/gruvbox) `acme.gruvbox`
+  - [Hindsight memory](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/hindsight) `acme.hindsight`
+  - [Kanban](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/kanban) `acme.kanban`
+  - [Markdown viewer](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/markdown-viewer) `acme.markdown-viewer`
+  - [Vault switch](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/vault-switch) `acme.vault-switch`
+
+### X
+
+- **xingkaixin/pi-roam-plugins** · 4 plugins
+  - [IME Fix](https://github.com/xingkaixin/pi-roam-plugins/tree/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-ime-fix) `xingkaixin.ime-fix`
+  - [Intelligent UI](https://github.com/xingkaixin/pi-roam-plugins/tree/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-intelligent-ui) `xingkaixin.intelligent-ui`
+  - [T3 Thread](https://github.com/xingkaixin/pi-roam-plugins/tree/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-t3-thread) `xingkaixin.t3-thread`
+  - [Theme & Fonts](https://github.com/xingkaixin/pi-roam-plugins/tree/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-appearance) `xingkaixin.appearance`
+
+### Y
+
+- **Yassimba/loom** · [Loom](https://github.com/Yassimba/loom/tree/4809291ec3d33e455cb4aeb615c77a9a9ee0cbe8) `yassimba.loom`
+- **Yoliani/pi-roam-stack** · 8 plugins
+  - [Agent harnesses](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-harnesses) `edgardo.harnesses`
+  - [Antigravity](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-antigravity) `edgardo.antigravity`
+  - [Captains](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-captains) `edgardo.captains`
+  - [Claude Code](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-claude-code) `edgardo.claudecode`
+  - [Machines sidebar](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-machines-sidebar) `edgardo.machines`
+  - [Pull requests](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-pull-requests) `edgardo.pulls`
+  - [Usage](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-usage) `edgardo.usage`
+  - [Visuals](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-visuals) `edgardo.visuals`
+- **yzlin/pi-claude-code** · [Claude Code](https://github.com/yzlin/pi-claude-code/tree/9bf6462ca0db4e0e67877f906a04162be5c9ef50/roam) `yzlin.claudecode`
+
+### Z
+
+- **zkamiyama/pi-micromanager** · [Micromanager](https://github.com/zkamiyama/pi-micromanager/tree/df8a53bb119b61eb18f9819de46958ffdedd80fb/roam) `micromanager.studio`
+
+## Built-in plugins
+
+These plugins ship with Pi Roam. [Built-in plugin descriptions](catalog/built-in-plugins.md)
+
+- **earendil-works/pi** · 44 plugins
+  - [Agent harness](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/harness) `pi.harness`
+  - [Agent to agent](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/agent-to-agent) `pi.agent-to-agent`
+  - [Backup](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/backup) `pi.backup`
+  - [Build your Pi](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/onboarding) `pi.onboarding`
+  - [Canvas](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/canvas) `pi.canvas`
+  - [Coding](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/coding) `pi.coding`
+  - [Coding tools](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/tools) `pi.tools`
+  - [Commands and keys](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/commands) `pi.commands`
+  - [Context tools](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/context) `pi.context`
+  - [Desktop app bridge](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/host-bridge) `pi.host-bridge`
+  - [Docs](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/docs) `pi.docs`
+  - [Files](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/files) `pi.files`
+  - [Git](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/git) `pi.git`
+  - [Home](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/home) `pi.home`
+  - [HTML widgets](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/html-widgets) `pi.html-widgets`
+  - [Machines](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/environments) `pi.environments`
+  - [Markdown documents](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/markdown-documents) `pi.markdown-documents`
+  - [MCP servers](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/mcp) `pi.mcp`
+  - [Mentions](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/mentions) `pi.mentions`
+  - [Model providers](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/providers) `pi.providers`
+  - [Model tools](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/model-tools) `pi.model-tools`
+  - [Page frame](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/chrome) `pi.chrome`
+  - [Pane layout](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/layout) `pi.layout`
+  - [Plugins](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/control) `pi.control`
+  - [Port forwards](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/ports) `pi.ports`
+  - [Preferences](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/preferences) `pi.preferences`
+  - [Prompt](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/prompt) `pi.prompt`
+  - [Public address](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/public-address) `pi.public-address`
+  - [Radius](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/radius) `pi.radius`
+  - [Secrets](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/secrets) `pi.secrets`
+  - [Session info](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/debug) `pi.debug`
+  - [Session runner](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/runner) `pi.runner`
+  - [Session search](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/search) `pi.search`
+  - [Sessions](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/sessions) `pi.sessions`
+  - [Shell environment](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/shell-env) `pi.shell-env`
+  - [Sign-in](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/sign-in) `pi.sign-in`
+  - [Sign-in methods](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/auth) `pi.auth`
+  - [SSH hosts](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/ssh) `pi.ssh`
+  - [Subagents](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/subagents) `pi.subagents`
+  - [Terminals](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/terminals) `pi.terminals`
+  - [Transcript](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/transcript) `pi.transcript`
+  - [Translations](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/translations) `pi.translations`
+  - [Version control](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/vcs) `pi.vcs`
+  - [Workspaces](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/things) `pi.things`
+
+## Earlier P4 API
+
+These projects target `@earendil-works/p4`, not the current Pi Roam package. [P4 plugin descriptions](catalog/earlier-p4-api.md)
+
+- **badlogic/pi-build-your-pi** · [Build your Pi](https://github.com/badlogic/pi-build-your-pi/tree/1eaf61a25ef6d8582fc89ae19a19a649d76593d5) `demo.build`
+- **badlogic/pi-public-address** · [Public address](https://github.com/badlogic/pi-public-address/tree/eed2e72066349839009ff9407977c340f8c5bbec) `badlogic.public-address`
+- **cad0p/pi-fallback-provider** · [Fallback accounts](https://github.com/cad0p/pi-fallback-provider/tree/8b4b54ba90c9c97323285d795f0ac2454ae791f6) `pc.fallback-accounts`
+- **cad0p/pi-member-frame** · [pi-member-frame](https://github.com/cad0p/pi-member-frame/tree/ae1384077f3d214bbf9401c012e8bbc446294a33) `pc.memberframe`
+- **Howryann/pi-roam-zh-plugin** · [简体中文](https://github.com/Howryann/pi-roam-zh-plugin/tree/f0f151d53207d2db162bf9107b2c90abc9875436) `howryann.zh`
+- **PepijnSenders/pi-roam-plugins** · 4 plugins
+  - [Schedule](https://github.com/PepijnSenders/pi-roam-plugins/tree/9fe38debd781c480f26e82edeb9c0afe678f204c/schedule) `atlas.schedule`
+  - [Slack and Gmail](https://github.com/PepijnSenders/pi-roam-plugins/tree/9fe38debd781c480f26e82edeb9c0afe678f204c/connectors) `atlas.connectors`
+  - [Voice](https://github.com/PepijnSenders/pi-roam-plugins/tree/9fe38debd781c480f26e82edeb9c0afe678f204c/voice) `atlas.voice`
+  - [Worktrees](https://github.com/PepijnSenders/pi-roam-plugins/tree/9fe38debd781c480f26e82edeb9c0afe678f204c/worktrees) `atlas.worktrees`
+
+[Back to top](#browse-by-repository) · [All categories](README.md)
