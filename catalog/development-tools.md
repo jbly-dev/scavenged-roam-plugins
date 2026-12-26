@@ -48,7 +48,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Vite Dev Server**<br>`edikabe.vite` | Previews Vite dev profiles beside chat and supports phone testing | [edikabe/pi-roam-vite](https://github.com/edikabe/pi-roam-vite/tree/d6c2b9ab629edeecd06ff61470105a3d9f60762f) |
 | **Webterm**<br>`rcarmo.webterm` | Embeds persistent Ghostty WebAssembly terminals | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/webterm) |
 | **Window of hc**<br>`tenant.hc-window` | Displays Herdr splits, tabs and terminals | [ryg40/tenant-pi-roam-core](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-window) |
-| **Workbench**<br>`lihui.workbench` | Adds a local development workbench with workspaces, bots and memory | [lihuibit/pi-roam-workbench](https://github.com/lihuibit/pi-roam-workbench/tree/742597b669392f4e5c3939a5ab982b77dc265392/plugins/workbench) |
+| **Workbench**<br>`lihui.workbench` | Adds a local development workbench with workspaces, bots and memory | [lihuibit/pi-roam-workbench](https://github.com/lihuibit/pi-roam-workbench/tree/1df9600042ab547d84df74078bfc812181a94d4a/plugins/workbench) |
 | **Workbench**<br>`stdlib.workbench` | Explains code and traces data across boundaries | [Excoriate/pi-roam-workbench](https://github.com/Excoriate/pi-roam-workbench/tree/1e46845502db9f95a34151e18c32c42fb0e3d6a3) |
 
 [Back to all categories](../README.md)

@@ -2,6 +2,62 @@
 
 # Search record
 
+## Discovery audit and third refresh · 2026-12-26 07:23 UTC start
+
+**947 community names in 411 repositories**, up from 943 in 407 at `ffedfb1`. Five additions, 21 updated pins and one retirement. The separate lists have 44 built-ins and **10** P4 targets (one added). One old source is unresolved.
+
+### What would search alone recover?
+
+Before adding any catalog seeds we saved 1,064 distinct GitHub `owner/repo` leads by route. We compared lowercased names with the **407 previous community repositories**. A hit means a reference, not a working link or a verified plugin. “Extra” counts repositories not already found above that row.
+
+| Route | Distinct leads | Extra leads | Baseline hits on its own | Cumulative hits | Still missing |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Repository searches including forks | 1,039 | 1,039 | 389 | 389 | 18 |
+| Roam v1 import, `filename:plugin.ts`, first 1,000 hits | 147 | 19 | 140 | 404 | 3 |
+| GitHub links in the three directory READMEs below | 290 | 6 | 271 | 407 | 0 |
+
+- Repository search missed **68 listed names** in those 18 repositories, including four dotfiles repositories and nested integrations such as `tuist/tuist` and `lusor-ai/lusor`. The three directory recoveries were `justmytwospence/pifi` (`modules/roam`), `tavon-ai/pi-remote-session` (`roam`) and a stale link to `AlucarDWeb/pi-vim`. Neither live project says “Pi Roam” in its root README. Subsequent schema and package searches also found `pifi`.
+- **406/407** old community sources were reachable. `ferdinando.vim` returned 404 for the folder, raw manifest and repository; the owner's public list no longer shows it. `sudoish.vim` is a different ID. We retained the last verified pin pending evidence of a move or retirement. A directory can preserve a dead URL, and recovering the baseline says nothing about projects absent from it.
+
+### Beyond the baseline
+
+- **New since the previous commit (06:17 UTC).** Manifest histories date `gdezan.chief` (Agents and delegation) to 06:38 and `yerson.loom` (Focus and planning) to 06:45. Chief was an unlisted sibling; Loom is nested in `yersonargotev/loom-code`.
+- **Earlier candidates.** Repository search also found `anarcher.model-filter` (Models and providers) and `anarcher.session-outline` (Sessions and navigation). Their manifest commits date to December 22 and 23; the outline repository was only created at 05:35 today. Commit dates do not prove earlier public visibility or indexing.
+- **Size-partitioned schema search** found one additional repository: `tomgeorge/dotfiles`. Its December 24 `tg.tailnet-host` (Machines and hosting) lives in `nix/modules/features/pi-roam-tailnet`. No `plugin.ts`: the maker and Roam server facet are both in `server.ts`. Neither the broad schema query nor the capped server query surfaced it.
+- **Publisher check.** We checked the 273 previous owners’ public repositories by latest push, paging back through December. Pi, Roam and dotfiles names pushed since December 1, plus Roam names and matching descriptions, yielded 258 extra leads. One qualified: `cad0p/pi-steering/adapters/roam` has a December 22 manifest with the Roam schema but imports **P4** in `plugin.ts` and `worker.ts`. Neither repository search nor the P4 maker query found `pc.steering`, even excluding six large copies. Keep checking publishers and actual imports, not just filenames or schema URLs.
+
+### Source reconciliation
+
+We requested all 996 old folders and raw manifests anonymously; 995 matched name and title. We read complete recursive default-branch trees in 413 of 414 old repositories. In 52 at least one pin differed; we compared 61 old revisions, keeping pins for unrelated changes. `souliane.loops` imports the changed `tell` helper from `plugins/shared/session.ts` outside its folder. [Tenpi 1.6](https://github.com/moeghashim/tenpi/commit/760b79614248416c2df439d6877deb475248e7bf) explicitly retired `tenpi.scroll`; its manifest disappeared and the other four remain.
+
+Across those trees, including unchanged heads, we matched **1,599** `plugin.json` paths by repository, folder and exact ID, reusing identical Git blob IDs. **994** matched existing rows. The other **605** were Chief, 461 upstream or mirror paths (copies, examples and tests), 45 occurrences of listed IDs elsewhere, 69 fixtures, probes or examples and 29 other formats without a title. No surviving catalog path changed ID. For example, the suite and standalone `ram4.dino` and `ian.hc-inbox` pairs have identical manifest and maker blobs. We kept the previous choices for collisions including `automations`, `local.web` and `atlas.github`. The [older crpier profile](https://github.com/crpier/dotfiles/tree/2675be1f643ca46b181835a779eac14e71a963fb/pi-roam-plugins) has the same manifest and maker blobs as the three retired entries, not new successors.
+
+For all 27 additions and updates we checked the anonymous pinned folder, manifest, matching maker (25 in `plugin.ts`, `lihui.workbench` in `contract.ts`, `tg.tailnet-host` in `server.ts`), facet and intended purpose. We rechecked the API files of the unchanged 44 upstream direct children and nine prior P4 entries. No installation or runtime testing.
+
+### Search limits and repeat checks
+
+- We paged by 100 and checked totals, page lengths and `incomplete_results` (no flagged or failed search pages). We repeated the baseline repository queries with forks, plus `fork:only` and the P4 dependency. Splitting `"pi roam" in:name,description,readme` by creation date (before December, December 1–15, December 16 onward) returned the same 720 repositories: 171 + 21 + 528.
+- Counts grew during pagination: the maker search went from 966 to 1,009. We kept both original and size-partitioned code results, deduplicating by repository and exact path. Even the first small-file slices capped. Splitting again at 220, 321, 501, 1,001 and 4,001 bytes gave **1,376** maker-query paths (379 extra, three original hits not repeated), reaching **192/407** instead of 140. This is a query count, not a count of valid makers: GitHub also matched `web-plugin.ts`.
+- For `"pi-roam-plugin.schema.json" filename:plugin.json`, splitting at 230, 270, 320, 400 and 600 bytes returned 1,597 distinct paths, including all 1,000 unsplit hits. These smaller queries found the tailnet plugin. Keep the union: even below the limit, separate runs can disagree.
+- Before partitioning, schema, dependency, P4, contract, server and web searches added nine repositories beyond the initial 1,064 and no verified additions. Contract, server and both web queries hit the 1,000-result limit; see the follow-up below.
+- Including a targeted Vim follow-up, we checked 1,323 complete trees (910 outside the old sources, including 383 marked forks). We reconciled another 10,863 manifest paths outside the old sources, 10,529 under `apps/roam` or `apps/p4` in upstream copies. Eight other trees returned HTTP 409, including `jianjustin/pi-roam-plugins`; `Yoliani/pi-roam-claude-code` returned 404 in addition to the unavailable Vim source. No truncated trees. We did not list fork-only `pi.*` additions such as `pi.swarm` or the `nicabar.datastar` demonstration.
+
+### Facet search follow-up · 2026-12-26 07:38–07:45 UTC
+
+**641 additional paths, no new listings.** The smallest server slice recovered [Tailnet host](https://github.com/tomgeorge/dotfiles/tree/2cf4e1a1c258a1db7fe52d3ce2a1e3f37409fc40/nix/modules/features/pi-roam-tailnet), previously found only through the sliced schema search. The original server query reported 828 hits on page one but 1,080 on page ten. Check totals throughout pagination.
+
+We repeated the four capped Roam v1 import searches (`defineFacet` for server and web) with five inclusive `size:` ranges in bytes: 0–1,499; 1,500–3,499; 3,500–7,999; 8,000–17,999; 18,000–100,000,000. All 20 slices finished without a cap, failed page or `incomplete_results` flag. We kept the union with the original hits, counting each repository and exact path once.
+
+| `filename:` | Original distinct paths | Paths per slice, in order | Union | Extra paths |
+| --- | ---: | --- | ---: | ---: |
+| `server.ts` | 1,000 | 454 · 357 · 223 · 124 · 49 | 1,207 | 207 |
+| `contract.ts` | 1,000 | 372 · 264 · 198 · 110 · 60 | 1,004 | 4 |
+| `web.tsx` | 924 | 537 · 442 · 236 · 100 · 29 | 1,344 | 420 |
+| `web.ts` | 931 | 563 · 443 · 236 · 100 · 29 | 1,371 | 440 |
+| All four, deduplicated | 2,941 | 1,389 · 1,064 · 657 · 334 · 138 | 3,582 | 641 |
+
+The `web.ts` slices also returned all 1,344 `web.tsx` paths. Together the four searches went from 187 to 197 repositories (179 to 188 of the 407 baseline sources). All ten extra repositories had already been checked by other routes. Across 105 repositories, 635 extra paths fell under 578 previously reconciled manifest folders; six were app, benchmark, test or template files with no enclosing manifest. Comparing exact IDs against the catalog and earlier exclusions found no further eligible plugins. This measures the search index at query time, not all public code.
+
 ## Second refresh · 2026-12-26 UTC
 
 **943 community names in 407 repositories**, up from 923 names. We added 19 names from seven known suites and four from new repositories, retired three names and updated 50 existing entries. The separate collections still have 44 built-ins and nine P4 targets.

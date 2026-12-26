@@ -18,7 +18,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Computer Use**<br>`prinova.cua` | Controls approved Windows apps through a persistent CUA console | [PriNova/cua-driver](https://github.com/PriNova/cua-driver/tree/100552e914d7a683eaa4d8f7f258a7f600580e9f) |
 | **GitHub Watch**<br>`howaboua.github-watch` | Runs persistent GitHub watches on the session's machine | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/github-watch) |
 | **Go-on auto mode**<br>`local.go-on` | Continues agent work automatically with awareness of the current goal | [huaxel/dotfiles](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/go-on) |
-| **Loops**<br>`souliane.loops` | Repeats agent routines such as morning news reviews | [souliane/pi-roam-factory](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/loops) |
+| **Loops**<br>`souliane.loops` | Repeats agent routines such as morning news reviews | [souliane/pi-roam-factory](https://github.com/souliane/pi-roam-factory/tree/e529670a9647faf862611a93715dc442d0b80b1f/plugins/loops) |
 | **MCP events**<br>`local.mcp-events` | Wakes sessions when subscribed MCP events arrive | [jan-bures/pi-roam-plugins](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/mcp-events/plugin) |
 | **Pi Proactive**<br>`forge.proactive` | Follows up privately on deadlines, pending replies and stalled tasks | [forge-z/pi-roam-apps](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/proactive) |
 | **Pi Scheduler**<br>`forge.scheduler` | Schedules reminders and approved AI runs for Pi Telegram | [forge-z/pi-roam-apps](https://github.com/forge-z/pi-roam-apps/tree/690aa8795d2af5f8e21811fadc30e81376a88351/plugins/scheduler) |
@@ -40,6 +40,6 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **T3 Code watch**<br>`ankit.t3-watch` | Wakes sessions when their T3 Code threads finish or need input | [ankitson/roamans](https://github.com/ankitson/roamans/tree/71d891eb5b182af57349de215b1e56494d2e0ccb/t3-watch) |
 | **Thermoloop**<br>`vzlentin.thermoloop` | Runs workflows combining agents, commands and questions | [Vzlentin/thermoloop](https://github.com/Vzlentin/thermoloop/tree/db30dda73590118414ca0674a5127e64a08563ac/extensions/roam) |
 | **Wake**<br>`ronsanzone.wake` | Wakes a session with scheduled instructions | [ronsanzone/pi-roam-plugins](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/wake) |
-| **会话唤醒**<br>`posvdm.wakeup` | Wakes a session on timers, quota warnings or watchdog faults | [PosvdM/pi-roam-wakeup](https://github.com/PosvdM/pi-roam-wakeup/tree/7536b95d00ac299426013c7db3e22348fd557252) |
+| **会话唤醒**<br>`posvdm.wakeup` | Wakes a session on timers, quota warnings or watchdog faults | [PosvdM/pi-roam-wakeup](https://github.com/PosvdM/pi-roam-wakeup/tree/63eb9fb940e567cca06dd969fa215d96e5b607ff) |
 
 [Back to all categories](../README.md)

@@ -6,7 +6,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 
 | Plugin | What it does | Source |
 | --- | --- | --- |
-| **ACP Agents**<br>`acp` | Connects to Google Antigravity and Mistral Vibe over ACP | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/b7c2b9eaa52a3a3d41d8d3deddc774f5c7cef3f9/acp) |
+| **ACP Agents**<br>`acp` | Connects to Google Antigravity and Mistral Vibe over ACP | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/1f182969e359f7038da69b9f368e2505dce6ca69/acp) |
 | **ACP agents**<br>`geminixiang.acp` | Connects Claude Code, Codex and Antigravity to chat over ACP | [geminixiang/pi-roam-plugins](https://github.com/geminixiang/pi-roam-plugins/tree/2054f791068980915f6e044c4e4d7dc6993a28a4/plugins/pi-roam-acp) |
 | **AGY (harness)**<br>`rbf.agy` | Connects Google’s Antigravity CLI as a model provider | [rigelblu/pi-rbf](https://github.com/rigelblu/pi-rbf/tree/dab095d791f2ea56afc78a520b1cfea0f5a9d0a2/roam-plugins/rbf-agy) |
 | **Antigravity**<br>`david.antigravity` | Connects the local Antigravity CLI to Pi Roam conversation tools | [davidgasquez/dotfiles](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/antigravity) |
@@ -52,6 +52,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Mistral Vibe (fast ACP)**<br>`local.mistralvibe` | Adds Mistral Vibe models through a local ACP connection | [Mohammed-Ashour/fresh_start](https://github.com/Mohammed-Ashour/fresh_start/tree/df1bc3cc6ae95749218092d12e794d7f2d223347/pi-extensions/extensions/mistral-vibe/roam) |
 | **Mistral Vibe provider**<br>`local.vibe` | Connects Mistral Vibe through a local ACP agent | [huaxel/dotfiles](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/vibe) |
 | **Model favorites**<br>`satochiche.favorites` | Pins favorite models atop the picker | [michaelchiche/pi-roam-plugins](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/model-favorites) |
+| **Model filter**<br>`anarcher.model-filter` | Filters a provider's available models using an allowlist or denylist | [anarcher/pi-model-filter](https://github.com/anarcher/pi-model-filter/tree/140d3ad2bfac1f0d5d7c1659755f55ff0e191e66) |
 | **Model filter**<br>`andornaut.model-filter` | Filters the model picker by provider-specific version and inclusion rules | [andornaut/pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter/tree/6c2fa831326adf78c767253ab6f13051e8d58b36) |
 | **Model gateway**<br>`pedroklein.gateway` | Routes model requests to another provider during outages or rate limits | [PedroKlein/pi-roam-plugins](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/gateway) |
 | **Model Picker**<br>`david.model-picker` | Selects providers, models, and thinking levels in one searchable picker | [davidgasquez/dotfiles](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/model-picker) |
