@@ -2,6 +2,16 @@
 
 # Search record
 
+## Second refresh · 2026-12-26 UTC
+
+**943 community names in 407 repositories**, up from 923 names. We added 19 names from seven known suites and four from new repositories, retired three names and updated 50 existing entries. The separate collections still have 44 built-ins and nine P4 targets.
+
+- **Coverage.** We reopened all 976 previous folder links anonymously and matched the pinned manifest names and titles. We checked default branches and recursive trees for all 414 source repositories. In 48, at least one pin differed from the current head. We compared trees and refreshed 46 entries for implementation, manifest or dependency changes, not for unrelated commits.
+- **Source moves.** Four standalone repositories gave way to suites already in the index. `rgbkrk.add-to-chat` and `reta.cloudflare` moved from archived repositories to `rgbkrk/pi-plugins` and `reta-ygs/pi-roam-plugins`. We chose the newer releases of `local.facelift` in `Mayhopar/i-need-to-pi` (now titled **Facelift**) and `ruter.agent-profiles` in `ruter/pi-roam-plugins`. We kept the full `manolo.household` plugin rather than counting its shopping-list pilot under the same name.
+- **Retired names.** The [crpier update](https://github.com/crpier/pi-roam-plugins/tree/dc1adc117453ea3417d1badc3727c894b99d2bef) removed three manifests. Its file history shows `crpier.turnbell` became `crpier.notifications` and the detection code from `crpier.cachemiss` moved into `crpier.turnstats`. We found no successor for [Session naming](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/session-naming) (`crpier.session-naming`).
+- **Discovery.** We repeated repository, topic, README, publisher and fork searches, revisited the three directories below and inspected trees in 350 additional public repositories, including 167 forks. The four newly listed repositories contributed `badlogic.mac-cu`, `jbly.codexmeter`, `condensed-milk-pi.vcc` and `quangthai.browser`. The last is a browser fork with its own manifest name.
+- **Evidence and limits.** For all 73 new or updated entries we checked the pinned folder, manifest, matching Roam maker (`plugin.ts`, or `contract.ts` for `lihui.workbench`) and a server, web or worker facet anonymously. We did not run plugins. Code searches covered the Roam and P4 imports, schema, package and facets. Totals shifted and several searches hit GitHub’s 1,000-result cap; we repeated the maker search excluding six large repositories. Three lead trees returned HTTP 409 and `Yoliani/pi-roam-claude-code` returned 404. Rate-limited folder checks succeeded on retry.
+
 ## Refresh · 2026-12-26 UTC
 
 **923 community names in 407 repositories**, up from 890 in 399. We added 25 siblings in eight known repositories and eight plugins from newly listed repositories. The separate collections still have 44 built-ins and nine P4 targets.

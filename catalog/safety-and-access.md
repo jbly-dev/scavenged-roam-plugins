@@ -6,14 +6,16 @@ Community plugins · Source links open the exact folders checked. [About this sn
 
 | Plugin | What it does | Source |
 | --- | --- | --- |
+| **API**<br>`edgardo.api` | Lets scripts manage sessions over HTTP with owner-issued keys | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/3cf777caa714670427caf54fad6bad4819225b1e/plugins/pi-roam-api) |
 | **Audit trail**<br>`hyp.audit-trail` | Records and verifies actions in an append-only audit trail | [DrOlu/hyp-audit-trail](https://github.com/DrOlu/hyp-audit-trail/tree/fea41c0af783d565b1f873fbeba5868f0dfca8ad) |
 | **Authentik Edge Sign-In**<br>`homelab.edgeauth` | Signs browsers in using Authentik headers from Envoy Gateway | [jomcgi-org/homelab](https://github.com/jomcgi-org/homelab/tree/f9ea56e0bf5c125e0673300c2a9d5fa5f16482e0/projects/roam/plugins/homelab-edgeauth) |
 | **Bash approvals**<br>`badlogic.approvals` | Requests approval for Bash commands outside allowed rules | [badlogic/pi-roam-approvals](https://github.com/badlogic/pi-roam-approvals/tree/47f8021a68c45a46e781feae5b3eb418a4457069) |
 | **Bash approvals**<br>`g335g.approvals` | Applies Bash permission rules and prompts for approvals when required | [335g/pi-roam-plugins](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/approvals) |
 | **Bash timeout**<br>`pc.bashtimeout` | Applies a default two-minute timeout to Bash commands | [cad0p/pi-config](https://github.com/cad0p/pi-config/tree/eb323a0e46e09d6ec0babff4f920e522c57e3829/packages/bash-timeout) |
-| **Cloudflare Access**<br>`reta.cloudflare` | Signs users in through Cloudflare Access | [reta-ygs/pi-roam-cloudflare-access](https://github.com/reta-ygs/pi-roam-cloudflare-access/tree/9b66e1598a29d2a57e47e7d48d1bc4d611925d6e) |
+| **Cloudflare Access**<br>`reta.cloudflare` | Signs users in through Cloudflare Access | [reta-ygs/pi-roam-plugins](https://github.com/reta-ygs/pi-roam-plugins/tree/0d37f194cbb72c5203a4bee4a5ac4ce8e6000891/plugins/cloudflare-access) |
+| **Connector access**<br>`oddship.access` | Lets people review agent requests to use Oddship connectors in chat | [oddship/pi-roam-plugins](https://github.com/oddship/pi-roam-plugins/tree/a8126081405f522b2e4cdff1bbc06a15401bf8cf/plugins/oddship.access) |
 | **Credentials**<br>`vojtech.credentials` | Collects credentials privately for agent requests | [dontpanicv/pi-plugins](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/credentials) |
-| **External Accounts**<br>`igouss.accounts` | Syncs external users and groups and manages access through Tailscale Serve | [igouss/pi-roam-accounts](https://github.com/igouss/pi-roam-accounts/tree/906eef5a57ce3ca0d46175b122a9fd93750072c1) |
+| **External Accounts**<br>`igouss.accounts` | Syncs external users and groups and manages access through Tailscale Serve | [igouss/pi-roam-accounts](https://github.com/igouss/pi-roam-accounts/tree/688b1454f8a0d55d2a9a99566b6f905a9212b80e) |
 | **Guard**<br>`roam.guard` | Requests approval before an agent runs a tool | [JupiterD/pi-roam-guard](https://github.com/JupiterD/pi-roam-guard/tree/5019a22e0994a93e616c86374e498ee181c57662) |
 | **Guardian**<br>`howaboua.guardian` | Enforces configurable tool rules with blocks, approvals or model checks | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/guardian) |
 | **Guardrails**<br>`guardrails` | Applies per-thread tool permissions with presets and parent-locked policies | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/guardrails) |
@@ -44,7 +46,9 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Sandbox gateway**<br>`rcarmo.sandbox` | Signs sandbox operators in through a local gateway | [rcarmo/pi-roam-sandbox](https://github.com/rcarmo/pi-roam-sandbox/tree/47bfa9d141eba5ffeeaa0cad6d6fdc41c899ea75/sandbox) |
 | **Secret Guard**<br>`tshuw.guard` | Restricts credential files and redacts tool results | [tshu-w/dotfiles](https://github.com/tshu-w/dotfiles/tree/26688f17aad1b7fdf8f11cdc5ccd72785c7790f8/config/pi/plugins/secret-guard/roam) |
 | **Secret requests**<br>`local.secrets` | Collects secrets privately and stores them temporarily in owner-only files | [jan-bures/pi-roam-plugins](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/secrets/plugin) |
+| **Secrets**<br>`edgardo.secrets` | Lets agents use stored API keys in commands without seeing their values | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/3cf777caa714670427caf54fad6bad4819225b1e/plugins/pi-roam-secrets) |
 | **Secrets**<br>`superdao.secrets` | Stores encrypted keys in a dedicated fnox profile | [T3-Venture-Labs-Limited/pi-roam-plugins](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/908adc502d54bd1f9b00f56f9bd892443086f837/fnox-secrets) |
 | **Sign-in code**<br>`sawyer.sign-in-code` | Signs users in with short numeric codes | [Sawyer-Powell/systems](https://github.com/Sawyer-Powell/systems/tree/6bcdfd24fd1674c299c5cfc960a81483a9fb090e/pi-roam/plugins/sign-in-code) |
+| **Watchdog**<br>`myroam.watchdog` | Interrupts stalled Bash commands and repeated tool errors | [pzyyll/pi-myagent](https://github.com/pzyyll/pi-myagent/tree/7a92205b05f4cbdee1a102ef4fe8a89230c8236c/roam/watchdog) |
 
 [Back to all categories](../README.md)

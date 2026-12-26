@@ -6,7 +6,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 
 | Plugin | What it does | Source |
 | --- | --- | --- |
-| **Agent Canvas · 子 Agent 画布**<br>`tswy.agent-canvas` | Maps live subagent relationships, models and runtimes | [wangyePHD/pi-roam-plugins](https://github.com/wangyePHD/pi-roam-plugins/tree/aaa8bbf19ed991f91279fff3933821f9adad390a/plugins/agent-canvas) |
+| **Agent Canvas · 子 Agent 画布**<br>`tswy.agent-canvas` | Maps live subagent relationships, models and runtimes | [wangyePHD/pi-roam-plugins](https://github.com/wangyePHD/pi-roam-plugins/tree/3449482b68ca90e743469be75cf4fae0f5b240e7/plugins/agent-canvas) |
 | **Agent Graph**<br>`local.graph` | Maps live agent activity across projects, sessions, tools and subagents | [Mayhopar/i-need-to-pi](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/graph) |
 | **Agent harnesses**<br>`edgardo.harnesses` | Delegates work to Claude Code, Codex, OpenCode, and Antigravity through ACP | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-harnesses) |
 | **Agent messages**<br>`jalco.agent-messages` | Shows agent messages inline and expands those needing attention | [jal-co/pi-roam-stuff](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/agent-messages) |
@@ -18,12 +18,12 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Bots**<br>`beowulf.bots` | Gives projects named bots with shared memory and standing roles | [minhtri2710/bots-roam](https://github.com/minhtri2710/bots-roam/tree/2b6c90bce3a818dbd098f7d8c9cdec5a19bb2822) |
 | **Bots**<br>`howaboua.bots` | Brings mentionable agents into chats to read and reply | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/bots) |
 | **Captains**<br>`edgardo.captains` | Coordinates session crews through persistent captains that track plans and reports | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-captains) |
-| **Collies**<br>`ram4.captains` | Coordinates groups of sessions with long-running lead agents | [ram4-dev/rstack-pi-roam-plugins](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-captains) |
+| **Collies**<br>`ram4.captains` | Coordinates groups of sessions with long-running lead agents | [ram4-dev/rstack-pi-roam-plugins](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/c13893ad9d9fa078174788f98b9d436fcc862249/plugins/pi-captains) |
 | **continuo**<br>`continuo.core` | Maintains ongoing main chats and delegates longer work to threads | [giuseppeg/pi-continuo](https://github.com/giuseppeg/pi-continuo/tree/3250d1d82b229be2b42c552e3917d8ba3c9e6efb/plugins/core) |
-| **Coordinator**<br>`badlogic.coordinator` | Splits work into separate sessions and tracks them from one conversation | [badlogic/pi-roam-coordinator](https://github.com/badlogic/pi-roam-coordinator/tree/8e2900d84124157ed4c168d53245adef580210bc) |
+| **Coordinator**<br>`badlogic.coordinator` | Splits work into separate sessions and tracks them from one conversation | [badlogic/pi-roam-coordinator](https://github.com/badlogic/pi-roam-coordinator/tree/88d1c893d393c38d6edfe4a3d3b209a8fb2a1213) |
 | **Council**<br>`council` | Convenes independent model advisors before synthesizing a verdict | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/council) |
 | **Delegates**<br>`kthkuang.delegates` | Delegates projects and sessions to external agents with assigned roles | [KthKuang/pi-roam-delegates](https://github.com/KthKuang/pi-roam-delegates/tree/69454bfecd07c6f3578d285c74e15d3709368600) |
-| **Factory**<br>`souliane.factory` | Coordinates implementation and review agents on GitHub repositories | [souliane/pi-roam-factory](https://github.com/souliane/pi-roam-factory/tree/60256e5ede4d911153d3f0eb8f69b413139e7c40/plugins/factory) |
+| **Factory**<br>`souliane.factory` | Coordinates implementation and review agents on GitHub repositories | [souliane/pi-roam-factory](https://github.com/souliane/pi-roam-factory/tree/2463541c12d848ddff4c984678dc101da5f155f8/plugins/factory) |
 | **Fallow Commons**<br>`fallow.commons` | Flags overlapping work between sessions before an edit | [fallow-rs/fallow-roam](https://github.com/fallow-rs/fallow-roam/tree/0d49d7bdac892831702ca93ee63dc764943512e2) |
 | **Fusion orchestration**<br>`powerpack.fusion` | Delegates to specialized subagents in isolated Git worktrees | [shariqriazz/pi-roam-power-pack](https://github.com/shariqriazz/pi-roam-power-pack/tree/86b7ca4bc8f86cc34e3106c07dee480f39a1e051/plugins/fusion) |
 | **Guests**<br>`howaboua.guests` | Invites external agents such as ChatGPT Dot into chats | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/guests) |
@@ -50,5 +50,6 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Team Orchestrator**<br>`pikuka.teams` | Assigns workers their own models and reasoning levels | [madearga/pikuka-plugins](https://github.com/madearga/pikuka-plugins/tree/3dd6b1259470545eb850e2eff9e973da7d39f29a/plugins/teams) |
 | **Teamwork**<br>`beowulf.teamwork` | Runs approved projects in milestones with independent review | [minhtri2710/teamwork-roam](https://github.com/minhtri2710/teamwork-roam/tree/337f235775019ad081769770be942b588a6dcd02) |
 | **Tenpi Agents**<br>`tenpi.agents` | Shows subagent assignments above the composer | [moeghashim/tenpi](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/agents) |
+| **协作室**<br>`wangye.agent-room` | Runs several coding agents on one task in parallel and summarizes their results | [wangyePHD/pi-roam-plugins](https://github.com/wangyePHD/pi-roam-plugins/tree/3449482b68ca90e743469be75cf4fae0f5b240e7/plugins/agent-room) |
 
 [Back to all categories](../README.md)

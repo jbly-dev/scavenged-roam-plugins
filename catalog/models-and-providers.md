@@ -6,8 +6,8 @@ Community plugins · Source links open the exact folders checked. [About this sn
 
 | Plugin | What it does | Source |
 | --- | --- | --- |
-| **ACP Agents**<br>`acp` | Connects to Google Antigravity and Mistral Vibe over ACP | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/acp) |
-| **ACP agents**<br>`geminixiang.acp` | Connects Claude Code, Codex and Antigravity to chat over ACP | [geminixiang/pi-roam-plugins](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-acp) |
+| **ACP Agents**<br>`acp` | Connects to Google Antigravity and Mistral Vibe over ACP | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/b7c2b9eaa52a3a3d41d8d3deddc774f5c7cef3f9/acp) |
+| **ACP agents**<br>`geminixiang.acp` | Connects Claude Code, Codex and Antigravity to chat over ACP | [geminixiang/pi-roam-plugins](https://github.com/geminixiang/pi-roam-plugins/tree/2054f791068980915f6e044c4e4d7dc6993a28a4/plugins/pi-roam-acp) |
 | **AGY (harness)**<br>`rbf.agy` | Connects Google’s Antigravity CLI as a model provider | [rigelblu/pi-rbf](https://github.com/rigelblu/pi-rbf/tree/dab095d791f2ea56afc78a520b1cfea0f5a9d0a2/roam-plugins/rbf-agy) |
 | **Antigravity**<br>`david.antigravity` | Connects the local Antigravity CLI to Pi Roam conversation tools | [davidgasquez/dotfiles](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/antigravity) |
 | **Antigravity**<br>`edgardo.antigravity` | Adds Google Antigravity models and separate agent conversations through agy | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-antigravity) |
@@ -48,7 +48,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Mac Studio**<br>`local.macstudio` | Discovers and refreshes models from the local Mac Studio gateway | [jan-bures/pi-roam-plugins](https://github.com/jan-bures/pi-roam-plugins/tree/b8b2aee6e3654493e7985f37f01d70ee354e27f7/mac-studio/plugin) |
 | **Magpie**<br>`magpie.roam` | Discovers and uses models through a Magpie gateway | [Caismis/pi-roam-magpie](https://github.com/Caismis/pi-roam-magpie/tree/f018f405a4638ad25da2c049c2c25cdbd290e52d) |
 | **Marbat**<br>`marbat` | Connects to inference workers on the local network | [GholesrolK/pi-marbat](https://github.com/GholesrolK/pi-marbat/tree/ad8ab77d0e17948c13accaba20d513471f88d1ee) |
-| **Mistral Vibe**<br>`andornaut.vibe-acp` | Adds Mistral Vibe models through ACP with Pi Roam approvals | [andornaut/pi-roam-vibe-acp](https://github.com/andornaut/pi-roam-vibe-acp/tree/267e1b5e9e2b7b641046737b2562ab29af87dce5) |
+| **Mistral Vibe**<br>`andornaut.vibe-acp` | Adds Mistral Vibe models through ACP with Pi Roam approvals | [andornaut/pi-roam-vibe-acp](https://github.com/andornaut/pi-roam-vibe-acp/tree/169bcad7c3ab5d8a28b50c46c613affa88a6f585) |
 | **Mistral Vibe (fast ACP)**<br>`local.mistralvibe` | Adds Mistral Vibe models through a local ACP connection | [Mohammed-Ashour/fresh_start](https://github.com/Mohammed-Ashour/fresh_start/tree/df1bc3cc6ae95749218092d12e794d7f2d223347/pi-extensions/extensions/mistral-vibe/roam) |
 | **Mistral Vibe provider**<br>`local.vibe` | Connects Mistral Vibe through a local ACP agent | [huaxel/dotfiles](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/vibe) |
 | **Model favorites**<br>`satochiche.favorites` | Pins favorite models atop the picker | [michaelchiche/pi-roam-plugins](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/model-favorites) |
@@ -63,7 +63,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **NaN provider**<br>`gtrabanco.nan` | Adds NaN Builders text and image models to Pi Roam | [gtrabanco/pi-roam-nan-harness](https://github.com/gtrabanco/pi-roam-nan-harness/tree/e52370b14b693e52a51af3517f655f82706579e1) |
 | **Neuralwatt**<br>`aliou.neuralwatt` | Adds Neuralwatt models with per-request attribution | [aliou/pi-neuralwatt](https://github.com/aliou/pi-neuralwatt/tree/e1a36a1bd6b3b529f6f6758b90bcf3ec4de45def/packages/roam) |
 | **Neuralwatt**<br>`meridian.neuralwatt` | Syncs Neuralwatt models and shows energy and cost | [jonathan-s/pi-roam-neuralwatt](https://github.com/jonathan-s/pi-roam-neuralwatt/tree/5f2f3c041db5355dc8a75d5989d977029df9bbb7) |
-| **NewAPI Gateway**<br>`myroam.newapi` | Discovers and routes models through NewAPI gateways | [pzyyll/pi-myagent](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/newapi-provider) |
+| **NewAPI Gateway**<br>`myroam.newapi` | Discovers and routes models through NewAPI gateways | [pzyyll/pi-myagent](https://github.com/pzyyll/pi-myagent/tree/7a92205b05f4cbdee1a102ef4fe8a89230c8236c/roam/newapi-provider) |
 | **Ninerouter**<br>`ninerouter` | Syncs available models with 9router | [comercialsm2023/ninerouter](https://github.com/comercialsm2023/ninerouter/tree/ef381fa578bfcdbcadb552c7213b10973aab8811) |
 | **Ollama Cloud**<br>`john.ollamacloud` | Adds the live Ollama Cloud model catalog through API-key sign-in | [olsonjj/roam-ollama-plugin](https://github.com/olsonjj/roam-ollama-plugin/tree/63b9536bfcdfda68f640507e0650482bd3b220aa) |
 | **oMLX Provider for Pi Roam**<br>`modeldiscovery.openai` | Discovers models from oMLX and OpenAI-compatible providers | [rtpm/pi-roam-omlx-provider](https://github.com/rtpm/pi-roam-omlx-provider/tree/496b92874ad0f5722e0fa3711e52d2eba606d0d2) |
@@ -80,7 +80,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Role models**<br>`tenant.hc-roles` | Configures models for coordinator, researcher and reviewer roles | [ryg40/tenant-pi-roam-core](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-roles) |
 | **tiny-ai-gateway**<br>`ashiknesin.tiny-ai-gateway` | Discovers models available through a tiny-ai-gateway connection | [AshikNesin/tiny-ai-gateway](https://github.com/AshikNesin/tiny-ai-gateway/tree/76df98f3b256b65f9e9237d5d8f6f988288d6da4/integrations/pi-roam) |
 | **WorkBuddy AI**<br>`lutfi238.workbuddy` | Connects WorkBuddy models with browser sign-in | [lutfi238/pi-workbuddy](https://github.com/lutfi238/pi-workbuddy/tree/3370d2105ea421f7b3afd7f75b63238349cc028c/roam) |
-| **xAI SuperGrok**<br>`myroam.supergrok` | Connects SuperGrok or X Premium through cli-chat-proxy | [pzyyll/pi-myagent](https://github.com/pzyyll/pi-myagent/tree/265c46c7f2ebdd97ad7ba9c406682e2f1d7927a3/roam/xai-supergrok) |
+| **xAI SuperGrok**<br>`myroam.supergrok` | Connects SuperGrok or X Premium through cli-chat-proxy | [pzyyll/pi-myagent](https://github.com/pzyyll/pi-myagent/tree/7a92205b05f4cbdee1a102ef4fe8a89230c8236c/roam/xai-supergrok) |
 | **砼砼的AI网关**<br>`tosspig.tsgw` | Integrates TSGW models, protocols and tools | [tossp/pi-roam-tsgw](https://github.com/tossp/pi-roam-tsgw/tree/7c89e7c9da1f38bba89168068817972811c560ae) |
 
 [Back to all categories](../README.md)

@@ -6,10 +6,11 @@ Community plugins · Source links open the exact folders checked. [About this sn
 
 | Plugin | What it does | Source |
 | --- | --- | --- |
-| **Add to chat**<br>`rgbkrk.add-to-chat` | Sends selected assistant text back to chat | [rgbkrk/pi-add-to-chat](https://github.com/rgbkrk/pi-add-to-chat/tree/26ab800afe5991d9e47585ff05b4c6e9c224d495) |
+| **Add to chat**<br>`rgbkrk.add-to-chat` | Adds selected assistant text and a reply to the composer as an annotation | [rgbkrk/pi-plugins](https://github.com/rgbkrk/pi-plugins/tree/371f342477373581f56021f482af0b8945671a2c/plugins/add-to-chat) |
 | **Android image paste**<br>`x0.android-paste` | Pastes clipboard images into chat on Android | [3x0dio/pi-roam-firefox-android-paste](https://github.com/3x0dio/pi-roam-firefox-android-paste/tree/6a95fd9394443cee2665ebd0e24f6344cb6b8d3e) |
 | **Annotate**<br>`pedroklein.annotate` | Collects edits and questions about selected passages into one reply | [PedroKlein/pi-roam-plugins](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/annotate) |
 | **Annotations**<br>`david.annotations` | Quotes selected reply text with an annotation in the draft | [davidgasquez/dotfiles](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/annotations) |
+| **Annotations**<br>`edgardo.annotations` | Collects comments on selected text to send with the next message | [Yoliani/pi-roam-stack](https://github.com/Yoliani/pi-roam-stack/tree/3cf777caa714670427caf54fad6bad4819225b1e/plugins/pi-roam-annotations) |
 | **Annotations**<br>`sagmans.annotations` | Attaches inline notes to selected assistant text | [sagmans/pi-roam-annotations](https://github.com/sagmans/pi-roam-annotations/tree/0f0096c836c1f7c070e18c9774d623c6ef130a66) |
 | **Answer**<br>`g335g.answer` | Turns an AI reply's questions into choices and a draft | [335g/pi-roam-plugins](https://github.com/335g/pi-roam-plugins/tree/dc3bdc8599ab761ad42d845a29575b4d422bd750/plugins/answer) |
 | **Answer Actions**<br>`chrisbyboston.answer-actions` | Lets multiple plugins add buttons below finished answers | [chrisbyboston/pi-roam-plugins](https://github.com/chrisbyboston/pi-roam-plugins/tree/f57d021aca643b202f5808b8e0e3fd34da2481f4/plugins/answer-actions) |
@@ -52,7 +53,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Quote selection**<br>`roam-extras.quote-selection` | Quotes just the selected part of a reply | [afar-cmyk/roam-extras](https://github.com/afar-cmyk/roam-extras/tree/4ba8d059e6942b9a87f0356752839c05f6f03233/plugins/quote-selection) |
 | **Quote Selection**<br>`stefan.quote` | Quotes selected text from either side of chat | [sotte/pi-roam-quote-selection](https://github.com/sotte/pi-roam-quote-selection/tree/75b56e1adfd1074d2a61886bc7c031868e6681e0) |
 | **Reactions**<br>`howaboua.reactions` | Sends reactions on finished replies as feedback to the agent | [IgorWarzocha/howaboua-agent-stuff](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/reactions) |
-| **Rich Composer**<br>`rgbkrk.composer` | Adds rich text formatting, lists and code blocks to the message editor | [rgbkrk/pi-plugins](https://github.com/rgbkrk/pi-plugins/tree/b84313273921d128511997687f87a9c5bf26bc35/plugins/composer) |
+| **Rich Composer**<br>`rgbkrk.composer` | Adds rich text formatting, lists and code blocks to the message editor | [rgbkrk/pi-plugins](https://github.com/rgbkrk/pi-plugins/tree/371f342477373581f56021f482af0b8945671a2c/plugins/composer) |
 | **Roam Ask**<br>`roam.ask` | Collects written and multiple-choice answers from people | [haytham818/pi-roam-plugins](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/packages/roam-ask) |
 | **Selection actions**<br>`mtgr.selection-actions` | Quotes selected text in a reply or copies it as plain text or Markdown | [Mt1Gr/agents-native-slopware](https://github.com/Mt1Gr/agents-native-slopware/tree/2caf09a65ee71fb6e3fe8896b24aae0a39e5003f/pi-roam/plugins/selection-actions) |
 | **Selection Bar**<br>`btcjon.selection-bar` | Adds quick actions for selected text in replies | [btcjon/pi-roam-plugins](https://github.com/btcjon/pi-roam-plugins/tree/8301113ba2910b1dd8db7b04178b0aa56eabc3d5/plugins/selection-bar) |
