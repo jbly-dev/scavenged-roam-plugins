@@ -6,8 +6,8 @@ Community plugins · Source links open the exact folders checked. [About this sn
 
 | Plugin | What it does | Source |
 | --- | --- | --- |
-| **Amp layout**<br>`fbraza.amplayout` | Arranges Pi Roam coding views in an Amp-style layout | [fbraza/amp-for-pi](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-layout) |
-| **Amp look**<br>`fbraza.amp-look` | Styles Pi Roam with Amp typography, themes and controls | [fbraza/amp-for-pi](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-look) |
+| **Amp layout**<br>`fbraza.amplayout` | Arranges Pi Roam coding views in an Amp-style layout | [fbraza/amp-for-pi](https://github.com/fbraza/amp-for-pi/tree/33fb78baad5395abae2678ac051c1c3f6b4388df/plugins/amp-layout) |
+| **Amp look**<br>`fbraza.amp-look` | Styles Pi Roam with Amp typography, themes and controls | [fbraza/amp-for-pi](https://github.com/fbraza/amp-for-pi/tree/33fb78baad5395abae2678ac051c1c3f6b4388df/plugins/amp-look) |
 | **Arcs**<br>`tothemoon.arcs` | Combines a glass sidebar, galaxy background and tabs | [FasalZein/pi-roam-arc](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/arcs) |
 | **Ascend**<br>`ascend` | Unifies the composer, triage feed, session list, and VM status | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/ascend) |
 | **Aurora Glass**<br>`bestdonger.aurora-glass` | Adds an aurora theme with glass surfaces | [bestdonger/pi-roam-aurora-glass](https://github.com/bestdonger/pi-roam-aurora-glass/tree/7a881383359beaf6dc31d289daf6810e157ebd1b) |
@@ -25,14 +25,14 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Framelift**<br>`local.frame` | Frames the sidebar and title bar around a darker content card | [Mayhopar/i-need-to-pi](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/framelift) |
 | **Frost**<br>`rolandk.frost` | Adds five palettes, rounded messages and a floating composer | [rolandkakonyi/pi-roam-themes](https://github.com/rolandkakonyi/pi-roam-themes/tree/16a44102726f180ab9ebe726f540734288058be2/themes/frost) |
 | **Full Width**<br>`sagmans.fullwidth` | Expands chat rows to the full pane width | [sagmans/pi-roam-fullwidth](https://github.com/sagmans/pi-roam-fullwidth/tree/ee1f36717f521d40434b83aee0979efc9526998a) |
-| **gd-ui**<br>`gdezan.gd-ui` | Restyles the Coding view with separately configurable interface changes | [gdezan/pi-gd](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/gd-ui) |
+| **gd-ui**<br>`gdezan.gd-ui` | Restyles the Coding view with separately configurable interface changes | [gdezan/pi-gd](https://github.com/gdezan/pi-gd/tree/7749ed7eb38806b7cae81a97d282162a80a661f1/roam/plugins/gd-ui) |
 | **Gilt Theme**<br>`soleone.gilt-theme` | Styles Roam with Gilt’s obsidian and parchment palette | [Soleone/gilt](https://github.com/Soleone/gilt/tree/6bd2dd48d2967b4dbf0316d4fd519042f8954d16/apps/pi-roam) |
 | **Glass**<br>`vojtech.glass` | Pairs a minimal sidebar with an inset work area | [dontpanicv/pi-plugins](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/glass) |
 | **Gruvbox**<br>`acme.gruvbox` | Applies Gruvbox colors in light and dark modes | [Wpelletier01/my-pi](https://github.com/Wpelletier01/my-pi/tree/f7f58d70e4b3273d5f4c348413a0d077477068e1/gruvbox) |
 | **Hide sharing**<br>`vantuh.no-share` | Hides sharing and invitation controls from the interface | [vantuh/pi-roam-plugins](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/no-share) |
 | **Hooty**<br>`hooty.ui` | Applies Hooty's styling and adds approvals, sharing and notifications | [openseek-x/Hooty](https://github.com/openseek-x/Hooty/tree/777d6ad3163c8b0d5cb99247fbb90c021ad0aa89/plugins/hooty-ui) |
 | **Ink Meridian**<br>`damitzi.ink-meridian` | Applies Ink Meridian dark styling with Paper Mono for code | [damtzi/pi-roam-ink-meridian](https://github.com/damtzi/pi-roam-ink-meridian/tree/0d71286324fc012d62f005bf1be99819a847b415) |
-| **Inkwell**<br>`quangthai.theme` | Adds 21 palettes with light and dark variants | [QuangThai/pi-roam-theme](https://github.com/QuangThai/pi-roam-theme/tree/b7ec7567d16a1852ec181a0f6c63a3e4ef78b6a7) |
+| **Inkwell**<br>`quangthai.theme` | Adds 21 palettes with light and dark variants | [QuangThai/pi-roam-theme](https://github.com/QuangThai/pi-roam-theme/tree/c2518551a1b44b728ca57d0616ccefa7ef867397) |
 | **Linear theme**<br>`limouren.linear` | Styles navigation, tabs and conversation controls after Linear | [limouren/pi-roam-linear](https://github.com/limouren/pi-roam-linear/tree/27b07904e5f21bcbeb3c70bb0fd50d243917df16) |
 | **Living Cappadocia**<br>`erkul.living-cappadocia` | Adds a Living Cappadocia badge to the title bar | [emircanerkul/living-cappadocia](https://github.com/emircanerkul/living-cappadocia/tree/9c7205e4d4037852dfc3582db681ddcaaec609db) |
 | **Lookie**<br>`sagmans.lookie` | Adds translucent panels over blurred wallpaper | [sagmans/pi-roam-lookie](https://github.com/sagmans/pi-roam-lookie/tree/8f608d36d15e5baf7ad8e380b8084827d286c066) |
@@ -60,10 +60,12 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Sidebar tweaks**<br>`damitzi.sidebar-tweaks` | Reorganizes sidebar headings and adds a sliding sidebar | [damtzi/pi-roam-sidebar-tweaks](https://github.com/damtzi/pi-roam-sidebar-tweaks/tree/b8c96cf743e124fddae0aa37ccbedafbaa603ad9) |
 | **Soft UI**<br>`kittipos.soft-ui` | Restyles Pi Roam with rounded controls and a lighter sidebar | [Lightbridge-KS/pi-soft-ui](https://github.com/Lightbridge-KS/pi-soft-ui/tree/f150006ec6bea2b77b38705c371bbc606908d966) |
 | **Tenpi**<br>`tenpi` | Adds two alternative themes including compact Tenpi | [moeghashim/tenpi](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/theme) |
+| **Terminal Tabs**<br>`skapator.terminaltabs` | Moves the desktop terminal list into a row of tabs | [kostasxyz/pi-roam-terminal-tabs](https://github.com/kostasxyz/pi-roam-terminal-tabs/tree/466854bcb03be136575aa5bd0193f349ec87adae) |
 | **Tern look**<br>`ferdinando.tern-look` | Applies Tern themes, typography, rounded panes and interface animations | [AlucarDWeb/pi-tern-look](https://github.com/AlucarDWeb/pi-tern-look/tree/a62a9c714646284a73a30802810691aca00fbbf7) |
 | **Theme & Fonts**<br>`xingkaixin.appearance` | Combines GitHub palettes with personal font choices | [xingkaixin/pi-roam-plugins](https://github.com/xingkaixin/pi-roam-plugins/tree/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-appearance) |
 | **Theme: Catppuccin Mocha**<br>`estebanforge.themecatppuccinmocha` | Applies Catppuccin Mocha colors to Pi Roam dark mode | [EstebanForge/pi-roam-plugins](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/theme-catppuccin-mocha) |
 | **Themes**<br>`luongnv89.themes` | Adds palettes including Aura, Omarchy and Synthwave ’84 | [luongnv89/pi-roam-plugins](https://github.com/luongnv89/pi-roam-plugins/tree/3ead49b8838d6e0c3fc63b88bdf6f4f83f52c9ce/plugins/themes) |
+| **Themes**<br>`pedroklein.themes` | Follows the active color scheme from the themes CLI | [PedroKlein/pi-roam-plugins](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/themes) |
 | **Themes**<br>`rcarmo.themes` | Coordinates interface, syntax and terminal color palettes | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/themes) |
 | **Themes**<br>`roman.themes` | Switches custom palettes with system appearance | [Narwhai/pi-roam-themes](https://github.com/Narwhai/pi-roam-themes/tree/9b682035746683b7fa1bc5a66b97e895d4f94979) |
 | **Themes**<br>`sudoish.themes` | Adds Babi, Gruvbox Dark, Dracula and One Dark | [sudoish/pi-themes](https://github.com/sudoish/pi-themes/tree/8031888033085410cbd4945a52c981e5aedf4c50) |

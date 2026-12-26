@@ -7,7 +7,7 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | Plugin | What it does | Source |
 | --- | --- | --- |
 | **Auto-Continue**<br>`auto-continue` | Resumes opted-in threads after temporary provider failures or token cutoffs | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/auto-continue) |
-| **Automation**<br>`badlogic.automation` | Wakes session agents on timers with tasks they set | [badlogic/pi-roam-automation](https://github.com/badlogic/pi-roam-automation/tree/f9b110d9598602e445b9f61a2f782fb4ae6b5485) |
+| **Automation**<br>`badlogic.automation` | Schedules one-time or recurring tasks for session agents | [badlogic/pi-roam-automation](https://github.com/badlogic/pi-roam-automation/tree/c67028500948c8c5cafb14057df8142e53a0e43c) |
 | **Automation**<br>`dbachelder.automation` | Wakes session agents on a schedule with configured tasks | [dbachelder/pi-roam-automation](https://github.com/dbachelder/pi-roam-automation/tree/912544925d2fb311156f7c58bbae683e653e869b) |
 | **Automations**<br>`automations` | Schedules agent runs with selectable models and execution targets | [thelaggingway/pi-roam-plugins](https://github.com/thelaggingway/pi-roam-plugins/tree/6a353426c5389a0ca27d73444e5d2d9f70fb097c/automations) |
 | **Automations**<br>`ram4.automations` | Starts sessions or sends messages at scheduled times | [ram4-dev/rstack-pi-roam-plugins](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-automations) |

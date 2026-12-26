@@ -37,7 +37,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **AlucarDWeb/pi-tern-look** · [Tern look](https://github.com/AlucarDWeb/pi-tern-look/tree/a62a9c714646284a73a30802810691aca00fbbf7) `ferdinando.tern-look`
 - **AlucarDWeb/pi-vim** · [Vim](https://github.com/AlucarDWeb/pi-vim/tree/d6f0f72d3c4a8395c7d57dda0d748de24a78e58d) `ferdinando.vim`
 - **andornaut/pi-roam-context-autocompact** · [Context autocompact](https://github.com/andornaut/pi-roam-context-autocompact/tree/6444b61220c4ce9cdb888462f05f9185c125d4fc) `andornaut.context-autocompact`
-- **andornaut/pi-roam-llama-cpp** · [llama.cpp](https://github.com/andornaut/pi-roam-llama-cpp/tree/ac367b7943f0a5142ecb200af80492f564e060b6) `andornaut.llama-cpp`
+- **andornaut/pi-roam-llama-cpp** · [llama.cpp](https://github.com/andornaut/pi-roam-llama-cpp/tree/427370bae16a14968306c2f9de0b64b56e449b61) `andornaut.llama-cpp`
 - **andornaut/pi-roam-model-filter** · [Model filter](https://github.com/andornaut/pi-roam-model-filter/tree/6c2fa831326adf78c767253ab6f13051e8d58b36) `andornaut.model-filter`
 - **andornaut/pi-roam-pi-sync** · [Pi sync](https://github.com/andornaut/pi-roam-pi-sync/tree/12e3a45d22a135e394897b4d9cb33253337c1866) `andornaut.pi-sync`
 - **andornaut/pi-roam-plugin-settings** · [Plugin settings](https://github.com/andornaut/pi-roam-plugin-settings/tree/d542579ad31478ec5f84dff0e2f7fa85cf2fb5a8) `andornaut.plugin-settings`
@@ -54,7 +54,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [T3 Code watch](https://github.com/ankitson/roamans/tree/71d891eb5b182af57349de215b1e56494d2e0ccb/t3-watch) `ankit.t3-watch`
 - **anulman/pippi** · [Pippi](https://github.com/anulman/pippi/tree/c4aac7c37a63aa62f63410853977366e7c222ed9/plugins/pippi) `pippi.host`
 - **argenkiwi/pi-iroh-link** · [Iroh link](https://github.com/argenkiwi/pi-iroh-link/tree/76be046ff4a99c2cf8d008cd331fc70e4ee29abc) `leandro.iroh-link`
-- **arnim/pi-roam-session-breakdown** · [Session Breakdown](https://github.com/arnim/pi-roam-session-breakdown/tree/4d1843f224ff798fa640e3ca2d2e3b849ebb8cf1) `arnim.session-breakdown`
+- **arnim/pi-roam-session-breakdown** · [Session Breakdown](https://github.com/arnim/pi-roam-session-breakdown/tree/b99971b09104bd82c4fd3d4b2d643f11072e4e24) `arnim.session-breakdown`
 - **arosstale/pi-roam-isf** · [Infinite Software Factory](https://github.com/arosstale/pi-roam-isf/tree/a84c073ef152997d8ebaf7d8cad342c26137a425) `artale.isf`
 - **AshikNesin/pi-roam-rocket** · [Rocket](https://github.com/AshikNesin/pi-roam-rocket/tree/6cec5027558606cebb5437eb41c537707245e694) `rocket`
 - **AshikNesin/tiny-ai-gateway** · [tiny-ai-gateway](https://github.com/AshikNesin/tiny-ai-gateway/tree/76df98f3b256b65f9e9237d5d8f6f988288d6da4/integrations/pi-roam) `ashiknesin.tiny-ai-gateway`
@@ -63,12 +63,13 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 
 ### B
 
-- **badlogic/pi-gamelab** · [Game lab](https://github.com/badlogic/pi-gamelab/tree/6df468ef5c7d477e5e8b90df160867fbe0502a37) `demo.gamelab`
-- **badlogic/pi-roam-approvals** · [Bash approvals](https://github.com/badlogic/pi-roam-approvals/tree/3248ee6ffc263ed177171ce38171b4634524a85c) `badlogic.approvals`
-- **badlogic/pi-roam-automation** · [Automation](https://github.com/badlogic/pi-roam-automation/tree/f9b110d9598602e445b9f61a2f782fb4ae6b5485) `badlogic.automation`
-- **badlogic/pi-roam-discord** · [Discord](https://github.com/badlogic/pi-roam-discord/tree/37e1c050557b800ea34e8f091d0454d954a80fe9) `badlogic.discord`
-- **badlogic/pi-roam-gondolin** · [Gondolin sandboxes](https://github.com/badlogic/pi-roam-gondolin/tree/ab1218c2a18ec5bd6d43a913c4c11afb6e4ebf4e) `badlogic.gondolin`
-- **badlogic/pi-roam-voice** · [Voice mode](https://github.com/badlogic/pi-roam-voice/tree/c30cd7be0c14628c98866987191f87b5c036eb22) `badlogic.voice`
+- **badlogic/pi-gamelab** · [Game lab](https://github.com/badlogic/pi-gamelab/tree/f3e630163e17199a6385fc52a1478aa047ef2dca) `demo.gamelab`
+- **badlogic/pi-roam-approvals** · [Bash approvals](https://github.com/badlogic/pi-roam-approvals/tree/47f8021a68c45a46e781feae5b3eb418a4457069) `badlogic.approvals`
+- **badlogic/pi-roam-automation** · [Automation](https://github.com/badlogic/pi-roam-automation/tree/c67028500948c8c5cafb14057df8142e53a0e43c) `badlogic.automation`
+- **badlogic/pi-roam-coordinator** · [Coordinator](https://github.com/badlogic/pi-roam-coordinator/tree/8e2900d84124157ed4c168d53245adef580210bc) `badlogic.coordinator`
+- **badlogic/pi-roam-discord** · [Discord](https://github.com/badlogic/pi-roam-discord/tree/7719bc5977931939617424969a3b4203eec4a119) `badlogic.discord`
+- **badlogic/pi-roam-gondolin** · [Gondolin sandboxes](https://github.com/badlogic/pi-roam-gondolin/tree/3bc1e0f630141f14e9def3556a9c915593d2001e) `badlogic.gondolin`
+- **badlogic/pi-roam-voice** · [Voice mode](https://github.com/badlogic/pi-roam-voice/tree/9f82df1ec9a5a9891963a05814afaa6eb9d6611d) `badlogic.voice`
 - **balaenis/pi-x-ide** · [Pi x IDE](https://github.com/balaenis/pi-x-ide/tree/f0ef2e317e8bf4910954713af30d39e847a5f478/packages/pi-roam) `pi-x-ide`
 - **bestdonger/pi-roam-aurora-glass** · [Aurora Glass](https://github.com/bestdonger/pi-roam-aurora-glass/tree/7a881383359beaf6dc31d289daf6810e157ebd1b) `bestdonger.aurora-glass`
 - **bogdan-nicaa/project-hub** · [Project Hub](https://github.com/bogdan-nicaa/project-hub/tree/373aff4127d78019b2586cf9995b2aa9590cf1fc) `bogdannicaa.projecthub`
@@ -119,7 +120,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **ClickPM/pi-roam-odin** · [Odin Remastered bridge](https://github.com/ClickPM/pi-roam-odin/tree/cc04a81c6b7973bc9825bdbf018d383fe3e4f33b/plugin) `clickpm.odin`
 - **clothespin/pi-codemode-haskell** · [Haskell codemode for Pi](https://github.com/clothespin/pi-codemode-haskell/tree/40db99edc3d085f86a24df9665d0853cbf300ac7) `clothespin.haskell`
 - **codewiresh/pi-roam-codewire** · [Codewire](https://github.com/codewiresh/pi-roam-codewire/tree/0e32025726366d4abf57c62dc979f0b2db567c87) `codewire.environments`
-- **comercialsm2023/ninerouter** · [Ninerouter](https://github.com/comercialsm2023/ninerouter/tree/4ab3371b55b98a442a702276c91669f9ec023b24) `ninerouter`
+- **comercialsm2023/ninerouter** · [Ninerouter](https://github.com/comercialsm2023/ninerouter/tree/ef381fa578bfcdbcadb552c7213b10973aab8811) `ninerouter`
 - **crpier/pi-roam-plugins** · 18 plugins
   - [Cache miss warnings](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/cache-miss) `crpier.cachemiss`
   - [Cache-preserving compaction](https://github.com/crpier/pi-roam-plugins/tree/0828f1c8779387457983b2412f7602d85b84524c/compaction) `pi-roam-compaction`
@@ -195,6 +196,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Pipes CI](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/pipes-ci) `vojtech.pipesci`
   - [Reminders](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/reminders) `vojtech.reminders`
   - [Spaces](https://github.com/dontpanicv/pi-plugins/tree/e4a9598dd51961646165fb708deab28131c8c865/spaces) `vojtech.spaces`
+- **drewinglis/pi-roam-auto-compact** · [Auto compaction](https://github.com/drewinglis/pi-roam-auto-compact/tree/b79b37e6e813abd6dbd31712451188eee4d8bdae) `drewinglis.auto-compact`
 - **drewinglis/pi-roam-background** · [Background commands](https://github.com/drewinglis/pi-roam-background/tree/b250c2eb8fc3eb73314faaf0a75726eb8e0c3033) `drewinglis.background`
 - **drewinglis/pi-roam-otel** · [OpenTelemetry metrics](https://github.com/drewinglis/pi-roam-otel/tree/ea3f3d2b22094da747d8a21cc143ea6802f8f2b1) `drewinglis.otel`
 - **DrOlu/hyp-audit-trail** · [Audit trail](https://github.com/DrOlu/hyp-audit-trail/tree/fea41c0af783d565b1f873fbeba5868f0dfca8ad) `hyp.audit-trail`
@@ -223,9 +225,9 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **emircanerkul/living-cappadocia** · [Living Cappadocia](https://github.com/emircanerkul/living-cappadocia/tree/9c7205e4d4037852dfc3582db681ddcaaec609db) `erkul.living-cappadocia`
 - **enkelm/pi-roam-tailnet** · [Tailnet](https://github.com/enkelm/pi-roam-tailnet/tree/bd440016ad10912e90c175cbe3a2642867d92509) `enkelm.tailnet`
 - **ernanhughes/radar** · [Cognitive Radar](https://github.com/ernanhughes/radar/tree/6f46c2daf992870ba047aa5209100ccb6c889c66/roam-plugin) `ernanhughes.radar`
-- **EstebanForge/pi-roam-plugins** · 19 plugins
+- **EstebanForge/pi-roam-plugins** · 20 plugins
   - [Agent Memory](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/agentmemory) `estebanforge.agentmemory`
-  - [Agents MD](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/agents-md) `estebanforge.agentsmd`
+  - [Agents MD](https://github.com/EstebanForge/pi-roam-plugins/tree/878a25a47f55a0e21f898259ec9f794594e3c6b1/plugins/agents-md) `estebanforge.agentsmd`
   - [Antigravity](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/antigravity-provider) `estebanforge.antigravityprovider`
   - [Asana](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/asana-me) `estebanforge.asaname`
   - [Ask Peer](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/ask-peer) `estebanforge.askpeer`
@@ -238,11 +240,13 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Observational Memory](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/observational-memory) `estebanforge.observationalmemory`
   - [Redact Secrets](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/redact-secrets) `estebanforge.redactsecrets`
   - [RTK Optimizer](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/rtk-optimizer) `estebanforge.rtkoptimizer`
+  - [Session Auto Name](https://github.com/EstebanForge/pi-roam-plugins/tree/878a25a47f55a0e21f898259ec9f794594e3c6b1/plugins/session-auto-name) `estebanforge.sessionautoname`
   - [Slack](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/slack-me) `estebanforge.slackme`
   - [Theme: Catppuccin Mocha](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/theme-catppuccin-mocha) `estebanforge.themecatppuccinmocha`
   - [Todos](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/todos) `estebanforge.todos`
   - [Web Providers](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/web-providers) `estebanforge.webproviders`
   - [Zendesk](https://github.com/EstebanForge/pi-roam-plugins/tree/eb56575d79cd537b1459b8cbc27491113988daee/plugins/zendesk-me) `estebanforge.zendeskme`
+- **ethanolivertroy/pi-roam-plugins** · [draw.io](https://github.com/ethanolivertroy/pi-roam-plugins/tree/4bd3d4d29903723fe44c9a2900ac0f7458bc2e2f/plugins/drawio) `troy.drawio`
 - **Excoriate/pi-roam-workbench** · [Workbench](https://github.com/Excoriate/pi-roam-workbench/tree/1e46845502db9f95a34151e18c32c42fb0e3d6a3) `stdlib.workbench`
 
 ### F
@@ -258,9 +262,9 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Terminal](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/terminal) `tothemoon.terminal`
   - [Usage limits](https://github.com/FasalZein/pi-roam-arc/tree/185988766e004bf42d844b8a6abf2ddcf78a06a8/usage) `tothemoon.usage`
 - **fbraza/amp-for-pi** · 6 plugins
-  - [Amp home](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-home) `fbraza.amphome`
-  - [Amp layout](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-layout) `fbraza.amplayout`
-  - [Amp look](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/amp-look) `fbraza.amp-look`
+  - [Amp home](https://github.com/fbraza/amp-for-pi/tree/33fb78baad5395abae2678ac051c1c3f6b4388df/plugins/amp-home) `fbraza.amphome`
+  - [Amp layout](https://github.com/fbraza/amp-for-pi/tree/33fb78baad5395abae2678ac051c1c3f6b4388df/plugins/amp-layout) `fbraza.amplayout`
+  - [Amp look](https://github.com/fbraza/amp-for-pi/tree/33fb78baad5395abae2678ac051c1c3f6b4388df/plugins/amp-look) `fbraza.amp-look`
   - [Anthropic usage](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/usage-anthropic) `fbraza.usage-anthropic`
   - [Model usage](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/model-usage) `fbraza.modelusage`
   - [Radius usage](https://github.com/fbraza/amp-for-pi/tree/ebfcb71cf57f28a26ba0e8020cbcfa62bffcf53d/plugins/usage-radius) `fbraza.usage-radius`
@@ -293,15 +297,15 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 ### G
 
 - **gdezan/pi-gd** · 10 plugins
-  - [Antigravity](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/antigravity) `gdezan.antigravity`
-  - [Commits](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/commits) `gdezan.commits`
+  - [Antigravity](https://github.com/gdezan/pi-gd/tree/7749ed7eb38806b7cae81a97d282162a80a661f1/roam/plugins/antigravity) `gdezan.antigravity`
   - [Compaction](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/compaction) `gdezan.compaction`
-  - [gd-ui](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/gd-ui) `gdezan.gd-ui`
+  - [gd-ui](https://github.com/gdezan/pi-gd/tree/7749ed7eb38806b7cae81a97d282162a80a661f1/roam/plugins/gd-ui) `gdezan.gd-ui`
+  - [Git](https://github.com/gdezan/pi-gd/tree/7749ed7eb38806b7cae81a97d282162a80a661f1/roam/plugins/gd-git) `gdezan.git`
   - [Orchestrate](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/orchestrate) `gdezan.orchestrate`
   - [Provider usage](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/provider-usage) `gdezan.provider-usage`
   - [Questions](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/questions) `gdezan.questions`
   - [Subagent threads](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/subagent-threads) `gdezan.subagent-threads`
-  - [Text generator](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/text-generator) `gdezan.text-generator`
+  - [Text generator](https://github.com/gdezan/pi-gd/tree/7749ed7eb38806b7cae81a97d282162a80a661f1/roam/plugins/text-generator) `gdezan.text-generator`
   - [Web search](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/web-search) `gdezan.web-search`
 - **geminixiang/pi-roam-plugins** · 7 plugins
   - [ACP agents](https://github.com/geminixiang/pi-roam-plugins/tree/5e8c7019aa9ab86a6938f41ee4b0a8810c761b69/plugins/pi-roam-acp) `geminixiang.acp`
@@ -327,7 +331,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **globo-gobo-99/bottle-buddy** · [Bottle-Buddy](https://github.com/globo-gobo-99/bottle-buddy/tree/d21108b38a6e8b1ba8aed19322d6793838f9e653) `bottle.buddy`
 - **globo-gobo-99/bottle-chat** · [Bottle-Chat](https://github.com/globo-gobo-99/bottle-chat/tree/6dcf3abcfa6ac435aa52ab71b8abed8eabe87726) `bottle.chat`
 - **globo-gobo-99/bottle-obsidian** · [Bottle-Obsidian](https://github.com/globo-gobo-99/bottle-obsidian/tree/329a99ac4c8f7851477150d60f06063e9f86d672) `bottle.obsidian`
-- **globo-gobo-99/bottle-voice** · [Bottle-Voice](https://github.com/globo-gobo-99/bottle-voice/tree/84b8f8d39471c36e4919da9187f118616ecb8b6e) `bottle.voice`
+- **globo-gobo-99/bottle-voice** · [Bottle-Voice](https://github.com/globo-gobo-99/bottle-voice/tree/0305d42abaa717ba7d832db4af225d8635bd3e19) `bottle.voice`
 - **globo-gobo-99/roam-tty** · [Roam TTY](https://github.com/globo-gobo-99/roam-tty/tree/965a1fdeeddbbaf8f8d0b86de7217b2f7c0b628f) `roam.tty`
 - **grigio/donsetch-pi-roam** · [DonSeTch Tools](https://github.com/grigio/donsetch-pi-roam/tree/3d744baff8d09dde59d5e42f1a9f0ce91ed3e5b0) `donsetch.tools`
 - **grigio/yextractor-pi-roam** · [YExtractor](https://github.com/grigio/yextractor-pi-roam/tree/610c772aad67942e91e27f80a470abead468e962) `yextractor`
@@ -404,6 +408,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Routines](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/routines) `howaboua.routines`
   - [Skills](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/better-skills-tool) `howaboua.skills`
   - [Suggestions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/a18740ff1e294a6e37dbd68de4806721dfc97387/roam/plugins/suggestions) `howaboua.suggestions`
+- **igouss/pi-roam-accounts** · [External Accounts](https://github.com/igouss/pi-roam-accounts/tree/906eef5a57ce3ca0d46175b122a9fd93750072c1) `igouss.accounts`
 - **IliaFF/my_pi_roam** · 8 plugins
   - [Algo Visualizer](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/algo-visualizer) `my-pi-roam.algo`
   - [Codex Usage](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/codex-usage) `local.codex-usage`
@@ -415,11 +420,12 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Token Speed](https://github.com/IliaFF/my_pi_roam/tree/5abd2f63048697bef957780918e464f219aded9a/plugins/token-speed) `local.tokenspeed`
 - **introspection-org/recipes** · [Recipes](https://github.com/introspection-org/recipes/tree/fdb953a9b8a802a60beb70711f1eb8c0a02bdc46/src/roam/plugin) `introspection.recipes`
 - **ipfans/pi-roam-cliproxyapi-provider** · [pi-roam-cliproxyapi-provider](https://github.com/ipfans/pi-roam-cliproxyapi-provider/tree/2ec81f101de7d07ef905b08a1d522f454871ba33) `com.acgso.cliproxyapi`
-- **irfansofyana/my-pi-roam** · 5 plugins
+- **irfansofyana/my-pi-roam** · 6 plugins
   - [Learned skills](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/learned-skills) `learned-skills`
   - [Memory](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/memory) `memory`
   - [Mermaid Studio](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/mermaid-studio) `mermaid-studio`
-  - [Threads](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/threads) `threads`
+  - [Threads](https://github.com/irfansofyana/my-pi-roam/tree/71de1f87b59d46452e2c6672d6f10362cc135a66/plugins/threads) `threads`
+  - [Todos](https://github.com/irfansofyana/my-pi-roam/tree/71de1f87b59d46452e2c6672d6f10362cc135a66/plugins/todos) `todos`
   - [Web tools](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/web-tools) `web-tools`
 - **IsroilovA/pi-switchboard** · [Pi Switchboard](https://github.com/IsroilovA/pi-switchboard/tree/5046a3361fb08991e583a8dfd989f422b1c8ed1a) `aisroilov.switchboard`
 - **itlantu/pi-roam-cost** · [Pi Roam Cost](https://github.com/itlantu/pi-roam-cost/tree/69dc0e66e0e0dbbf7fd3110935a90f80f1667448) `pi-roam-cost`
@@ -428,20 +434,27 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 ### J
 
 - **jal-co/pi-roam-spotify** · [SpotiPi](https://github.com/jal-co/pi-roam-spotify/tree/7190e05700bc60169629c7fd34517b231640c525) `jalco.spotify`
-- **jal-co/pi-roam-stuff** · 13 plugins
+- **jal-co/pi-roam-stuff** · 20 plugins
   - [Agent messages](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/agent-messages) `jalco.agent-messages`
   - [Ask](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/ask) `jalco.ask`
   - [Autocompact](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/autocompact) `pi-roam-context-autocompact`
-  - [Claude (pool)](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/claude-pool) `jalco.claude-pool`
+  - [Claude (pool)](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/claude-pool) `jalco.claude-pool`
+  - [Claude relay](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/claude-relay) `jalco.claude-relay`
   - [Close tab](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/close-tab) `jalco.close-tab`
-  - [Command](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/command) `jalco.command`
+  - [Command](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/command) `jalco.command`
   - [Desktop alerts](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/alerts) `jalco.alerts`
   - [GitHub](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/github) `atlas.github`
   - [Guardrails](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/guardrails) `jalco.guardrails`
   - [Hide secrets](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/hide-secrets) `jalco.hide-secrets`
-  - [jalco-sidebar](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/jalco-sidebar) `jalco.sidebar`
+  - [Home page](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/home-page) `jalco.home-page`
+  - [jalco-sidebar](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/jalco-sidebar) `jalco.sidebar`
+  - [Office](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/office) `jalco.office`
   - [Pierre Dark](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/pierre-theme) `jalco.pierre`
+  - [PowerToys](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/powertoys) `jalco.powertoys`
   - [Roam Secrets](https://github.com/jal-co/pi-roam-stuff/tree/c47153ceea67f453db82852917379720227f3577/plugins/roam-secrets) `roam.secrets`
+  - [Subscriptions](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/subscriptions) `jalco.subscriptions`
+  - [System Map](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/systemmap) `jalco.systemmap`
+  - [Usage](https://github.com/jal-co/pi-roam-stuff/tree/bc6fa2401d508d17919f88c9ec54320746684bf8/plugins/usage) `jalco.usage`
 - **jalaxy33/pi-roam-dotfiles** · 2 plugins
   - [CLIProxyAPI](https://github.com/jalaxy33/pi-roam-dotfiles/tree/3b7d0239fa8205ec8ceea3d7469261aaa93cdfc73483e78fd1a9327aa431dfea/server/default/plugins/cliproxyapi) `cliproxyapi`
   - [Web tools](https://github.com/jalaxy33/pi-roam-dotfiles/tree/3b7d0239fa8205ec8ceea3d7469261aaa93cdfc73483e78fd1a9327aa431dfea/server/default/plugins/web) `web`
@@ -481,6 +494,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **kapdon/pi-roam-stats** · [Pi Roam Stats](https://github.com/kapdon/pi-roam-stats/tree/fdf087776d23a36beee36786ab090a93a58973fe) `nexus.piroamstats`
 - **kostasxyz/pi-roam-lanes** · [Lanes](https://github.com/kostasxyz/pi-roam-lanes/tree/a53fd22124dd1b51abcfc05842b83be2d3ec7c40) `skapator.lanes`
 - **kostasxyz/pi-roam-table-actions** · [Table actions](https://github.com/kostasxyz/pi-roam-table-actions/tree/80dd372df20b588eb31ca5810c1b8084baa364e4) `skapator.tables`
+- **kostasxyz/pi-roam-terminal-tabs** · [Terminal Tabs](https://github.com/kostasxyz/pi-roam-terminal-tabs/tree/466854bcb03be136575aa5bd0193f349ec87adae) `skapator.terminaltabs`
 - **KthKuang/pi-roam-delegates** · [Delegates](https://github.com/KthKuang/pi-roam-delegates/tree/69454bfecd07c6f3578d285c74e15d3709368600) `kthkuang.delegates`
 
 ### L
@@ -488,7 +502,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **lanquarden/manolo** · 7 plugins
   - [Household](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/household/plugin) `manolo.household`
   - [Identity household](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/identity/household) `manolo.identity.household`
-  - [Manolo](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/assistant/plugin) `manolo.assistant`
+  - [Manolo](https://github.com/lanquarden/manolo/tree/31930f2ce84e94a70458fffc45cc13d2489cbc31/assistant/plugin) `manolo.assistant`
   - [Manolo administrator sign-in](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/identity/admin) `manolo.admin`
   - [Manolo Decisions](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/decisions/plugin) `manolo.decisions`
   - [Manolo Home](https://github.com/lanquarden/manolo/tree/9e6a48ed8b68ba29869c39308c19cbb285c061c2/home/plugin) `manolo.home`
@@ -497,7 +511,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Owner password login](https://github.com/larrying/pi-roam/tree/920306a0bf053dcdd6d1c2d523db0be17b040ef0/plugins/owner-login) `owner.login`
   - [Roam Tasks](https://github.com/larrying/pi-roam/tree/920306a0bf053dcdd6d1c2d523db0be17b040ef0/plugins/roam-task) `roam.task`
 - **Lightbridge-KS/pi-soft-ui** · [Soft UI](https://github.com/Lightbridge-KS/pi-soft-ui/tree/f150006ec6bea2b77b38705c371bbc606908d966) `kittipos.soft-ui`
-- **lihuibit/pi-roam-workbench** · [Workbench](https://github.com/lihuibit/pi-roam-workbench/tree/78077a8ffcdd9313dd265aa15e4f790747f36d05/plugins/workbench) `lihui.workbench`
+- **lihuibit/pi-roam-workbench** · [Workbench](https://github.com/lihuibit/pi-roam-workbench/tree/c62d464a7c1bc99acabbed497eb9fd69eb712848/plugins/workbench) `lihui.workbench`
 - **limouren/pi-roam-linear** · [Linear theme](https://github.com/limouren/pi-roam-linear/tree/27b07904e5f21bcbeb3c70bb0fd50d243917df16) `limouren.linear`
 - **LittleJianCH/pi-nvim** · [Neovim](https://github.com/LittleJianCH/pi-nvim/tree/1ac22933d6266eb690b6bb195825d0fb69b30c68) `pinvim.editor`
 - **LJimmy9/agent-extensions** · 11 plugins
@@ -541,7 +555,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Framelift](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/framelift) `local.frame`
   - [Limits](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/limits) `local.limits`
   - [Pipeline](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/pipeline) `local.pipeline`
-  - [Tasks](https://github.com/Mayhopar/i-need-to-pi/tree/518dae8d8de9161d9c713cbea66750fdda1b83d6/tasks) `local.tasks`
+  - [Tasks](https://github.com/Mayhopar/i-need-to-pi/tree/ed49e1b31b2de7c7b08850b3c2d06a59b21f9d9b/tasks) `local.tasks`
 - **Mayhopar/pi-roam-facelift** · [Paradev Facelift](https://github.com/Mayhopar/pi-roam-facelift/tree/2e72eaebb57f916cf506c319185856a07875259c) `local.facelift`
 - **Mayhopar/pi-roam-spaces** · [Spaces](https://github.com/Mayhopar/pi-roam-spaces/tree/3ed2bff10709e17559aabca9ef262abb117eb3d3) `local.spaces`
 - **MBemera/oneg** · [oneg Studio](https://github.com/MBemera/oneg/tree/b2a5c07b0eebbb6edc0c3fbdeb402ea5b3063091/roam) `oneg.studio`
@@ -579,7 +593,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Steering](https://github.com/michaelchiche/pi-roam-plugins/tree/994f71b2100faf5ea095cb61be0011bae2a1bc44/plugins/force-steering) `satochiche.steering`
 - **mikeyobrien/megacook** · [Megacook](https://github.com/mikeyobrien/megacook/tree/93d63af5cca09d9e84a95444f6547f293307a536/pi-roam-plugin) `mobrienv.megacook`
 - **mikeyobrien/pi-token-gauge** · [Pi Token Gauge](https://github.com/mikeyobrien/pi-token-gauge/tree/2ec487be5d45953b4c42871d84db8e9575f8921f) `mikeyobrien.tokengauge`
-- **mimadiule/billion-context-pi-roam** · [Billion Context](https://github.com/mimadiule/billion-context-pi-roam/tree/a1dbecd4efa5e940357e08fee5ec40c501deecaf) `shin.billion-context`
+- **mimadiule/billion-context-pi-roam** · [Billion Context](https://github.com/mimadiule/billion-context-pi-roam/tree/83ac2baff5159412b616647ea1c20ee6e0a0474b) `shin.billion-context`
 - **mimadiule/pi-roam-context-usage** · [Context Usage](https://github.com/mimadiule/pi-roam-context-usage/tree/6b0daf8ae87182fa4d354c31a98ca14ebba01465) `acme.context-usage`
 - **minhtri2710/bots-roam** · [Bots](https://github.com/minhtri2710/bots-roam/tree/2b6c90bce3a818dbd098f7d8c9cdec5a19bb2822) `beowulf.bots`
 - **minhtri2710/claude-code-roam** · [Claude Code](https://github.com/minhtri2710/claude-code-roam/tree/df74d44e470f59192635956caec31e3340d93b2b) `beowulf.claude-code`
@@ -604,6 +618,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Tenpi Limits](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/limits) `tenpi.limits`
   - [Tenpi Pick Up](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/pickup) `tenpi.pickup`
   - [Tenpi Steady Scroll](https://github.com/moeghashim/tenpi/tree/fafb2745edae2d9dbda4b7a9111d387d7d2ce717/scroll) `tenpi.scroll`
+- **Mohammed-Ashour/fresh_start** · [Mistral Vibe (fast ACP)](https://github.com/Mohammed-Ashour/fresh_start/tree/df1bc3cc6ae95749218092d12e794d7f2d223347/pi-extensions/extensions/mistral-vibe/roam) `local.mistralvibe`
 - **monk3yd/pi-roam-calendar** · [Calendar](https://github.com/monk3yd/pi-roam-calendar/tree/2d3c40f48c1b0de5553173d86e06e4a7d7083cbf) `monk3yd.calendar`
 - **monk3yd/pi-roam-feed** · [Feed](https://github.com/monk3yd/pi-roam-feed/tree/35c19a425e0dff0d34853deb38a4bde2e9cfbb33) `raftel.feed`
 - **monk3yd/pi-roam-hq** · [HQ](https://github.com/monk3yd/pi-roam-hq/tree/68264a393b3a528650d9e3bed143ae8e2b6c7f1b) `monk3yd.hq`
@@ -611,11 +626,12 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **monk3yd/pi-roam-tasks** · [Tasks](https://github.com/monk3yd/pi-roam-tasks/tree/460ab019398128a95e42c163c17f050ea2fb1408) `monk3yd.tasks`
 - **moor84/pi-roam-linear** · [Linear](https://github.com/moor84/pi-roam-linear/tree/89687347b867e02d7a61e378baa4d4745e8f2731) `local.linear`
 - **moor84/pi-roam-server-pulse** · [Server Pulse](https://github.com/moor84/pi-roam-server-pulse/tree/a33e600406d691aef97ff7ccb37a8fe9614285d9) `local.server-pulse`
-- **Mt1Gr/agents-native-slopware** · 5 plugins
+- **Mt1Gr/agents-native-slopware** · 6 plugins
   - [Archive on hover](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/hover-archive) `mtgr.hover-archive`
   - [Double-at session picker](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/double-at) `mtgr.double-at`
+  - [Selection actions](https://github.com/Mt1Gr/agents-native-slopware/tree/2caf09a65ee71fb6e3fe8896b24aae0a39e5003f/pi-roam/plugins/selection-actions) `mtgr.selection-actions`
   - [Sidebar session navigation](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/session-nav) `mtgr.session-nav`
-  - [Skill Picker](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/skill-picker) `mtgr.skill-picker`
+  - [Skill Picker](https://github.com/Mt1Gr/agents-native-slopware/tree/2caf09a65ee71fb6e3fe8896b24aae0a39e5003f/pi-roam/plugins/skill-picker) `mtgr.skill-picker`
   - [Slopware updater](https://github.com/Mt1Gr/agents-native-slopware/tree/8bb23d333766e095da30538e16d9b940473fe3a8/pi-roam/plugins/slopware-updater) `mtgr.slopware-updater`
 - **MurphySunset/pi-subscriptions-quota** · [Subscriptions Quota](https://github.com/MurphySunset/pi-subscriptions-quota/tree/062023d6dfb17087eabad1e6481eed2f4fe07dd0/roam) `mourey.subscriptions-quota`
 - **musey168/pi-roam-plugins** · 4 plugins
@@ -665,8 +681,16 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 
 ### O
 
-- **oddship/pi-roam-plugins** · 3 plugins
+- **oddship/pi-roam-plugins** · 11 plugins
+  - [BureauCat](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.bureaucat) `oddship.bureaucat`
+  - [Dummie](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.dummie) `oddship.dummie`
   - [GenUI](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.genui) `oddship.genui`
+  - [Gitea](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.gitea) `oddship.gitea`
+  - [GitHub](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.github) `oddship.github`
+  - [GitLab](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.gitlab) `oddship.gitlab`
+  - [LogChef](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.logchef) `oddship.logchef`
+  - [Mattermost](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.mattermost) `oddship.mattermost`
+  - [Nomad](https://github.com/oddship/pi-roam-plugins/tree/d318c53223456dcd506d2c409502628df38aff6b/plugins/oddship.nomad) `oddship.nomad`
   - [Reader](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.reader) `oddship.reader`
   - [Scheduler](https://github.com/oddship/pi-roam-plugins/tree/bb1bfca9e06c76228ddf3037a0e1a8d2a74c7adf/plugins/oddship.scheduler) `oddship.scheduler`
 - **olsonjj/roam-ollama-plugin** · [Ollama Cloud](https://github.com/olsonjj/roam-ollama-plugin/tree/63b9536bfcdfda68f640507e0650482bd3b220aa) `john.ollamacloud`
@@ -682,13 +706,20 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 
 ### P
 
-- **pasevin/kurowire** · [Kurowire](https://github.com/pasevin/kurowire/tree/172c122bf8c05efb1aa15f1401f23339db09667b) `pasevin.kurowire`
-- **PedroKlein/pi-roam-plugins** · [Profiles and Workstreams](https://github.com/PedroKlein/pi-roam-plugins/tree/7107648532c6d412575b71b94e63e48950cb1fd6/plugins/places) `pedroklein.places`
+- **pasevin/kurowire** · [Kurowire](https://github.com/pasevin/kurowire/tree/77604031e2b12c6f477e44da2898a1e976053698) `pasevin.kurowire`
+- **PedroKlein/pi-roam-plugins** · 6 plugins
+  - [Annotate](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/annotate) `pedroklein.annotate`
+  - [Ask](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/ask) `pedroklein.ask`
+  - [Browser](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/browser) `pedroklein.browser`
+  - [Model gateway](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/gateway) `pedroklein.gateway`
+  - [Profiles and Workstreams](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/places) `pedroklein.places`
+  - [Themes](https://github.com/PedroKlein/pi-roam-plugins/tree/81976346005bfd67d9fd5b3ceac24d8bf1ae7876/plugins/themes) `pedroklein.themes`
 - **PosvdM/pi-endpoints** · [pi-endpoints](https://github.com/PosvdM/pi-endpoints/tree/82cfc9460c6c9a9ccc0e74bf023d84996f922f43/src/roam) `posvdm.endpoints`
 - **PosvdM/pi-roam-compaction-thresholds** · [Compaction Thresholds / 压缩阈值](https://github.com/PosvdM/pi-roam-compaction-thresholds/tree/52e3c8d65deb8ba162b03f9b7abc64422f32aa0e) `posvdm.compaction-thresholds`
 - **PosvdM/pi-roam-proxy** · [代理接管](https://github.com/PosvdM/pi-roam-proxy/tree/36bd7e7a21db63cc15266a5a28dd8f89d5819598) `posvdm.proxy`
 - **PosvdM/pi-roam-wakeup** · [会话唤醒](https://github.com/PosvdM/pi-roam-wakeup/tree/7536b95d00ac299426013c7db3e22348fd557252) `posvdm.wakeup`
 - **PosvdM/pi-roam-web-search** · [Provider Web Search / 供应商搜索](https://github.com/PosvdM/pi-roam-web-search/tree/b4054920c9ef338d55192c4c81e62496ff0d0fec) `posvdm.web-search`
+- **pratikgajjar/pi-roam-town** · [Town](https://github.com/pratikgajjar/pi-roam-town/tree/472dcccdd80f4fbd73ab432e7ad608565a2fb594) `pratik.town`
 - **preetjdp/pi-roam-teenytiny** · [teenytiny](https://github.com/preetjdp/pi-roam-teenytiny/tree/5738db8232f684ab9d2d9567f0099bc4243d3f71/plugin) `teenytiny`
 - **PriNova/cua-driver** · [Computer Use](https://github.com/PriNova/cua-driver/tree/100552e914d7a683eaa4d8f7f258a7f600580e9f) `prinova.cua`
 - **PriNova/pi-github-tools** · [GitHub](https://github.com/PriNova/pi-github-tools/tree/46b482b0d16317961b802aa767e928de2da7ac8e) `prinova.github`
@@ -709,7 +740,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 ### Q
 
 - **QuangThai/pi-roam-slack** · [Slack](https://github.com/QuangThai/pi-roam-slack/tree/36a59f012bd688ca2edf6e0653f7003fcaafc064) `piroam.slack`
-- **QuangThai/pi-roam-theme** · [Inkwell](https://github.com/QuangThai/pi-roam-theme/tree/b7ec7567d16a1852ec181a0f6c63a3e4ef78b6a7) `quangthai.theme`
+- **QuangThai/pi-roam-theme** · [Inkwell](https://github.com/QuangThai/pi-roam-theme/tree/c2518551a1b44b728ca57d0616ccefa7ef867397) `quangthai.theme`
 - **quisharoo/dibs** · [Dibs](https://github.com/quisharoo/dibs/tree/7dde90eefed0e90916e9103c52c84f4d11c04198/integrations/pi-roam) `quisharoo.dibs`
 
 ### R
@@ -723,37 +754,37 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Collies](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-captains) `ram4.captains`
   - [GitHub PRs](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-github-prs) `ram4.github-prs`
   - [Harnesses](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-antigravity) `ram4.antigravity`
-  - [Inbox](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-inbox) `ram4.inbox`
+  - [Inbox](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/c84a1ed03fc4e17f13672981e8a4af3d42e43eaa/plugins/pi-inbox) `ram4.inbox`
   - [Limits](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-limits) `ram4.limits`
-  - [Mail](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-mail) `ram4.mail`
+  - [Mail](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/c84a1ed03fc4e17f13672981e8a4af3d42e43eaa/plugins/pi-mail) `ram4.mail`
   - [Modelos por fecha](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-model-order) `local.model-order`
   - [RAM4 look](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-ram4-look) `ram4.look`
   - [Recordatorios](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-recordatorios) `ram4.reminders`
   - [Side full screen](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-side-fullscreen) `ram4.side-fullscreen`
   - [Verdicts](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-verdicts) `ram4.verdicts`
   - [Visuals](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-visuals) `ram4.visuals`
-  - [WhatsApp](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-whatsapp) `ram4.whatsapp`
+  - [WhatsApp](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/c84a1ed03fc4e17f13672981e8a4af3d42e43eaa/plugins/pi-whatsapp) `ram4.whatsapp`
   - [Working sessions](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-working-sessions) `r4code.working-sessions`
   - [Workspaces](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/52f1c71999269ad88dc1a8352cd6484d64d9bd84/plugins/pi-workspaces) `ram4.workspaces`
 - **rcarmo/pi-roam-plugins** · 18 plugins
-  - [Draw.io](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/drawio) `rcarmo.drawio`
+  - [Draw.io](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/drawio) `rcarmo.drawio`
   - [Dream](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/dream) `rcarmo.dream`
   - [Editor](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/editor) `rcarmo.editor`
   - [Goals](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/goals) `rcarmo.goals`
   - [Notify](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/notify) `rcarmo.notify`
   - [Office](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/office) `rcarmo.office`
-  - [Plan](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/plan) `rcarmo.plan`
-  - [Portainer](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/portainer) `rcarmo.portainer`
-  - [PowerToys](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/powertoys) `rcarmo.powertoys`
-  - [Proxmox](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/proxmox) `rcarmo.proxmox`
+  - [Plan](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/plan) `rcarmo.plan`
+  - [Portainer](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/portainer) `rcarmo.portainer`
+  - [PowerToys](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/powertoys) `rcarmo.powertoys`
+  - [Proxmox](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/proxmox) `rcarmo.proxmox`
   - [Scheduler](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/scheduler) `rcarmo.scheduler`
   - [Subscriptions](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/subscriptions) `rcarmo.subscriptions`
   - [System Map](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/systemmap) `rcarmo.systemmap`
-  - [Telemetry](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/telemetry) `rcarmo.telemetry`
+  - [Telemetry](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/telemetry) `rcarmo.telemetry`
   - [Themes](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/themes) `rcarmo.themes`
   - [Usage](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/usage) `rcarmo.usage`
   - [Viewer](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/viewer) `rcarmo.viewer`
-  - [Webterm](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/webterm) `rcarmo.webterm`
+  - [Webterm](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/webterm) `rcarmo.webterm`
 - **rcarmo/pi-roam-sandbox** · [Sandbox gateway](https://github.com/rcarmo/pi-roam-sandbox/tree/47bfa9d141eba5ffeeaa0cad6d6fdc41c899ea75/sandbox) `rcarmo.sandbox`
 - **refparo/reverse-machines** · [Reverse Machines](https://github.com/refparo/reverse-machines/tree/6ba3bd97cc685275ec9489b6aa27b53f71807f9d2e9a026fc32500891faf67ea) `paro.reverse-machines`
 - **reta-ygs/pi-roam-cloudflare-access** · [Cloudflare Access](https://github.com/reta-ygs/pi-roam-cloudflare-access/tree/9b66e1598a29d2a57e47e7d48d1bc4d611925d6e) `reta.cloudflare`
@@ -761,10 +792,11 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [App Library](https://github.com/reta-ygs/pi-roam-plugins/tree/0d37f194cbb72c5203a4bee4a5ac4ce8e6000891/plugins/home) `reta.home`
   - [Knowledge](https://github.com/reta-ygs/pi-roam-plugins/tree/0d37f194cbb72c5203a4bee4a5ac4ce8e6000891/plugins/knowledge) `reta.knowledge`
 - **rgbkrk/pi-add-to-chat** · [Add to chat](https://github.com/rgbkrk/pi-add-to-chat/tree/26ab800afe5991d9e47585ff05b4c6e9c224d495) `rgbkrk.add-to-chat`
-- **rgbkrk/pi-plugins** · 3 plugins
+- **rgbkrk/pi-plugins** · 4 plugins
   - [Inline images](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/inline-images) `rgbkrk.inline-images`
-  - [Page Annotate](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/page-annotate) `rgbkrk.page-annotate`
-  - [Voice](https://github.com/rgbkrk/pi-plugins/tree/c940585471f9ed3e56be5e67245cc2352abe5c38/plugins/voice) `rgbkrk.voice`
+  - [Page Annotate](https://github.com/rgbkrk/pi-plugins/tree/b84313273921d128511997687f87a9c5bf26bc35/plugins/page-annotate) `rgbkrk.page-annotate`
+  - [Rich Composer](https://github.com/rgbkrk/pi-plugins/tree/b84313273921d128511997687f87a9c5bf26bc35/plugins/composer) `rgbkrk.composer`
+  - [Voice](https://github.com/rgbkrk/pi-plugins/tree/b84313273921d128511997687f87a9c5bf26bc35/plugins/voice) `rgbkrk.voice`
 - **rigelblu/pi-rbf** · [AGY (harness)](https://github.com/rigelblu/pi-rbf/tree/dab095d791f2ea56afc78a520b1cfea0f5a9d0a2/roam-plugins/rbf-agy) `rbf.agy`
 - **rikurb8/explainer** · [Explainer](https://github.com/rikurb8/explainer/tree/ff77a4127941af505f2287c4939d6b1531f6aa73) `goodrnd.explainer`
 - **riscdanger/hypercube** · [Hypercube machines](https://github.com/riscdanger/hypercube/tree/09560e2af9821d9cbb87891c62ea4c089ce2ddc7/schematics/pi) `autonaut.hypercube`
@@ -783,7 +815,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **ronsanzone/pi-roam-plugins** · 6 plugins
   - [Home screen sign-in](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/homescreen) `ronsanzone.homescreen`
   - [Project coordinator](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/projects) `ronsanzone.projects`
-  - [Reach](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/reach) `ronsanzone.reach`
+  - [Reach](https://github.com/ronsanzone/pi-roam-plugins/tree/b54fe7ceba54b0e44b32b9242741a07550146236/plugins/reach) `ronsanzone.reach`
   - [Roam Themes](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/themes) `ronsanzone.themes`
   - [tldraw boards](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/tldraw) `ronsanzone.tldraw`
   - [Wake](https://github.com/ronsanzone/pi-roam-plugins/tree/433902d425fdc124b86dd41a43ee61dbf551b5f7/plugins/wake) `ronsanzone.wake`
@@ -871,12 +903,12 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **souliane/pi-roam-factory** · 7 plugins
   - [Ask with choices](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/inbox) `souliane.inbox`
   - [Dictation](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/dictate) `souliane.dictate`
-  - [Factory](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/factory) `souliane.factory`
+  - [Factory](https://github.com/souliane/pi-roam-factory/tree/60256e5ede4d911153d3f0eb8f69b413139e7c40/plugins/factory) `souliane.factory`
   - [Loops](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/loops) `souliane.loops`
   - [Phone](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/phone) `souliane.phone`
   - [Status line](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/status) `souliane.status`
   - [To-do list](https://github.com/souliane/pi-roam-factory/tree/9ea6ad22195e5f6b320c61438514b4070dfba284/plugins/todo) `souliane.todo`
-- **sounkou-bioinfo/pi-roam-quarto** · [Quarto Workbench](https://github.com/sounkou-bioinfo/pi-roam-quarto/tree/5062d0b29ab225819a010165a8487312ee84c306) `sounkou-bioinfo.quarto`
+- **sounkou-bioinfo/pi-roam-quarto** · [Quarto Workbench](https://github.com/sounkou-bioinfo/pi-roam-quarto/tree/6834ec6a9409403a2406b588bfd0c138653f55e1) `sounkou-bioinfo.quarto`
 - **srerickson/pi-roam-oidc** · [OpenID Connect](https://github.com/srerickson/pi-roam-oidc/tree/ee52c3177aeb611497670ca36977fc9c1da3bac69909eff7bd07dfca1061720e) `roam.oidc`
 - **sriramsme/dotfiles** · [Agent Office](https://github.com/sriramsme/dotfiles/tree/cec3b3c4b0fb4a26bfb58883df4c1ff591bc7fcc/pi/pi-roam/plugins/agent-office) `sri.agent-office`
 - **ssdiwu/magpie-agent-pi-roam** · [Roam Roles](https://github.com/ssdiwu/magpie-agent-pi-roam/tree/9e5c356fc63c4866bffdce699f60f19e774fcd8d/companion) `diwu.roam-roles`
@@ -944,7 +976,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 - **theskumar/pi-roam-clove** · [Clove](https://github.com/theskumar/pi-roam-clove/tree/8bdcac83c9c2f4dda0c63b5c784644952c495e28) `theskumar.clove`
 - **thurstonsand/ansiblonomicon** · 2 plugins
   - [Bunker](https://github.com/thurstonsand/ansiblonomicon/tree/d94c8c86672d7efe3152836b758cfec3b4c19056/bootstrap/capabilities/roam/plugin) `yorha.bunker`
-  - [Pilot](https://github.com/thurstonsand/ansiblonomicon/tree/d94c8c86672d7efe3152836b758cfec3b4c19056/bootstrap/capabilities/agent-harness/configuration/assets/pi/roam) `yorha.pilot`
+  - [Pilot](https://github.com/thurstonsand/ansiblonomicon/tree/7a61102929c49ae3b29bb80426fd258df2b94756/bootstrap/capabilities/agent-harness/configuration/assets/pi/roam) `yorha.pilot`
 - **thurstonsand/pi-doppelclaude** · [Doppelclaude](https://github.com/thurstonsand/pi-doppelclaude/tree/e5115bbb32e641b26535e7ac8bf5514c9b82cbad/packages/roam-doppelclaude) `thurstonsand.doppelclaude`
 - **thurstonsand/pi-librarian** · [Librarian](https://github.com/thurstonsand/pi-librarian/tree/3900e32e03cc4b3a3e8410e77a680559b394f647/roam) `thurstonsand.librarian`
 - **thurstonsand/pi-permissions** · [Pi Permissions](https://github.com/thurstonsand/pi-permissions/tree/dbace24c7ab0dffdddd745070982daa6d50581c4) `thurstonsand.permissions`
@@ -975,6 +1007,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Terminal Dock](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/terminal-dock) `local.terminal-dock`
   - [Threads](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/threads) `local.threads`
   - [ちょっと質問](https://github.com/uesyn/dotfiles/tree/b46e810a530b26d70b2e13e9bbfec45d5af110df/home-manager/pi-roam/plugins/btw) `local.btw`
+- **ulvestuen/pi-kit** · [Swarm](https://github.com/ulvestuen/pi-kit/tree/4d511bf06e0079a596c55d9845e3c4d511a016db/roam/swarm) `ulvestuen.swarm`
 - **umarahzamy/pi-roam-compaction** · [Compaction policy](https://github.com/umarahzamy/pi-roam-compaction/tree/684bd306b0f6e1296c93f0650d6a2af3a03dc322) `umarahzamy.compaction`
 - **umarahzamy/pi-roam-session-new** · [Session add view](https://github.com/umarahzamy/pi-roam-session-new/tree/588821c881dfa701a0652858b9e92518518ee25a) `umarahzamy.sessionnew`
 
@@ -1002,7 +1035,7 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
   - [Terminal key](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/terminal-keys) `vantuh.terminal-keys`
   - [Tokens per second](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/speed) `vantuh.speed`
   - [Usage limits](https://github.com/vantuh/pi-roam-plugins/tree/7fdb0e12aad320d1a25e525ab9a6317c96345ad8/limits) `vantuh.limits`
-- **VerTwoStupidTwins/Cosmos** · [Hermes](https://github.com/VerTwoStupidTwins/Cosmos/tree/830c7fbc1ba146050626fc1056cb6b5d4be18637/modules/features/pi-hermes) `cosmos.hermes`
+- **VerTwoStupidTwins/Cosmos** · [Hermes](https://github.com/VerTwoStupidTwins/Cosmos/tree/cc78e8fe045a54a89e9eef06ed4de0ea7aeb1297/modules/features/pi-hermes) `cosmos.hermes`
 - **vitillo/pi-google-subscription** · [Google AI Subscription](https://github.com/vitillo/pi-google-subscription/tree/87e0537805e563b4136032fafa8ad6805adcd66b) `roberto.google.subscription`
 - **Vzlentin/thermoloop** · [Thermoloop](https://github.com/Vzlentin/thermoloop/tree/db30dda73590118414ca0674a5127e64a08563ac/extensions/roam) `vzlentin.thermoloop`
 
@@ -1042,15 +1075,16 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 ### Y
 
 - **Yassimba/loom** · [Loom](https://github.com/Yassimba/loom/tree/4809291ec3d33e455cb4aeb615c77a9a9ee0cbe8) `yassimba.loom`
-- **Yoliani/pi-roam-stack** · 8 plugins
-  - [Agent harnesses](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-harnesses) `edgardo.harnesses`
-  - [Antigravity](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-antigravity) `edgardo.antigravity`
-  - [Captains](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-captains) `edgardo.captains`
-  - [Claude Code](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-claude-code) `edgardo.claudecode`
-  - [Machines sidebar](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-machines-sidebar) `edgardo.machines`
-  - [Pull requests](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-pull-requests) `edgardo.pulls`
-  - [Usage](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-usage) `edgardo.usage`
-  - [Visuals](https://github.com/Yoliani/pi-roam-stack/tree/5cc3381ba7c7137bc56b4760b13dc421e8cd9102/plugins/pi-roam-visuals) `edgardo.visuals`
+- **Yoliani/pi-roam-stack** · 9 plugins
+  - [Agent harnesses](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-harnesses) `edgardo.harnesses`
+  - [Antigravity](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-antigravity) `edgardo.antigravity`
+  - [Captains](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-captains) `edgardo.captains`
+  - [Claude Code](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-claude-code) `edgardo.claudecode`
+  - [Machines sidebar](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-machines-sidebar) `edgardo.machines`
+  - [Pi Roam Live Voice](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-live-voice) `edgardo.voice`
+  - [Pull requests](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-pull-requests) `edgardo.pulls`
+  - [Usage](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-usage) `edgardo.usage`
+  - [Visuals](https://github.com/Yoliani/pi-roam-stack/tree/41b5630438d2cdad51db75968a558759e4b87522/plugins/pi-roam-visuals) `edgardo.visuals`
 - **yzlin/pi-claude-code** · [Claude Code](https://github.com/yzlin/pi-claude-code/tree/9bf6462ca0db4e0e67877f906a04162be5c9ef50/roam) `yzlin.claudecode`
 
 ### Z
@@ -1062,50 +1096,50 @@ Find a GitHub owner by initial or search this page for `owner/repo`. Select a pl
 These plugins ship with Pi Roam. [Built-in plugin descriptions](catalog/built-in-plugins.md)
 
 - **earendil-works/pi** · 44 plugins
-  - [Agent harness](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/harness) `pi.harness`
-  - [Agent to agent](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/agent-to-agent) `pi.agent-to-agent`
-  - [Backup](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/backup) `pi.backup`
-  - [Build your Pi](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/onboarding) `pi.onboarding`
-  - [Canvas](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/canvas) `pi.canvas`
-  - [Coding](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/coding) `pi.coding`
-  - [Coding tools](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/tools) `pi.tools`
-  - [Commands and keys](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/commands) `pi.commands`
-  - [Context tools](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/context) `pi.context`
-  - [Desktop app bridge](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/host-bridge) `pi.host-bridge`
-  - [Docs](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/docs) `pi.docs`
-  - [Files](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/files) `pi.files`
-  - [Git](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/git) `pi.git`
-  - [Home](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/home) `pi.home`
-  - [HTML widgets](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/html-widgets) `pi.html-widgets`
-  - [Machines](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/environments) `pi.environments`
-  - [Markdown documents](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/markdown-documents) `pi.markdown-documents`
-  - [MCP servers](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/mcp) `pi.mcp`
-  - [Mentions](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/mentions) `pi.mentions`
-  - [Model providers](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/providers) `pi.providers`
-  - [Model tools](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/model-tools) `pi.model-tools`
-  - [Page frame](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/chrome) `pi.chrome`
-  - [Pane layout](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/layout) `pi.layout`
-  - [Plugins](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/control) `pi.control`
-  - [Port forwards](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/ports) `pi.ports`
-  - [Preferences](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/preferences) `pi.preferences`
-  - [Prompt](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/prompt) `pi.prompt`
-  - [Public address](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/public-address) `pi.public-address`
-  - [Radius](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/radius) `pi.radius`
-  - [Secrets](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/secrets) `pi.secrets`
-  - [Session info](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/debug) `pi.debug`
-  - [Session runner](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/runner) `pi.runner`
-  - [Session search](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/search) `pi.search`
-  - [Sessions](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/sessions) `pi.sessions`
-  - [Shell environment](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/shell-env) `pi.shell-env`
-  - [Sign-in](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/sign-in) `pi.sign-in`
-  - [Sign-in methods](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/auth) `pi.auth`
-  - [SSH hosts](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/ssh) `pi.ssh`
-  - [Subagents](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/subagents) `pi.subagents`
-  - [Terminals](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/terminals) `pi.terminals`
-  - [Transcript](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/transcript) `pi.transcript`
-  - [Translations](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/translations) `pi.translations`
-  - [Version control](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/vcs) `pi.vcs`
-  - [Workspaces](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/things) `pi.things`
+  - [Agent harness](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/harness) `pi.harness`
+  - [Agent to agent](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/agent-to-agent) `pi.agent-to-agent`
+  - [Backup](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/backup) `pi.backup`
+  - [Build your Pi](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/onboarding) `pi.onboarding`
+  - [Canvas](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/canvas) `pi.canvas`
+  - [Coding](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/coding) `pi.coding`
+  - [Coding tools](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/tools) `pi.tools`
+  - [Commands and keys](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/commands) `pi.commands`
+  - [Context tools](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/context) `pi.context`
+  - [Desktop app bridge](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/host-bridge) `pi.host-bridge`
+  - [Docs](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/docs) `pi.docs`
+  - [Files](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/files) `pi.files`
+  - [Git](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/git) `pi.git`
+  - [Home](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/home) `pi.home`
+  - [HTML widgets](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/html-widgets) `pi.html-widgets`
+  - [Machines](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/environments) `pi.environments`
+  - [Markdown documents](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/markdown-documents) `pi.markdown-documents`
+  - [MCP servers](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/mcp) `pi.mcp`
+  - [Mentions](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/mentions) `pi.mentions`
+  - [Model providers](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/providers) `pi.providers`
+  - [Model tools](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/model-tools) `pi.model-tools`
+  - [Page frame](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/chrome) `pi.chrome`
+  - [Pane layout](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/layout) `pi.layout`
+  - [Plugins](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/control) `pi.control`
+  - [Port forwards](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/ports) `pi.ports`
+  - [Preferences](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/preferences) `pi.preferences`
+  - [Prompt](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/prompt) `pi.prompt`
+  - [Public address](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/public-address) `pi.public-address`
+  - [Radius](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/radius) `pi.radius`
+  - [Secrets](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/secrets) `pi.secrets`
+  - [Session info](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/debug) `pi.debug`
+  - [Session runner](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/runner) `pi.runner`
+  - [Session search](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/search) `pi.search`
+  - [Sessions](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/sessions) `pi.sessions`
+  - [Shell environment](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/shell-env) `pi.shell-env`
+  - [Sign-in](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/sign-in) `pi.sign-in`
+  - [Sign-in methods](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/auth) `pi.auth`
+  - [SSH hosts](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/ssh) `pi.ssh`
+  - [Subagents](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/subagents) `pi.subagents`
+  - [Terminals](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/terminals) `pi.terminals`
+  - [Transcript](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/transcript) `pi.transcript`
+  - [Translations](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/translations) `pi.translations`
+  - [Version control](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/vcs) `pi.vcs`
+  - [Workspaces](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins/things) `pi.things`
 
 ## Earlier P4 API
 

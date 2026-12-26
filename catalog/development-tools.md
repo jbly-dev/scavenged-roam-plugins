@@ -45,9 +45,9 @@ Community plugins · Source links open the exact folders checked. [About this sn
 | **Terminal Plus**<br>`rolandkakonyi.terminalplus` | Opens links and files and shares terminal output | [rolandkakonyi/pi-roam-terminal-plus](https://github.com/rolandkakonyi/pi-roam-terminal-plus/tree/1d043de8f817031b34744ece997e0c115734024c) |
 | **Utils**<br>`beowulf.utils` | Improves tool results, scripted reads, model fallback, and compaction | [minhtri2710/utils-roam](https://github.com/minhtri2710/utils-roam/tree/ce4cb2c7a38545d7aea2a953abcba84f37966e6b) |
 | **Vite Dev Server**<br>`edikabe.vite` | Previews Vite dev profiles beside chat and supports phone testing | [edikabe/pi-roam-vite](https://github.com/edikabe/pi-roam-vite/tree/d6c2b9ab629edeecd06ff61470105a3d9f60762f) |
-| **Webterm**<br>`rcarmo.webterm` | Embeds persistent Ghostty WebAssembly terminals | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/4f79c66146c0cc73b40f35006cc34ca3fd375d7a/plugins/webterm) |
+| **Webterm**<br>`rcarmo.webterm` | Embeds persistent Ghostty WebAssembly terminals | [rcarmo/pi-roam-plugins](https://github.com/rcarmo/pi-roam-plugins/tree/2bb7e4f9c11919bd103e4efdc480c830d5e982bb/plugins/webterm) |
 | **Window of hc**<br>`tenant.hc-window` | Displays Herdr splits, tabs and terminals | [ryg40/tenant-pi-roam-core](https://github.com/ryg40/tenant-pi-roam-core/tree/d6d39eece1820c7308062922627b376f94a5f6b5/plugins-local/hc-window) |
-| **Workbench**<br>`lihui.workbench` | Adds a local development workbench with workspaces, bots and memory | [lihuibit/pi-roam-workbench](https://github.com/lihuibit/pi-roam-workbench/tree/78077a8ffcdd9313dd265aa15e4f790747f36d05/plugins/workbench) |
+| **Workbench**<br>`lihui.workbench` | Adds a local development workbench with workspaces, bots and memory | [lihuibit/pi-roam-workbench](https://github.com/lihuibit/pi-roam-workbench/tree/c62d464a7c1bc99acabbed497eb9fd69eb712848/plugins/workbench) |
 | **Workbench**<br>`stdlib.workbench` | Explains code and traces data across boundaries | [Excoriate/pi-roam-workbench](https://github.com/Excoriate/pi-roam-workbench/tree/1e46845502db9f95a34151e18c32c42fb0e3d6a3) |
 
 [Back to all categories](../README.md)

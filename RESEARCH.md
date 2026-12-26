@@ -1,23 +1,35 @@
 [← Browse the index](README.md)
 
-# Search record · 2026-12-25 UTC
+# Search record
+
+## Refresh · 2026-12-26 UTC
+
+**923 community names in 407 repositories**, up from 890 in 399. We added 25 siblings in eight known repositories and eight plugins from newly listed repositories. The separate collections still have 44 built-ins and nine P4 targets.
+
+- **Coverage.** We reopened all 943 previous GitHub folder links anonymously and matched the pinned `plugin.json` names and titles. We checked the public default branches and recursive trees of all 406 source repositories across the three collections. In 49 repositories the head differed from the previous pin. We compared old and new trees, checked implementations at the current revisions and refreshed 54 existing community pins for source changes. We kept earlier pins where a newer repository commit alone did not warrant a change.
+- **Discovery.** We repeated name, description, topic, README, publisher and fork searches, including recent pushes and new repositories. We revisited the three directories below and searched code for the Roam and P4 imports, manifest schema, package dependency and server facets. We inspected recursive trees in 295 additional public repositories, including 123 flagged as forks. Finds ranged from eight `oddship` connectors and seven `jalco` plugins to `local.mistralvibe` under `Mohammed-Ashour/fresh_start` and `ulvestuen.swarm` under `ulvestuen/pi-kit/roam`.
+- **Identity.** The `gdezan/pi-gd` history confirms that [Commits](https://github.com/gdezan/pi-gd/tree/f95f438087bbfabc8adfd4b40ea9fa1e72446996/roam/plugins/commits) became [Git](https://github.com/gdezan/pi-gd/tree/7749ed7eb38806b7cae81a97d282162a80a661f1/roam/plugins/gd-git): `gdezan.git` replaces `gdezan.commits`, not a second listing. [PepijnSenders’ GitHub plugin](https://github.com/PepijnSenders/pi-roam-plugins/tree/9fe38debd781c480f26e82edeb9c0afe678f204c/github) uses P4 but shares `atlas.github` with the listed Roam version from `jal-co/pi-roam-stuff`. We kept the current-package entry. We did not count suite copies such as `pc.memberframe` twice.
+- **Evidence.** We checked all 44 direct children of the [upstream plugins directory](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam/plugins) at the new revision. For all 132 new or updated rows we opened the pinned folder and raw files anonymously and checked the exact manifest, API and purpose. The matching maker was in `plugin.ts` for 130, and `contract.ts` for `lihui.workbench`; `pi.translations` uses a `web.ts` facet. We did not install or run plugins.
+- **Limits.** Import, schema and server searches reached GitHub’s 1,000-result ceiling; totals shifted during pagination. We repeated the maker search excluding six large repositories. Three lead pages had no identifiable head and `Yoliani/pi-roam-claude-code` returned 404. No listing was removed for a failed request. We left out test fixtures, the `nicabar.datastar` proof of concept and fork-only `pi.*` additions outside upstream.
+
+## Baseline · 2026-12-25 UTC
 
 This is a source snapshot, not an installation registry. The first pass found **890 community plugin names** in 399 public repositories, plus **44 built-ins** and **9 earlier P4 targets**. Each Source link identifies the repository, exact commit and folder containing `plugin.json`. To check a listing, start there rather than at today’s default branch.
 
-## Where we looked
+### Where we looked
 
 - GitHub repository searches included `"pi roam" in:name,description,readme`, `pi-roam in:name`, `topic:pi-roam`, `roam plugin in:name,description,topics`, `"@earendil-works/pi-roam" in:readme` and `"pi-roam" in:readme fork:true`. We also checked publishers including `badlogic`, `HazAT`, `rcarmo` and `earendil-works`.
 - GitHub code search used `"@earendil-works/pi-roam/v1" filename:plugin.ts`, `"pi-roam-plugin.schema.json" filename:plugin.json`, `"@earendil-works/pi-roam" filename:package.json` and the older `"@earendil-works/p4/v1"` import. We repeated the API search excluding several large upstream copies so they would not crowd out smaller projects. A repository-style `is:public` qualifier returned misleading zeros in REST code search. We filtered the returned repository metadata for public candidates and checked the files without credentials.
 - We followed repository links from [Pi Roam Directory](https://github.com/exomoon0/pi-roam-directory), [Awesome Pi Roam Plugins](https://github.com/Zhuocheng-Lang/awesome-pi-roam-plugins) and [Awesome Pi Roam](https://github.com/mikeyobrien/awesome-pi-roam). These were leads, not proof. We checked recursive trees for nested plugins, including in suites, mixed CLI/Roam packages and dotfiles.
 - The built-in list comes from immediate children of [apps/roam/plugins at the inspected revision](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins), not from a local installation. See also the upstream [authoring guide](https://github.com/earendil-works/pi/blob/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/docs/writing-plugins.md).
 
-## What counted
+### What counted
 
 For each of the 943 rows we matched the pinned GitHub tree, public raw manifest `name` and `title`, and a source file at that revision importing the Roam API (or P4 in its own collection). The check found the matching `plugin("name")` declaration in 908 `plugin.ts` and 21 `src/plugin.ts` files. For the other 14 it found API use in seven `server.ts`, five `web.tsx`, one `web.ts` and one `contract.ts`. For example, [Translations](https://github.com/earendil-works/pi/tree/0c50accd938800fe941538d0ba5caec73be183a5/apps/roam/plugins/translations) contributes a web facet without a `plugin.ts`. A schema URL or package dependency alone was not enough.
 
 We summarized the intended purpose in English, not measured behavior. We excluded unrelated Pi CLI extensions, registry-only packages, test fixtures, starter examples and repositories without inspectable public source. No plugin was installed or run.
 
-## Counting and blind spots
+### Counting and blind spots
 
 One row per manifest name, not per release, repository, fork or translated README. Prefer the upstream implementation; a fork can contribute a new name. Identical titles can represent different plugins. Conversely, different projects sometimes claim the same name. The catalog picks one source per name, not a judgment about ownership. Other implementations found include [automations](https://github.com/irfansofyana/my-pi-roam/tree/5eb382dd7eca86edd07ad80bc5f28173bd2423f5/plugins/automations), [local.memory](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/memory), [local.web](https://github.com/davidgasquez/dotfiles/tree/262396ade3740093b9b312cdde42aa9615cf5e16/modules/agents/pi-roam/plugins/web), [local.usage](https://github.com/huaxel/dotfiles/tree/fb73bdaf299983b3c650a96a8688f2204811accd/config/pi/plugins/usage) and [roam.secrets](https://github.com/haytham818/pi-roam-plugins/tree/2da21fd7fa2e6fdeafb56a1b60873519621dc6bc/packages/roam-secrets). Check the publisher before relying on an ID.
 
