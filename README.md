@@ -2,7 +2,9 @@
 
 **947 community plugins from 411 public GitHub repositories**, grouped by what you want to do in [Pi Roam](https://github.com/earendil-works/pi/tree/99807607b652a36197568751315ed14405b5c9d4/apps/roam). Built-ins and projects targeting the earlier API are listed separately.
 
-**[Browse by repository](repositories.md)** to find all listed plugins from one GitHub owner, or choose a category below. In each category, **Source** opens the plugin folder at the commit checked. The ID under each title is its exact `plugin.json` name, like `badlogic.voice` in [Voice and audio](catalog/voice-and-audio.md).
+**Snapshot: 2026-12-26.** The totals include one previously verified source we could not reopen: `AlucarDWeb/pi-vim` (`ferdinando.vim`). [Search record and limits](RESEARCH.md)
+
+**[Browse by repository](repositories.md)** to find plugins by GitHub owner, or choose a category below. **Source** links to the plugin folder at the commit checked. The ID under each title is its exact `plugin.json` name, like `badlogic.voice` in [Voice and audio](catalog/voice-and-audio.md).
 
 ## Work with agents
 
@@ -52,8 +54,6 @@
 
 ---
 
-**Snapshot: 2026-12-26.** The totals include one previously verified source we could not reopen: `AlucarDWeb/pi-vim` (`ferdinando.vim`).
-
 Independent and incomplete. We checked public source, not runtime behavior, security or compatibility. Review the current code, permissions and dependencies before installing anything. Pi CLI extensions without a Roam implementation are outside this index.
 
-[Search method and evidence](RESEARCH.md) · [Update the catalog](AGENTS.md) · [Offline check](scripts/check.py) (`python3 scripts/check.py`)
+[Update the catalog](AGENTS.md) · [Offline check](scripts/check.py) (`python3 scripts/check.py`)
