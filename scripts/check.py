@@ -7,8 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILTINS = 'catalog/built-in-plugins.md'
 LEGACY = 'catalog/earlier-p4-api.md'
-HEADER = '| Plugin | What it does | Source |\n| --- | --- | --- |'
-CATEGORY = re.compile(r'\| \[([^]]+)\]\((catalog/[a-z0-9-]+\.md)\) \| (\d+) \| [^|]+ \|')
+HEADER = '| Plugin | What it does | Source |\n| --- | --- | --- |\n'
+CATEGORY = re.compile(r'\| \[([^\]|]+)\]\((catalog/[a-z0-9-]+\.md)\) \| (\d+) \| [^|]+ \|')
 ROW = re.compile(
     r'\| \*\*(?P<title>[^|*]+)\*\*<br>`(?P<name>[a-z][a-z0-9-]*(?:\.[a-z][a-z0-9-]*)*)` '
     r'\| (?P<summary>[^|]+) \| \[(?P<repo>[\w.-]+/[\w.-]+)\]'
@@ -41,9 +41,9 @@ def repository_list(groups):
 
 def repository_page(community, builtins, legacy):
     initials = {}
-    for repo in sorted(community):
+    for repo, rows in sorted(community.items()):
         letter = '0-9' if repo[0].isdigit() else repo[0].upper()
-        initials.setdefault(letter, []).append(community[repo])
+        initials.setdefault(letter, []).append(rows)
 
     parts = [
         '<!-- Generated from catalog/ by python3 scripts/check.py --write-repositories -->',
@@ -71,67 +71,85 @@ def repository_page(community, builtins, legacy):
     return '\n\n'.join(parts) + '\n'
 
 
-def check(write_repositories=False):
-    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+def read_categories(readme):
     require('[Browse by repository](repositories.md)' in readme, 'README.md: missing repository index link')
     pages = {}
-    for line in readme.splitlines():
-        if line.startswith('| ['):
+    for number, line in enumerate(readme.splitlines(), 1):
+        if re.match(r'\s*\|\s*\[', line):
             match = CATEGORY.fullmatch(line)
-            require(match, f'README.md: invalid category: {line}')
+            require(match, f'README.md:{number}: invalid category: {line}')
             title, path, count = match.groups()
-            require(path not in pages, f'Repeated category: {path}')
+            require(path not in pages, f'README.md:{number}: repeated category: {path}')
             pages[path] = (title, int(count))
 
     files = {'catalog/' + p.name for p in (ROOT / 'catalog').glob('*.md')}
     require(files == pages.keys(), f'Unlinked or missing pages: {files ^ pages.keys()}')
     require({BUILTINS, LEGACY} <= files, 'Missing built-in or legacy collection')
+    return pages
+
+
+def read_page(path, title, expected):
+    text = (ROOT / path).read_text(encoding='utf-8')
+    intro, header, body = text.partition(HEADER)
+    require(header and intro.endswith('\n'), f'{path}: missing table header')
+    table, _, footer = body.partition('\n\n')
+    require(f'\n# {title}\n' in intro and re.search(r'\[[^\]\n]+\]\(\.\./README\.md\)', text),
+            f'{path}: check heading and back link')
+    for section in (intro, footer):
+        for line in section.splitlines():
+            require(not line.lstrip().startswith('|'), f'{path}: unexpected row outside the table: {line}')
+
+    lines = table.splitlines()
+    require(lines and len(lines) == expected, f'{path}: counted {len(lines)}, README says {expected}')
+    previous = ()
+    for number, line in enumerate(lines, intro.count('\n') + header.count('\n') + 1):
+        where = f'{path}:{number}'
+        row = ROW.fullmatch(line)
+        require(row, f'{where}: malformed row or unpinned GitHub link')
+        require(row['summary'].strip() and row['title'].strip(), f'{where}: empty title or summary')
+        name = row['name']
+        if path == BUILTINS:
+            require(name.startswith('pi.') and row['repo'] == 'earendil-works/pi'
+                    and row['folder'] == '/apps/roam/plugins/' + name[3:],
+                    f'{where}: unexpected built-in source')
+        else:
+            require(not name.startswith(('pi.', 'earendil.')), f'{where}: reserved name {name}')
+        key = plugin_key(row)
+        require(previous <= key, f'{where}: sort by title, then name')
+        previous = key
+        yield where, row
+
+
+def check(write_repositories=False):
+    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+    pages = read_categories(readme)
     names, sources = set(), set()
     repos, builtins, legacy = {}, {}, {}
-    community = 0
+    separate = {BUILTINS: builtins, LEGACY: legacy}
     for path, (title, expected) in pages.items():
-        collection = {BUILTINS: builtins, LEGACY: legacy}.get(path, repos)
-        text = (ROOT / path).read_text(encoding='utf-8')
-        require(f'\n# {title}\n' in text and '(../README.md)' in text,
-                f'{path}: check heading and back link')
-        intro, header, body = text.partition(HEADER + '\n')
-        require(header, f'{path}: missing table header')
-        table, _, footer = body.partition('\n\n')
-        require('\n|' not in intro + footer, f'{path}: unexpected row outside the table')
-        rows = []
-        for number, line in enumerate(table.splitlines(), intro.count('\n') + 3):
-            where = f'{path}:{number}'
-            row = ROW.fullmatch(line)
-            require(row, f'{where}: malformed row or unpinned GitHub link')
-            name, repo, folder = row.group('name', 'repo', 'folder')
-            source = repo.lower() + folder
-            require(row['summary'].strip() and row['title'].strip(), f'{where}: empty title or summary')
-            require(not {'.', '..'} & set(folder.split('/')), f'{where}: invalid path')
+        collection = separate.get(path, repos)
+        for where, row in read_page(path, title, expected):
+            name, repo = row['name'], row['repo'].lower()
+            source = repo + row['folder']
+            require(not {'.', '..'} & set(source.split('/')), f'{where}: invalid path')
             require(name not in names, f'{where}: duplicate name {name}')
             require(source not in sources, f'{where}: duplicate source {source}')
             names.add(name)
             sources.add(source)
-            collection.setdefault(repo.lower(), []).append(row)
-            rows.append(plugin_key(row))
-            if path == BUILTINS:
-                require(name.startswith('pi.') and repo == 'earendil-works/pi'
-                        and folder == '/apps/roam/plugins/' + name[3:],
-                        f'{where}: unexpected built-in source')
-            else:
-                require(not name.startswith(('pi.', 'earendil.')), f'{where}: reserved name {name}')
-                if path != LEGACY:
-                    community += 1
-        require(rows and len(rows) == expected, f'{path}: counted {len(rows)}, README says {expected}')
-        require(rows == sorted(rows), f'{path}: sort by title, then name')
+            collection.setdefault(repo, []).append(row)
 
+    community = sum(map(len, repos.values()))
     total = f'{community} community plugins from {len(repos)} public GitHub repositories'
-    require(total in readme, f'README.md should say: {total}')
+    heading, _, lead = readme.partition('\n')
+    require(heading.startswith('# ') and lead.lstrip().startswith(f'**{total}**'), f'README.md should say: {total}')
+
     index = ROOT / 'repositories.md'
     rendered = repository_page(repos, builtins, legacy)
     if write_repositories:
         index.write_text(rendered, encoding='utf-8')
-    require(index.is_file() and index.read_text(encoding='utf-8') == rendered,
-            'Missing or stale repositories.md: run python3 scripts/check.py --write-repositories')
+    else:
+        require(index.is_file() and index.read_text(encoding='utf-8') == rendered,
+                'Missing or stale repositories.md: run python3 scripts/check.py --write-repositories')
     print(f'OK: {total}; {pages[BUILTINS][1]} built-ins; {pages[LEGACY][1]} earlier API; {len(names)} unique names.')
 
 
